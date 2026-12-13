@@ -59,11 +59,17 @@ function saltlineHtml() {
   };
 }
 
-export default defineConfig({
+// GitHub Pages serves the site from /saltline/. Override with BASE=/ for a root domain.
+const SITE_URL = 'https://ltd-2005.github.io/saltline/';
+
+export default defineConfig(({ command }) => {
+  const base = process.env.BASE ?? (command === 'build' ? '/saltline/' : '/');
+  return {
+  base,
   root,
   publicDir: resolve(import.meta.dirname, 'public'),
   appType: 'mpa',
-  plugins: [saltlineHtml()],
+  plugins: [saltlineHtml(), basePaths(base)],
   build: {
     outDir: resolve(import.meta.dirname, 'dist'),
     emptyOutDir: true,
@@ -71,4 +77,24 @@ export default defineConfig({
     rollupOptions: { input: findPages(root) },
   },
   server: { host: true },
+  };
 });
+
+// Prefix root-relative links, images and preloads with the base path after Vite has
+// processed the page (Vite already rewrites its own script and CSS tags).
+function basePaths(base) {
+  return {
+    name: 'saltline-base',
+    transformIndexHtml: {
+      order: 'post',
+      handler(html) {
+        let out = html.replace(/content="[^"]*\/og\.jpg"/, `content="${SITE_URL}og.jpg"`);
+        if (base === '/') return out;
+        const b = base.replace(/\/$/, '');
+        return out.replace(/(\s(?:href|src))="\/(?!\/)/g, (m, attr, i) => {
+          return `${attr}="${b}/`;
+        }).replace(new RegExp(`(href|src)="${b}${b}/`, 'g'), `$1="${b}/`);
+      },
+    },
+  };
+}

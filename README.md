@@ -1,5 +1,7 @@
 # Saltline
 
+**Live site: https://ltd-2005.github.io/saltline/**
+
 Website for Saltline, a fictional recording, mixing and mastering studio in a 1924 spice mill in West Oakland, California. One home page with eleven sections and fifteen inner pages, built with Vite, three.js, GSAP and Lenis. All sound is synthesised in the browser with the Web Audio API, so the site ships with no audio files.
 
 Everything about the studio (people, history, credits, prices, addresses, phone number and email) is invented.
@@ -13,7 +15,11 @@ npm run build      # static site in dist/
 npm run preview    # serve dist/ locally
 ```
 
-`dist/` is a plain static site with clean URLs (`/about/`, `/works/saltwater-hymns/` and so on). It deploys as-is to Netlify, Vercel, Cloudflare Pages or GitHub Pages: build command `npm run build`, output folder `dist`.
+`dist/` is a plain static site with clean URLs (`/about/`, `/works/saltwater-hymns/` and so on).
+
+## Hosting
+
+Every push to `main` builds and deploys the site to GitHub Pages through `.github/workflows/deploy.yml`. The build uses the base path `/saltline/` to match `https://ltd-2005.github.io/saltline/`. To host at the root of a domain instead (Netlify, Vercel, Cloudflare Pages or a custom domain), build with `BASE=/ npm run build`.
 
 ## Pages
 

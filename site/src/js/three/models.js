@@ -273,7 +273,8 @@ export async function buildModel(kind) {
   if (file) {
     try {
       const { GLTFLoader } = await import('three/examples/jsm/loaders/GLTFLoader.js');
-      const gltf = await new GLTFLoader().loadAsync(file);
+      const url = file.startsWith('/') ? import.meta.env.BASE_URL.replace(/\/$/, '') + file : file;
+      const gltf = await new GLTFLoader().loadAsync(url);
       const root = gltf.scene;
       if (!KEEP_MATERIALS) root.traverse((o) => { if (o.isMesh) o.material = white(); });
       return normalise(root, 2.6);
