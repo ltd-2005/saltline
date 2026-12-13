@@ -19,7 +19,7 @@ npm run preview    # serve dist/ locally
 
 ## Hosting
 
-Every push to `main` builds and deploys the site to GitHub Pages through `.github/workflows/deploy.yml`. The build uses the base path `/saltline/` to match `https://ltd-2005.github.io/saltline/`. To host at the root of a domain instead (Netlify, Vercel, Cloudflare Pages or a custom domain), build with `BASE=/ npm run build`.
+Every push to `main` builds the site and publishes `dist/` to the `gh-pages` branch through `.github/workflows/deploy.yml`, and GitHub Pages serves that branch. The build uses the base path `/saltline/` to match `https://ltd-2005.github.io/saltline/`. To host at the root of a domain instead (Netlify, Vercel, Cloudflare Pages or a custom domain), build with `BASE=/ npm run build`.
 
 ## Pages
 
