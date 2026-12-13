@@ -278,7 +278,7 @@ export async function buildModel(kind) {
       if (!KEEP_MATERIALS) root.traverse((o) => { if (o.isMesh) o.material = white(); });
       return normalise(root, 2.6);
     } catch (e) {
-      console.warn(`[fogline] Could not load ${file}, using the placeholder ${kind}.`, e);
+      console.warn(`[saltline] Could not load ${file}, using the placeholder ${kind}.`, e);
     }
   }
   const build = BUILDERS[kind] || BUILDERS.mic;

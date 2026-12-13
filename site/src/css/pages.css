@@ -20,7 +20,7 @@
 @keyframes rec { 50% { opacity: 0.2; } }
 .hero__title {
   position: absolute; z-index: 2; left: 0; right: 0; bottom: 10.5rem; text-align: center;
-  font-size: 32.5vw; line-height: 0.78; letter-spacing: -0.075em; font-weight: 650; white-space: nowrap;
+  font-size: 30.5vw; line-height: 0.78; letter-spacing: -0.075em; font-weight: 650; white-space: nowrap;
   transform-origin: center bottom;
 }
 .hero__obj { position: absolute; z-index: 3; left: 50%; bottom: 0; width: min(84vh, 60vw); aspect-ratio: 0.8; translate: -24% 0; }

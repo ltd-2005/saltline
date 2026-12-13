@@ -1,5 +1,5 @@
 /*
- * Fogline sound engine. Everything is synthesised with the Web Audio API,
+ * Saltline sound engine. Everything is synthesised with the Web Audio API,
  * so the site ships with no audio files. Sound is off until the visitor
  * opts in (loader button or the ♪ toggle in the pill), and the choice is
  * remembered for the session.

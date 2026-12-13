@@ -1,4 +1,4 @@
-# Fogline Sound · image prompts
+# Saltline · image prompts
 
 50 photos, one per image slot on the site. Each prompt below makes one file. Save it under the exact file name given, in `public/images/`, replacing the placeholder of the same name.
 

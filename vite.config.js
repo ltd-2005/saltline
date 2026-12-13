@@ -29,9 +29,9 @@ async function loadPhotos() {
 
 // {{photo:key}} → /images/N-slug.jpg · {{alt:key}} → caption · {{num:key}} → N (zero padded)
 // <!--@include name--> → site/_partials/name.html
-function foglineHtml() {
+function saltlineHtml() {
   return {
-    name: 'fogline-html',
+    name: 'saltline-html',
     transformIndexHtml: { order: 'pre', async handler(html, ctx) {
       const include = (src, depth = 0) =>
         src.replace(/<!--\s*@include\s+([\w-]+)\s*-->/g, (_, name) => {
@@ -63,7 +63,7 @@ export default defineConfig({
   root,
   publicDir: resolve(import.meta.dirname, 'public'),
   appType: 'mpa',
-  plugins: [foglineHtml()],
+  plugins: [saltlineHtml()],
   build: {
     outDir: resolve(import.meta.dirname, 'dist'),
     emptyOutDir: true,

@@ -11,7 +11,7 @@ const hero = photos.find((p) => p.key === 'home-hero');
 const STYLE = 'Editorial documentary photograph of a working recording studio in West Oakland, California. Natural, slightly imperfect light, real materials, a little film grain, muted colour with deep blacks. The mood is warm, quiet and a bit foggy. The site around it is black, off-white and one International-orange accent, so keep colours restrained and let any orange in the frame come from real lamps or signage.';
 const AVOID = 'Avoid: mirrored halves, centred subjects, matching pairs, tidy rows, one-point straight-on views, catalogue-perfect styling, glossy CGI, lens-flare sparkles, readable text or logos, faces, people looking at the camera, blurred faces, portraits, headshots. No white or coloured border, frame, mat, rounded corners, drop shadow, letterbox bars, vignette box, watermark, logo, sparkle or text in a corner, and never a photo of a printed or framed picture.';
 
-let md = `# Fogline Sound · image prompts
+let md = `# Saltline · image prompts
 
 ${photos.length} photos, one per image slot on the site. Each prompt below makes one file. Save it under the exact file name given, in \`public/images/\`, replacing the placeholder of the same name.
 

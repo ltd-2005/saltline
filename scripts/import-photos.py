@@ -1,6 +1,6 @@
 """Import finished photos into the site.
 
-    python3 scripts/import-photos.py ~/Downloads/fogline-photos [--trim] [--dry-run]
+    python3 scripts/import-photos.py ~/Downloads/saltline-photos [--trim] [--dry-run]
 
 Matches every image in the folder to a slot by its leading number
 ("12-anything.png") or, if it has none, by its slug ("room-b-at-four-in-the-afternoon.jpg").

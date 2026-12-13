@@ -1,6 +1,6 @@
-# Fogline Sound
+# Saltline
 
-Website for Fogline Sound, a fictional recording, mixing and mastering studio in a 1924 spice mill in West Oakland, California. One home page with eleven sections and fifteen inner pages, built with Vite, three.js, GSAP and Lenis. All sound is synthesised in the browser with the Web Audio API, so the site ships with no audio files.
+Website for Saltline, a fictional recording, mixing and mastering studio in a 1924 spice mill in West Oakland, California. One home page with eleven sections and fifteen inner pages, built with Vite, three.js, GSAP and Lenis. All sound is synthesised in the browser with the Web Audio API, so the site ships with no audio files.
 
 Everything about the studio (people, history, credits, prices, addresses, phone number and email) is invented.
 

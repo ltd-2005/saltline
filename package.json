@@ -1,7 +1,7 @@
 {
-  "name": "fogline-sound",
+  "name": "saltline",
   "version": "1.0.0",
-  "description": "Fogline Sound — website for a (fictional) West Oakland recording, mixing and mastering studio",
+  "description": "Saltline — website for a (fictional) West Oakland recording, mixing and mastering studio",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
