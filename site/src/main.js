@@ -1,0 +1,30 @@
+import './css/fonts.css';
+import './css/base.css';
+import './css/components.css';
+import './css/pages.css';
+
+import { initScroll, initClock, gsap } from './js/core.js';
+import { initLoader, initTransitions, initCursor, initMenu, initUiSounds } from './js/chrome.js';
+import { initEffects } from './js/effects.js';
+import { prepareIntro, playIntro } from './js/intro.js';
+import { initInstrument } from './js/sound/instrument.js';
+import { initPlayers } from './js/sound/players.js';
+import { initFooter } from './js/footer.js';
+import { initAscii, renderAscii } from './js/three/ascii.js';
+import { initPage } from './js/pages.js';
+
+initScroll();
+initClock();
+initCursor();
+initMenu();
+initTransitions();
+initUiSounds();
+initInstrument();
+prepareIntro();
+initEffects();
+initPlayers();
+initFooter();
+initPage();
+initAscii();
+gsap.ticker.add(renderAscii);
+initLoader((first) => playIntro(first));

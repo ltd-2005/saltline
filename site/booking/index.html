@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <!--@include head-->
+  <title>Booking · Fogline Sound</title>
+  <meta name="description" content="Book a session at Fogline Sound in West Oakland. Recording, mixing, mastering, vocal tuning, editing and production enquiries." />
+</head>
+<body class="page-booking ">
+  <!--@include chrome-->
+
+  <main>
+    <section class="phero" data-intro data-cue>
+      <div class="phero__obj ascii" data-ascii="mic" data-glyphs="bars" data-tone="ink" data-interactive data-cursor="Drag"></div>
+      <h1 class="phero__title" data-intro-title>Book a session</h1>
+      <div class="phero__meta">
+        <p class="phero__lede pretty" data-intro-fade>Tell us about the project and Priya will reply within one working day with dates, a plan and a fixed quote.</p>
+        <dl class="phero__facts" data-intro-fade><div><dt>Reply</dt><dd>Within a day</dd></div><div><dt>Deposit</dt><dd>25%</dd></div><div><dt>Next opening</dt><dd>Feb 2027</dd></div></dl>
+      </div>
+    </section>
+    <section class="book" data-cue>
+      <form class="book__form" novalidate>
+        <div class="field-row">
+          <label class="field"><span>Your name</span><input name="name" required placeholder="Wren Calloway" autocomplete="name" /></label>
+          <label class="field"><span>Email</span><input name="email" type="email" required placeholder="you@example.com" autocomplete="email" /></label>
+        </div>
+        <label class="field"><span>Artist or project</span><input name="project" placeholder="Saltwater Hymns" /></label>
+        <fieldset class="field"><legend>What do you need?</legend><div class="toggles">
+          <button type="button" class="chip" data-toggle aria-pressed="true">Recording</button><button type="button" class="chip" data-toggle aria-pressed="false">Mixing</button><button type="button" class="chip" data-toggle aria-pressed="false">Mastering</button><button type="button" class="chip" data-toggle aria-pressed="false">Vocal tuning</button><button type="button" class="chip" data-toggle aria-pressed="false">Editing</button><button type="button" class="chip" data-toggle aria-pressed="false">Production</button><button type="button" class="chip" data-toggle aria-pressed="false">Atmos</button>
+        </div></fieldset>
+        <div class="field-row">
+          <label class="field"><span>Songs</span><input name="songs" type="number" min="1" max="40" placeholder="9" /></label>
+          <label class="field"><span>Preferred start</span><input name="date" placeholder="Pick on the calendar" readonly /></label>
+        </div>
+        <label class="field"><span>Tell us about it</span><textarea name="message" placeholder="References, deadlines, worries, the song you are proudest of."></textarea></label>
+        <div><button type="submit" class="btn" data-magnetic>Send enquiry <span class="arrow">→</span></button></div>
+      </form>
+      <p class="book__sent">Thank you. Priya will be in touch within one working day. In the meantime, press a few letters on your keyboard.</p>
+      <aside class="book__aside">
+        <div><p class="mono dim" style="margin-bottom:1.2rem">February 2027, Room A</p><div class="cal"></div></div>
+        <div class="t-m"><p>Fogline Sound<br />1720 Wood Street<br />Oakland, CA 94607</p><p class="dim">Parking in the yard. 12 minutes on foot from West Oakland BART.</p></div>
+        <div class="t-m"><p><a href="mailto:sessions@foglinesound.com" data-hover-line>sessions@foglinesound.com</a><br /><a href="tel:+15105550147" data-hover-line>(510) 555-0147</a></p></div>
+        <div class="ascii" style="aspect-ratio:1.4" data-ascii="headphones" data-glyphs="ascii" data-cell="9" data-interactive></div>
+      </aside>
+    </section>
+
+    <a class="next" href="/faq/" data-cursor="Next">
+      <span class="next__fill"></span>
+      <span class="next__t">FAQ <span class="arrow">→</span></span>
+      <span class="next__label">15 / 15 · Next page</span>
+    </a>
+  </main>
+
+  <!--@include footer-->
+</body>
+</html>

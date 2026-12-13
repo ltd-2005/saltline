@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <!--@include head-->
+  <title>Model lab · Fogline Sound (dev only)</title>
+  <meta name="robots" content="noindex" />
+  <style>
+    .lab { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; padding: 2rem; }
+    .lab figure { background: var(--white); border-radius: 0.4rem; }
+    .lab .ascii { aspect-ratio: 1; }
+    .lab figcaption { font-family: var(--f-mono); font-size: 1.1rem; padding: 0.8rem 1rem; display: flex; justify-content: space-between; }
+    .lab-note { padding: 3rem 2rem 0; max-width: 80rem; }
+  </style>
+</head>
+<body>
+  <p class="lab-note t-m">Model lab. Every studio object in both glyph styles, so a new .glb can be checked here before it goes on the site. Set its path in <span class="mono">site/src/js/three/models.js</span>. This page is only served by <span class="mono">npm run dev</span> and is left out of the build.</p>
+  <div class="lab">
+    <figure><div class="ascii" data-ascii="mic" data-interactive></div><figcaption><span>mic</span><span>bars</span></figcaption></figure>
+    <figure><div class="ascii" data-ascii="speaker" data-interactive></div><figcaption><span>speaker</span><span>bars</span></figcaption></figure>
+    <figure><div class="ascii" data-ascii="fader" data-interactive></div><figcaption><span>fader</span><span>bars</span></figcaption></figure>
+    <figure><div class="ascii" data-ascii="vinyl" data-interactive></div><figcaption><span>vinyl</span><span>bars</span></figcaption></figure>
+    <figure><div class="ascii" data-ascii="wave" data-glyphs="ascii" data-interactive></div><figcaption><span>wave</span><span>ascii</span></figcaption></figure>
+    <figure><div class="ascii" data-ascii="knob" data-glyphs="ascii" data-interactive></div><figcaption><span>knob</span><span>ascii</span></figcaption></figure>
+    <figure><div class="ascii" data-ascii="headphones" data-glyphs="ascii" data-interactive></div><figcaption><span>headphones</span><span>ascii</span></figcaption></figure>
+    <figure><div class="ascii" data-ascii="tape" data-glyphs="ascii" data-interactive></div><figcaption><span>tape</span><span>ascii</span></figcaption></figure>
+  </div>
+  <script type="module">
+    import '/src/css/fonts.css'; import '/src/css/base.css'; import '/src/css/components.css';
+    import { initAscii, renderAscii } from '/src/js/three/ascii.js';
+    initAscii();
+    (function loop() { renderAscii(); requestAnimationFrame(loop); })();
+  </script>
+</body>
+</html>
