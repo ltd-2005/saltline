@@ -59,7 +59,7 @@ function saltlineHtml() {
         const lazy = /loading="lazy"/.test(attrs);
         const set = (ext) => f.widths.map((w) => `/images/${base}-${w}.${ext} ${w}w`).join(', ');
         const fallback = `/images/${base}-${f.widths.find((w) => w >= 800) || f.widths.at(-1)}.webp`;
-        const box = `width="${f.w}" height="${f.h}" decoding="async" style="background-color:${f.tint}"`;
+        const box = `width="${f.w}" height="${f.h}" decoding="async" style="background-color:${f.tint}"${f.lqip ? ` data-lqip="${f.lqip}"` : ''}`;
         if (lazy) {
           return `<picture><source type="image/avif" data-hold-srcset="${set('avif')}" /><img ${attrs} data-hold-srcset="${set('webp')}" data-src="${fallback}" ${box} /></picture>`;
         }

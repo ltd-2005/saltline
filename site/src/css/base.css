@@ -128,7 +128,7 @@ html.js section.dark, html.js div.dark.section { background: transparent; }
 /* <picture> adds no box, so every img rule and layout reads as if the img stood alone */
 picture { display: contents; }
 /* photos fade in once they have loaded (src/js/warm.js adds .is-in), never pop */
-picture > img[loading].is-in { animation: img-in 0.45s ease-out backwards; }
+picture > img[loading].is-in:not(.lq-self) { animation: img-in 0.45s ease-out backwards; }
 @keyframes img-in { from { opacity: 0; } }
 .no-js [data-reveal] { opacity: 1 !important; }
 

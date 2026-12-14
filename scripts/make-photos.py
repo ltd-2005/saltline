@@ -13,7 +13,7 @@ quality up until the copy scores SSIM >= 0.96 against the resized original, so
 smooth photos stay small and textured ones get more bits. Files newer than their
 original are skipped unless --force is given.
 """
-import io, json, os, re, sys
+import base64, io, json, os, re, sys
 from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 from PIL import Image
@@ -73,7 +73,12 @@ def build(name, force):
             open(dest, 'wb').write(data)
             report.append(f'{w}.{ext} q{q} {len(data) // 1024}KB')
     tint = im.resize((1, 1), Image.BOX).getpixel((0, 0))
-    entry = {'w': W, 'h': H, 'widths': widths, 'tint': '#%02x%02x%02x' % tint}
+    # a 20 px wide blurred preview, inlined behind the photo so its frame shows the picture's shapes
+    # and light at once instead of a flat colour while the real file loads
+    tiny = im.resize((20, max(1, round(20 * H / W))), Image.BOX)
+    buf = io.BytesIO(); tiny.save(buf, 'WEBP', quality=45, method=6)
+    lqip = 'data:image/webp;base64,' + base64.b64encode(buf.getvalue()).decode()
+    entry = {'w': W, 'h': H, 'widths': widths, 'tint': '#%02x%02x%02x' % tint, 'lqip': lqip}
     return base, entry, report
 
 def main():

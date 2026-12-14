@@ -63,7 +63,32 @@ const onScreen = (img) => {
   return r.width > 0 && r.bottom > 0 && r.top < innerHeight && r.right > 0 && r.left < innerWidth;
 };
 
+// Blurred previews: every photo carries a ~230-byte 20 px preview (data-lqip). It is painted behind
+// the photo at once, so a frame shows the picture's light and shapes while the real file loads.
+// Lazy photos fade in, so their preview goes on the frame behind them when the frame has the same box
+// and nothing else painted on it; otherwise (and for eager heroes) it sits on the <img> itself.
+function paintPreviews() {
+  const imgs = [...document.querySelectorAll('img[data-lqip]')];
+  const plan = imgs.map((img) => {   // all reads first
+    const frame = img.parentElement?.tagName === 'PICTURE' ? img.parentElement.parentElement : img.parentElement;
+    if (!img.hasAttribute('loading') || !frame) return [img, null];
+    const a = img.getBoundingClientRect(), b = frame.getBoundingClientRect();
+    const same = Math.abs(a.width - b.width) < 2 && Math.abs(a.height - b.height) < 2 && Math.abs(a.left - b.left) < 2 && Math.abs(a.top - b.top) < 2;
+    const cs = getComputedStyle(img);
+    const ok = same && a.width > 0 && getComputedStyle(frame).backgroundImage === 'none' && cs.filter === 'none' && cs.transform === 'none';
+    return [img, ok ? frame : null];
+  });
+  for (const [img, frame] of plan) {   // then writes
+    const el = frame || img;
+    el.style.backgroundImage = `url(${img.dataset.lqip})`;
+    el.style.backgroundSize = 'cover'; el.style.backgroundPosition = 'center'; el.style.backgroundRepeat = 'no-repeat';
+    if (!frame) img.classList.add('lq-self');
+    img.removeAttribute('data-lqip');
+  }
+}
+
 export function initWarm() {
+  paintPreviews();
   const held = [...document.querySelectorAll(`img[${HOLD}]`)];
   // eager photos (heroes) already loading also mark themselves in
   document.querySelectorAll('img:not([data-hold-srcset])').forEach((img) => settle(img));

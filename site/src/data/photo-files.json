@@ -8,7 +8,8 @@
    1200,
    1496
   ],
-  "tint": "#4c484a"
+  "tint": "#4c484a",
+  "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoUAAsAPt1cp0yopSOiMAgBEBuJZQCnFCLHV2pEw2K7kAAA/paoyLfc5EfUrRZPV84tseV6+u+ItLOdKPEE2nOM+PsGS4qHbTFDdG/iAGAAAA=="
  },
  "2-evening-fog-on-wood-street-with-someone-walking-home": {
   "w": 1684,
@@ -19,7 +20,8 @@
    1200,
    1684
   ],
-  "tint": "#484748"
+  "tint": "#484748",
+  "lqip": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQAwCdASoUAAkAPt1cp0yopSOiMAgBEBuJZwDE2Brbh6G0AADOH1QwnV5dc+OAveF+X04fGsB21XcL7RHXhMC/l+rImBYdhmcB/n59llOA+nJk/eQAAA=="
  },
  "3-the-live-room-under-amber-haze": {
   "w": 1496,
@@ -30,7 +32,8 @@
    1200,
    1496
   ],
-  "tint": "#423021"
+  "tint": "#423021",
+  "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoUAAsAPt1apkyopSOiMAgBEBuJQBOmUABwb/Ee0GMKwzgA/vM1gEGfdiBA9PsoU9h2tv5wMtS4h9gyR34t9RK4Vp1gt7X/WjQ2tY0J71NLebK4bfLPyxu6MAA="
  },
  "4-microphones-waiting-in-the-live-room": {
   "w": 964,
@@ -40,7 +43,8 @@
    800,
    964
   ],
-  "tint": "#5e4029"
+  "tint": "#5e4029",
+  "lqip": "data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBQCdASoUABsAPt1cpkyopSOiMAgBEBuJQBYfv/wG0eotRzycb29IwNwvuQygqUVdCAD+8v2+dEDAl21jQ/USvQEQ3KZwGyJaXBl0xRpatUY8SacNt2Fyv4qUdBl0jmF3dkC2/90zxbCN+xK5vyRBQte3V7Wb2fnPSC8bwiCwpqj2GUO0PZrUm/utFhXXcPwDKaTp7Degi0EooDLgcWAA"
  },
  "5-an-upright-piano-and-a-tangle-of-patch-cables": {
   "w": 999,
@@ -50,7 +54,8 @@
    800,
    999
   ],
-  "tint": "#4a3424"
+  "tint": "#4a3424",
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAwBQCdASoUABkAPt1iqU+opSOiKAqpEBuJQBdl+tmgAG/hReu0ycedBNVQgb5CUuCqAAD+7w9B/xYbQyMDDhJUjM5a+fxwOPVV2VE188rbmMO5DXXosh2JtvdzcbJBukxgjB8sYT5bh3ss4ygasQfC0xTBy08FDzSM2IMQnyr8+BrVGJQQ/oOXa1aLVsgyOYTJWZr34COoQpJHYBjWDXPNcSnUC3CjE4vXBwAAAAA="
  },
  "6-a-drummer-warming-up-in-the-live-room": {
   "w": 1372,
@@ -60,7 +65,8 @@
    800,
    1372
   ],
-  "tint": "#462f1e"
+  "tint": "#462f1e",
+  "lqip": "data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAQBACdASoUAA0APt1cpkyopSOiMAgBEBuJQBOmUGSxhxRyoyH1dXk+AAD+7MeVosOW6qFfxKvLmvbA5eLomjH6EtE5TwZlMepfl/+37pG46H0Y8e4xWDPiB30tTQnIwkqVsorfh+k7x1pH01UnbrLSi10cA4uAAAA="
  },
  "7-the-synth-corner-after-a-long-session": {
   "w": 999,
@@ -70,7 +76,8 @@
    800,
    999
   ],
-  "tint": "#3e2d1f"
+  "tint": "#3e2d1f",
+  "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADwBACdASoUABkAPt1gpk6opaMiKA1REBuJYwC7M0xBqgxLTH1KZyQvgZH0Ie79MjoA/tzako7uiLhMheQqgq33Zls4EQA5NlRb+khOmJVx+bOXzCtWu6y25r1nBx3n0I+KKUqp/LqM203R1352I+13mkR5enZAHRmlBQVE2IFdvQCWyDsPDRr6aPwjFTnf36D9Bn+4hGAAAA=="
  },
  "8-a-reel-of-tape-on-an-old-machine": {
   "w": 1372,
@@ -80,7 +87,8 @@
    800,
    1372
   ],
-  "tint": "#4f392c"
+  "tint": "#4f392c",
+  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBOmUAS3wwA0RDz5yz+W+RAAAP7w1LpETy649w7yMQdwi9nhPXQ8uQuIDZrUdeepuACRRFjAERRkxgsznVQX739HBlwgJLTQjK8nqiGlnPNkMttNap1ARfZ+enYZThd6MAD7294LYos01Qti0AAA"
  },
  "9-the-long-console-in-the-mix-room": {
   "w": 964,
@@ -90,7 +98,8 @@
    800,
    964
   ],
-  "tint": "#3c3933"
+  "tint": "#3c3933",
+  "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACQBQCdASoUABsAPt1iqE2opaQiMBgIARAbiWcAwP0gAUEB2A0dcFHsyGNT00eyZRc8AnOBgADOObDZZbPjyW7EFm5xPMKGVqNQR53YCp2uVlHQ2rk/uovg2J6S7ZC9V4twbk/pthOAUmRLL1115+Op3IpxY1TGmoym6Yh75Rt9R0Re5KoSFR9TujLG0+jXnwydy04jXvzA6sUwSjBh0OhMycVg50SglMvwxG8N6gAAAA=="
  },
  "10-fader-caps-in-a-row-one-pushed-up": {
   "w": 999,
@@ -100,7 +109,8 @@
    800,
    999
   ],
-  "tint": "#77756f"
+  "tint": "#77756f",
+  "lqip": "data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAABQBQCdASoUABkAPt1mq1EopSOiqAgBEBuJZwDG9YsOd04g5jKZ/I8rkXuNTZKM58B3FAAA9oSr90KDxEJkiUrkx0eXEcTZAnqBAo5S/Y7R3d3Vt+r5xlOsoxt+26pmqUuwflwDZJ1e95+Gj6rgky/cjeBZpuuWKcpzqBGmFtD25zg3xC5I30sjSW/RtCLVra8nP5xerd/JX+eUaX7Tz8ieRja8XRyL+rHO1hptnPikPNtz2TOS0oNirCA8+jS/ZS4XGn9Lx4R8ml79z2HsU5GgTy9ziWn5iKAGsh7srd90GNMMJT+obnDkAAA="
  },
  "11-speakers-hanging-from-the-mix-room-ceiling": {
   "w": 999,
@@ -110,7 +120,8 @@
    800,
    999
   ],
-  "tint": "#2d2d2a"
+  "tint": "#2d2d2a",
+  "lqip": "data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABQBACdASoUABkAPt1iqU+opSOiKAqpEBuJZwDH5A9dH9WFBm0hTxThkof0AP5PkNMJXP9XIS5rFj1jqvXUtgYg9oUFerXRXDr1gDKW2L0C7huSP8fTyJoJDsHmsSq1Cl10WISzayezaZMZuZrPitrdfH1Q08Im6fOblna1pjgm04gA"
  },
  "12-room-b-at-four-in-the-afternoon": {
   "w": 1372,
@@ -120,7 +131,8 @@
    800,
    1372
   ],
-  "tint": "#413934"
+  "tint": "#413934",
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAACQAwCdASoUAA0APt1apkyopSOiMAgBEBuJZQC7ABsAw5EC3JAAAP6DmotBLEEbOpR8aFIDbk4wk4QCEdUGSvj06xnR95NWG9qeyMDO28HTlu5oZPqFv696J7kNfhAVauNxxdJUyTlPJvKVtLPAcAAA"
  },
  "13-channel-strips-in-cold-window-light": {
   "w": 1496,
@@ -131,7 +143,8 @@
    1200,
    1496
   ],
-  "tint": "#51514a"
+  "tint": "#51514a",
+  "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoUAAsAPt1apkyopSOiMAgBEBuJZwAAXK7UnWqwj4xG/DgA/ulf1dcyOz2b6c/9cex/JRqknco5QKCXsP+PK9l5CYDjB5qnTiWjE4ecqRvbPvP4iKTBG9DuHkAAAA=="
  },
  "14-daylight-falling-down-the-tall-mix-room-window": {
   "w": 842,
@@ -140,7 +153,8 @@
    480,
    842
   ],
-  "tint": "#393d3e"
+  "tint": "#393d3e",
+  "lqip": "data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADQBQCdASoUACQAPt1ip06opaMiKrgMARAbiWcAv7AKvSdWEbyzJWuoX+ja3tOdB+DzzuCaUVjAAP7y4NTqO0mHL/xC5XnmD/RzjNVGjZ4v+9ATqu+gx02GYvbALexeu4PmCF+nle62oW5bZ7BvM2zKXK2XrXQuL1tKWNmKr0bgxvYj1wImIyaAEdrgdjRRDsEGQP87eaisE8wDfBm0AAAAAAA="
  },
  "15-hands-riding-a-fader-during-a-mix": {
   "w": 999,
@@ -150,7 +164,8 @@
    800,
    999
   ],
-  "tint": "#5b544d"
+  "tint": "#5b544d",
+  "lqip": "data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAABQBQCdASoUABkAPt1kp1AopaMiqAqpEBuJZQCvDYxEcUuULCTE3D3TKpDnaz5uYd10GQAA/vGBgxtdhg3n1L1s98Fj6fe5VAiDcxX6yHyxDtQVY3lIrI4/9risaNDHCoR1ZEb03VefEHyxbtYK/u9VMkFZF/zYWMZgxXwVhfv3TSlYnmv85eUBhIad1urOf6Xq7x3XO/sUgHEoD/mdSFoAiubXHaRZo6kZ3PfGAk0MC7ekMUekxt59DwpUVjBNDAAAAA=="
  },
  "16-session-notes-on-the-console-bridge": {
   "w": 1126,
@@ -160,7 +175,8 @@
    800,
    1126
   ],
-  "tint": "#6b685c"
+  "tint": "#6b685c",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAwBQCdASoUABQAPt1mq1EopSOiqAgBEBuJZQDE2YukW/346OYCmKlfCTSo8FGkY6fkAAD977XUU0vPzVpjA7srElRYdMc34T3aMCakte3OPcNVTKam8Fysb93ZX23NLVLTDn72kyaOxho1miQDez6tdnarRlAig4U1ic6g5Fj5AfWNhzFc2hTz8XhzhwCzFHLRw5fSf2nQ7uLMWdUmKHFQVvu/6kUgfbgo/ooxjQ4HKZIgAAA="
  },
  "17-two-engineers-at-the-console-seen-from-behind": {
   "w": 1372,
@@ -170,7 +186,8 @@
    800,
    1372
   ],
-  "tint": "#332e28"
+  "tint": "#332e28",
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADQAwCdASoUAA0APt1cpkyopSOiMAgBEBuJZQC2yBtH9ac4lDrS/OAA/uW6npFcbOJFlE3C/S6kdQziZWslMK2qpUJjyO7ZxbxKlRfIlFixqL9usJO7zadIbCu2j7E10Qp8HL7e7UwXctUxnBeBOAAA"
  },
  "18-the-calm-of-the-mastering-suite": {
   "w": 964,
@@ -180,7 +197,8 @@
    800,
    964
   ],
-  "tint": "#8f867b"
+  "tint": "#8f867b",
+  "lqip": "data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAwBQCdASoUABsAPt1kqk8opaOiKAqpEBuJZQC9WDTfg0PnmigQX0Nkmq0xC+KJRIuYAAD+4SDJ+G+nV7vqSDf56pRC5sfnxbYYYBAZeSOee8T6C9HiPA5avZpqsUmIkgi+PAuHNy6EL2DKAzOgKIN3yTZ6sQJadwdFYZ5qhhMg9SSSiCzCeW5CIS7nu6cMerweSNPHqmZtc1AFlOjWIGJ8pWdpYQyRLzP6bPwA"
  },
  "19-a-stepped-knob-on-a-mastering-eq": {
   "w": 999,
@@ -190,7 +208,8 @@
    800,
    999
   ],
-  "tint": "#605a53"
+  "tint": "#605a53",
+  "lqip": "data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAADQBQCdASoUABkAPt1orFEopaQiqAgBEBuJZQC06dwLg2MzbZH8Z5BJ0QUPAkAmqt2XaSX08IoAAP3u3ia3oIuc74uM7gzwq/vUfkIoHf4yE0chi9LNPLa3DOpMV3NcBqFoigFb+bbafDU4WTlOLT390a4M0CPnlPh0ILY9eMuboi1UiWxVbF3wiIK4j4pYazIpIyR4B7B7HceYIozbPEfQ9rChYsDq3tR6ZYhYqAvHAd6b84zD5yjOqQor0uG8K0EqBznkMaDIfjnJ1QAAAA=="
  },
  "20-room-c-with-the-blinds-half-open": {
   "w": 1372,
@@ -200,7 +219,8 @@
    800,
    1372
   ],
-  "tint": "#8a8074"
+  "tint": "#8a8074",
+  "lqip": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABwAwCdASoUAA0APt1apkyopSOiMAgBEBuJYwCsACLAbDAmx1gA/us2MDgOc04viib9mpj+2xVBnDD0b6lWMXdCBPtLR8J1mCkMEdD9s+7E+jz8oIkvuyOzTO9bDDi/VRNlUcAzInqu1ErxCZaQAA=="
  },
  "21-the-vinyl-cutting-lathe-mid-cut": {
   "w": 1372,
@@ -210,7 +230,8 @@
    800,
    1372
   ],
-  "tint": "#887f73"
+  "tint": "#887f73",
+  "lqip": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBfNDgBgk/i//LQVJ5D9QAD+3rSZI7Hr5N2IlKH85l+l9rPObb2t6LFidw77i+cshPDqedlJEHELlT5z1o9EpwbEznr0kS1f+2pLz59ODI8goIkqC07BVX4UFmgcNueStnJ+n9YuD6eAAAA="
  },
  "22-one-monitor-at-dusk": {
   "w": 999,
@@ -220,7 +241,8 @@
    800,
    999
   ],
-  "tint": "#615d58"
+  "tint": "#615d58",
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwBACdASoUABkAPt1iqU4opaOiMBgIARAbiWUAvdAQ3LVJKNKoZnEw25bgLHY9vwAA4bXWzFSwbVSjrtrST7vVmEWj2Y1rsCKRf7mc6JLuew0Rm1j607/20Ydl3iXkZc7FVV0iGE5Z0/tbP3S7meO5zVFTp+MHT2QFlmGPJEAAAA=="
  },
  "23-the-vocal-booth-door-ajar-at-night": {
   "w": 964,
@@ -230,7 +252,8 @@
    800,
    964
   ],
-  "tint": "#3f2e1c"
+  "tint": "#3f2e1c",
+  "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQBACdASoUABsAPt1cqU0opSQiKA1REBuJZACdABEcyQhTEH+zzrTplFynh4AA/vDTVJ4eyvwsWTcQNXMIGhKyxoh++YiK5CHaq2q8ZfmuaNlxigUaCrbu3t8Tg8XneCs5T5btn1n1NmlYUcxErLoy9xKVHe6n8GqtvAAA"
  },
  "24-a-condenser-mic-in-the-booth": {
   "w": 999,
@@ -240,7 +263,8 @@
    800,
    999
   ],
-  "tint": "#2b2b27"
+  "tint": "#2b2b27",
+  "lqip": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQBACdASoUABkAPt1iqE2opaOiMBgIARAbiWcAzNAQ721qguO7/KpGQT+IhQAA/tp1yej0+F3E4/XZ/ItD6U0QvmJJkfz1DDGKqi6PFNzrwcWSNrFIgRKWyuTyeAAA"
  },
  "25-a-waveform-glowing-on-a-screen-in-the-dark": {
   "w": 999,
@@ -250,7 +274,8 @@
    800,
    999
   ],
-  "tint": "#222d2b"
+  "tint": "#222d2b",
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACwBACdASoUABkAPt1irU8opaSiKAqpEBuJQBbZAiObLjLtVvqwF4R56TeUnmWwAP71b7/iqfRc+hdMN49rzinrht7aWKS34Lh1NRna2l/+ci8CdG2kWZYzM6Z7BUldydyMinOlVJY+aw3BbZndqMaHOT1u9I08QAQgleTwZ0xio2GTtBkL07QZSIvTufLZO8Izw1UkBvOwk18Vr1ChbBVVJevclKTC/2z3HyQAAAA="
  },
  "26-the-annex-corridor-between-booths": {
   "w": 1372,
@@ -260,7 +285,8 @@
    800,
    1372
   ],
-  "tint": "#282721"
+  "tint": "#282721",
+  "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAwCdASoUAA0APt1apkyopSOiMAgBEBuJZQC06B9TSpPx9SV25hAA/vMksluW8ESrhMeJFpVwKW2DbsEyH20ZYLlGDqLgKNoMtucfHDVAAA=="
  },
  "27-a-singer-in-headphones-from-behind": {
   "w": 999,
@@ -270,7 +296,8 @@
    800,
    999
   ],
-  "tint": "#2a2219"
+  "tint": "#2a2219",
+  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQBACdASoUABkAPt1kqU+opaOiKAqpEBuJYwDCgBIyFQ1wGCaUYztwTEJLpXO4NAD+8tm80j4bYf6Vy7lPI0UoI4+TFIMyuDkEFQXj8jF49m+vVxf773oNHp43XmSmXcrcQitMkdu8WrsWv3CFjr2ejzKO0jhC3K7gAA=="
  },
  "28-light-through-a-pop-filter": {
   "w": 1372,
@@ -280,7 +307,8 @@
    800,
    1372
   ],
-  "tint": "#3f3930"
+  "tint": "#3f3930",
+  "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoUAA0APt1cpkyopSOiMAgBEBuJZwAAW+tBry36hVkAAP7kHruW6MVW1DFtVi1FAqtnsucEQ5guP8kPYpOV6ZTkDwAAAA=="
  },
  "29-an-editor-working-late-seen-from-behind": {
   "w": 1372,
@@ -290,7 +318,8 @@
    800,
    1372
   ],
-  "tint": "#272722"
+  "tint": "#272722",
+  "lqip": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABwAwCdASoUAA0APt1cpkyopSOiMAgBEBuJZwAAXBuWW0WSjAAA/u8+boNc+/twTwU2+yL5u/QiJO49j4atL1oJer6591/Rg/2JZHX7/fWGzYAWstjJFAAA"
  },
  "30-a-box-of-old-cassettes-waiting-for-restoration": {
   "w": 1126,
@@ -300,7 +329,8 @@
    800,
    1126
   ],
-  "tint": "#5c4a38"
+  "tint": "#5c4a38",
+  "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAACwBQCdASoUABQAPt1orFEopaQiqAgBEBuJYgC7MyS200ic4W+5Z9UVsNZ8wCOGEYiAD9ahTwAA/u9hhb3yEDACEkdaKFDoKd/U0LAG+pm07q47I4Dewng9RwQ7BxakGjsOn/CzVCkEfcPcoTqCfj4pBH/aNBK2FrCnWG7OJ64E48GB3u53G1ZPfQ14HCoPw5DE3x9KZ8wGfnPqb+5pLe090bVAaeKl1A8/HBbp6wpG/Ow3V64c63KzwAA="
  },
  "31-inside-the-microphone-locker": {
   "w": 1372,
@@ -310,7 +340,8 @@
    800,
    1372
   ],
-  "tint": "#3c291c"
+  "tint": "#3c291c",
+  "lqip": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAwCdASoUAA0APt1cpkyopSOiMAgBEBuJYwCdMoADYIk9C/tYJcMAAP7kXZFmVWXcgJq1KZrTz4zzshB9uVRWaffUYZZh9fG/74hbNrsuj9l3PlgzzzjubH5oCxF4UtkdgY7ROPsAAA=="
  },
  "32-patch-bay-and-outboard-rack": {
   "w": 999,
@@ -320,7 +351,8 @@
    800,
    999
   ],
-  "tint": "#504435"
+  "tint": "#504435",
+  "lqip": "data:image/webp;base64,UklGRtwAAABXRUJQVlA4INAAAADwBACdASoUABkAPt1mq1EopSOiqAgBEBuJQBOmW1jAM9ZGvThsvj0foN4RwDbsR4AA/u0ax1w0u7BN0eOBvv0J/4Vc4nLzTXC3liHQGhb1ccqpovWqj0qGF2unwAKScmtJfTvZyfmNVjxOjuYk/xe3PW5XWA320jYZ5WyQ4WBNkr324aqra7vBAGkTnebVMu5Qd/GjyVuwUq2VeyDPP8fPDAJY7pSqD7JaJPz+GhlxDbst0YapI4JVgXu6zeiZKAqrieMah67ABAcErlEKGoAA"
  },
  "33-the-tech-bench-mid-repair": {
   "w": 1126,
@@ -330,7 +362,8 @@
    800,
    1126
   ],
-  "tint": "#675541"
+  "tint": "#675541",
+  "lqip": "data:image/webp;base64,UklGRsQAAABXRUJQVlA4ILgAAADQBACdASoUABQAPt1ipk6opaMiKA1REBuJQBWGZfy4IZa/3DfgaMnpiPXgQOzEAAD3212SgUJG9oouhr2Ken8IhMtqPRwx8+XbgkOtUgukUElXYyoCaBSn0FQmy4pIruDEpD4O1RL4vZSb1eLt+tn3UXEMg3CpfO++7ySF6IS75juSp9N2XUm4cv8dDnxPdpE+Z+VD9ky1UoE7dqqIhYwFsWgulNZD54GjI46JzoQU7xpjcLQEEAAA"
  },
  "34-the-mill-kitchen-in-late-sun": {
   "w": 1372,
@@ -340,7 +373,8 @@
    800,
    1372
   ],
-  "tint": "#785f4b"
+  "tint": "#785f4b",
+  "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAAAQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBOgA/C0LKf2gTUzB8GUAAD+t5AYZ9ZaH9TNuwbLlKB6zICOlcfKXFdAgsTEk/waphg6hjrr7nZiJfn1uuGHElb3ZjzgiPPBCtl/TpBPQ5p6Gl7fBjX8GuAtkcmMeJLXiab+GAAAAA=="
  },
  "35-a-break-on-the-lounge-sofa": {
   "w": 1684,
@@ -351,7 +385,8 @@
    1200,
    1684
   ],
-  "tint": "#614c39"
+  "tint": "#614c39",
+  "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACQAwCdASoUAAkAPt1cpkyopSOiMAgBEBuJQBOgMWqa+GsAQaZcAP5PeDaAAuiyQ9lcqFki4TwpETgRfLhfGqnLtOQ9lh3G50P4YmBJukO/cm1kVAE5Ra6R79LyP6Yd5nxx/yhkGAaFBsHLQdJZn+KaIqCTfAisRkAAAA=="
  },
  "36-test-pressings-on-the-kitchen-table": {
   "w": 1496,
@@ -362,7 +397,8 @@
    1200,
    1496
   ],
-  "tint": "#8d7b68"
+  "tint": "#8d7b68",
+  "lqip": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADQBACdASoUAAsAPt1apkyopSOiMAgBEBuJYgCdMoBuwLT1dtEntD41K4dvuM0mAAD6nWvytjGMh+x1paNr7uKpc23+ZjZprqoLFEtph+jCNyA7HVIrCdqcQfLssyzEwKCNEJD/yjTpjmPtHxu/CC+f526p16MovpjcvyJf2EMacYjNzxmHaAAA"
  },
  "37-tracking-guitar-by-the-big-window": {
   "w": 999,
@@ -372,7 +408,8 @@
    800,
    999
   ],
-  "tint": "#716357"
+  "tint": "#716357",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAADwBACdASoUABkAPt1irE8opaQiKAqpEBuJYwCsAAx+RrNsvK1Vc8GfNomSFmw6gAAA/u1vTZNSXBcojMsHuRY9fMJVCgnRBABQMhmlQ4kyFd0HRrMHfBZ13hbTItVb3/8WXSgmgIotcG3fTicOe4i/YrI0h/HTS40TMGcl0JSOlcm5KkGh1i+qX+8t8RqiQALRo+wgzb4aZOnPDlVThgvj5IUh2yqH3ERFWMbrEui+dnWMAAA="
  },
  "38-the-empty-spice-mill-floor-in-2011": {
   "w": 1372,
@@ -382,7 +419,8 @@
    800,
    1372
   ],
-  "tint": "#5c5146"
+  "tint": "#5c5146",
+  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwAwCdASoUAA0APt1cpkyopSOiMAgBEBuJZwAAYf7i/GpW6g+lAAD+8ZGhp8dxPD3cWGzR0JNr2jn1Wr+lQ+mQwc1aqy/tp6Q82fJQlX565Me9XYjq9zy2XAZSOqesnx0I3o2zedsmDZvaylnf/4P+RRjZGAAA"
  },
  "39-the-first-garage-setup-in-emeryville": {
   "w": 1062,
@@ -392,7 +430,8 @@
    800,
    1062
   ],
-  "tint": "#60584d"
+  "tint": "#60584d",
+  "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADwBACdASoUABQAPt1orFCopaQiqAgBEBuJZQDKABF+5P/JWSUcdaWvHuqYkpaRvQAA/cIRe+zb6ZDr+eBlyjImY/KIGZnRKiY7mzeYwX1huQ9xc4UrGig5NuNMFwenrQYAUXGPoDZqZ6nTicry615x2lmrap0AQ0mU3YrZ14LErJe3sq0AtEOIFc3wBYRSN2sGnRfPRvnR8wsAAAA="
  },
  "40-scaffolding-in-the-live-room-2012": {
   "w": 999,
@@ -402,7 +441,8 @@
    800,
    999
   ],
-  "tint": "#584b3e"
+  "tint": "#584b3e",
+  "lqip": "data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACQBQCdASoUABkAPt1mq1EopSOiqAgBEBuJZwC/OBBR+eReRic8fj9c5TTWypqbb2U5/ZE4AAD+8tyK96le8ZVc0ICoYWynHUjFJ3PIJCfqHChVDbtzNbiLdjO3pPfGp6FAEY44Te07zGzZP3k0QPbcwgd5zodfeZpnjSVqm0tBx5JwMJyn/IIR19PBiMm9DrT6gBBZUFQ9VG2KNC1XPl4UNRVrZaKR9koL5o3VYAA="
  },
  "41-bay-water-at-night-under-a-single-pier-light": {
   "w": 1126,
@@ -412,7 +452,8 @@
    800,
    1126
   ],
-  "tint": "#16120e"
+  "tint": "#16120e",
+  "lqip": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAwCdASoUABQAPt1epkyopSOiMAgBEBuJZQDKACG6tt8F/70KAAD+9omhBSSImbTUjIyFX94Y1sEFABQMisG9nrnTaP1djgAAAA=="
  },
  "42-a-ferry-deck-rail-in-the-dark": {
   "w": 1126,
@@ -422,7 +463,8 @@
    800,
    1126
   ],
-  "tint": "#403a35"
+  "tint": "#403a35",
+  "lqip": "data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAQBQCdASoUABQAPt1orFEopaQiqAgBEBuJZQC4rAgOUyQqAwn3wP4xmo3nWnJ+TLugAP71bCOKv3wt1RZrrQvA9PEf/z919CuKi/z/LfRGUe2vrJ4pMQi2SJAqaTZXBaFeOOVMQk/fXVX1mglNei1+BPLPE41ZHnF3OH3ydRxWLG3EgBWfS+isEENfu8bITAJ05OsY+lvDIkU/0/ouqEyPLOmPQ62JGFfcqbW5jXVxL7TIAAA="
  },
  "43-a-neon-sign-blurred-through-a-wet-window": {
   "w": 1126,
@@ -432,7 +474,8 @@
    800,
    1126
   ],
-  "tint": "#53291f"
+  "tint": "#53291f",
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoUABQAPt1eqE2opSQiKA1REBuJaADI1Ay9TQh5NJu8tUmbAAD+741XNkX7oPvaVQrqFC0HGHnwCNo1qGiI57lZ6FSl0PV6B7aPSL5N0TiRQI/lvkNKuH+NnnnQ6X1hduc5l9WXkZ3iwUW+RlkQAA=="
  },
  "44-freeway-light-trails-under-an-overpass": {
   "w": 1126,
@@ -442,7 +485,8 @@
    800,
    1126
   ],
-  "tint": "#291a11"
+  "tint": "#291a11",
+  "lqip": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwBACdASoUABQAPtlWpEyoJKOiN/VYAQAbCUAW9wIeBatHwZ3lbXHqRKMH/JqctAAA/vaFZcsfHaAl8PRoN70zUNL3yo6yd30b97UH6CyS0v2+h51XH7VQ6Z3MxqaP2ozcuXUDETaZ+BqhA8YIKAAA"
  },
  "45-a-weed-growing-from-a-crack-in-a-lit-car-park": {
   "w": 1126,
@@ -452,7 +496,8 @@
    800,
    1126
   ],
-  "tint": "#63533f"
+  "tint": "#63533f",
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACwBACdASoUABQAPt1eqE2opSQiKA1REBuJZQC7ABETF6Daq+SquKHdYkDlVtAAAP7y1mACzjs1KDfawLFGMDSgQfv1Hs1kdHyQNB2yqo1ro49KGx9ROM2Z2aVOs+xozw+zBVxjxQMcjHRgK8EgL/bZfeAAAA=="
  },
  "46-lake-water-and-a-stone-wall-in-flat-light": {
   "w": 1126,
@@ -462,7 +507,8 @@
    800,
    1126
   ],
-  "tint": "#c5c3bb"
+  "tint": "#c5c3bb",
+  "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABwBACdASoUABQAPs1SokynpKMiN/qoAPAZiWcAyFwhxGwOX309RIWPRtVPHAD+78lV1sGnWYBY4R+vzNlA6yXHDOUP9qiNGJPo9/ohOagbcrSCH5SoSgVAAAA="
  },
  "47-a-bridge-tower-disappearing-into-fog": {
   "w": 1126,
@@ -472,7 +518,8 @@
    800,
    1126
   ],
-  "tint": "#d3d2d1"
+  "tint": "#d3d2d1",
+  "lqip": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABwBACdASoUABQAPt1kpU8opaMiKA1REBuJZwAALnVTZrZ9dDDJcfayNtQWAAD+78p0EVzRICw+5LronpW7SDSObYuXfobU7SZebu/Mok33zrQUYcW4zNJNct+55wNPVwkmqwfgDHvGFG15uA+iTUOvBEhQAA=="
  },
  "48-rusted-shipping-cranes-against-a-pale-sky": {
   "w": 1126,
@@ -482,7 +529,8 @@
    800,
    1126
   ],
-  "tint": "#b4b0ad"
+  "tint": "#b4b0ad",
+  "lqip": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAADwBACdASoUABQAPt1orFCopaQiqAgBEBuJZwAEQq8gg2FwQiC8qxxfJQCqYK+QiAAA99C5PUhB6udGTq7sAvJWhm0r1OGPzPhMIw19/WlxxlHEgJHd6MUQHEEewbsnTMs82np5WhYbc1EecfmMMr25xqoZcWxcalF9UGA7XmpjR3/1f4aMsIxpxu6Sku7b/2Y/XdGQoProwB7o0sjO2mfqxDMo+YBDi76gXMXsABM+EAAA"
  },
  "49-a-headland-path-in-bright-sea-haze": {
   "w": 1126,
@@ -492,7 +540,8 @@
    800,
    1126
   ],
-  "tint": "#b9b0a0"
+  "tint": "#b9b0a0",
+  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQBACdASoUABQAPt1UpUyopCOiN/VYARAbiWUAwzQQ73n+naT64FKuHuUXwWoYgAD+83y4kbAYG/d1EoU8Brc4lqNg/Dp0r+QodyihhegoaklvRdqNkTvcuu+5+7jIBJjkl4w79pcsV/yluit2XFr2EPPkAAAA"
  },
  "50-salt-pond-colours-seen-from-above": {
   "w": 1126,
@@ -502,6 +551,7 @@
    800,
    1126
   ],
-  "tint": "#bfa791"
+  "tint": "#bfa791",
+  "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBACdASoUABQAPt1eqE2opSQjKA1REBuJQBWAAiSsFGjdRXwQt6d/Mn4AAP3NCGe/IGouBkRJ7jg/JsxNebN3SpvnLbsCY9FaPG6Fj+I6+w/7n8Nk3FDuUcSXJhirsy3UrYZnV7+Bu2QBF+8pZZorfsOscwAA"
  }
 }
