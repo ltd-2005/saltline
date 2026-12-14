@@ -35,27 +35,34 @@ for old in glob.glob(os.path.join(OUT, '*.jpg')):
 for p in DATA['photos']:
     w, h = size_for(p['ratio'])
     base = TINTS.get(p['batch'], (90, 90, 90))
-    img = Image.new('RGB', (w, h), base)
+    # full-bleed stand-in: an off-centre pool of light plus grain, filling the whole frame,
+    # with the number and caption printed straight onto it (no inner frame)
+    import random
+    rnd = random.Random(p['n'])
+    cx, cy = w * (0.35 + 0.3 * rnd.random()), h * (0.3 + 0.4 * rnd.random())
+    small_w, small_h = max(8, w // 8), max(8, h // 8)
+    lo = Image.new('RGB', (small_w, small_h))
+    px = lo.load()
+    for yy in range(small_h):
+        for xx in range(small_w):
+            dx, dy = (xx * 8 - cx) / w, (yy * 8 - cy) / h
+            k = max(0.0, 1 - (dx * dx + dy * dy) ** 0.5 * 1.5)
+            f = 0.62 + 0.55 * k
+            px[xx, yy] = tuple(max(0, min(255, int(v * f))) for v in base)
+    img = lo.resize((w, h), Image.BICUBIC)
+    noise = Image.effect_noise((w, h), 18).convert('RGB')
+    img = Image.blend(img, noise, 0.06)
     d = ImageDraw.Draw(img)
-    # soft diagonal gradient + fine scanlines, so it reads as "image" not "box"
-    for y in range(0, h, 2):
-        k = y / h
-        c = tuple(max(0, min(255, int(v * (0.82 + 0.3 * (1 - k))))) for v in base)
-        d.line([(0, y), (w, y)], fill=c)
     dark = sum(base) / 3 < 120
     ink = (243, 242, 238) if dark else (12, 12, 11)
-    accent = (255, 74, 20)
-    big = font(int(min(w, h) * 0.2))
-    small = font(max(18, int(min(w, h) * 0.035)))
     num = str(p['n']).zfill(2)
-    d.text((int(w * 0.28), int(h * 0.27)), num, font=big, fill=ink)
-    # crop guide: middle band most crops keep
-    d.rectangle([int(w * 0.25), int(h * 0.25), int(w * 0.75), int(h * 0.75)], outline=accent, width=max(2, w // 400))
-    lines = [p['caption'], f"{p['ratio']}  ·  {p['batch']}", p['page']]
-    small = font(max(14, int(min(w, h) * 0.024)))
-    y = int(h * 0.72) - len(lines) * int(small.size * 1.4)
+    big = font(int(min(w, h) * 0.42))
+    d.text((int(w * 0.06), int(h - min(w, h) * 0.5)), num, font=big, fill=ink)
+    small = font(max(16, int(min(w, h) * 0.03)))
+    lines = [p['caption'], f"{p['ratio']}  ·  {p['batch']}"]
+    y = int(min(w, h) * 0.06)
     for ln in lines:
-        d.text((int(w * 0.28), y), ln[:int(w * 0.44 / (small.size * 0.6))], font=small, fill=ink)
+        d.text((int(w * 0.06), y), ln[:int(w * 0.85 / (small.size * 0.6))], font=small, fill=ink)
         y += int(small.size * 1.4)
     img.save(os.path.join(OUT, p['file']), 'JPEG', quality=72, optimize=True, progressive=True)
 

@@ -1,6 +1,6 @@
 /* ═════════════════════════ Loader ═════════════════════════ */
 .loader {
-  position: fixed; inset: 0; z-index: 200; background: var(--paper);
+  position: fixed; inset: 0; z-index: 200; background: var(--paper); color: var(--ink);
   display: grid; place-items: center; font-size: var(--t-s);
 }
 .is-returning .loader { display: none; }
@@ -15,7 +15,12 @@
   display: flex; gap: 1rem; opacity: 0; pointer-events: none;
 }
 .loader.is-ready .loader__enter { pointer-events: auto; }
-.loader__btn span { position: relative; }
+@media (max-width: 760px) {
+  .loader__row { grid-template-columns: 1fr; justify-items: center; gap: 1.6rem; padding-inline: var(--pad); }
+  .loader__side, .loader__side--r { text-align: center; }
+  .loader__side--r { order: 3; }
+  .loader__enter { flex-direction: column; align-items: center; top: calc(50% + 7rem); }
+}
 .loader__hint { position: absolute; bottom: 3rem; left: 0; right: 0; text-align: center; opacity: 0.6; }
 
 /* ═════════════════════════ Fader wipe (page transitions) ═════════════════════════ */
@@ -31,7 +36,7 @@ html.is-arriving .wipe i { transform: scaleY(1); }
 .cursor__dot { width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--accent); }
 .cursor__ring {
   width: 3.6rem; height: 3.6rem; margin: -1.8rem 0 0 -1.8rem; border-radius: 50%;
-  border: 1px solid var(--ink-50); display: grid; place-items: center;
+  border: 1px solid color-mix(in srgb, var(--fg) 50%, transparent); display: grid; place-items: center;
   transition: width 0.45s var(--ease-out), height 0.45s var(--ease-out), margin 0.45s var(--ease-out), background-color 0.3s, border-color 0.3s;
   mix-blend-mode: difference; border-color: rgba(255,255,255,0.6);
 }
@@ -39,7 +44,7 @@ html.is-arriving .wipe i { transform: scaleY(1); }
 .cursor.is-hover .cursor__ring { width: 6.4rem; height: 6.4rem; margin: -3.2rem 0 0 -3.2rem; }
 .cursor.is-label .cursor__ring { width: 8.4rem; height: 8.4rem; margin: -4.2rem 0 0 -4.2rem; background: var(--paper); border-color: transparent; mix-blend-mode: normal; }
 .cursor.is-label .cursor__label { opacity: 1; transform: none; }
-.cursor.is-down .cursor__ring { transform-origin: center; scale: 0.85; }
+/* press shrink is folded into the JS transform: a CSS scale here would also scale the translate and throw the ring up-left */
 .cursor.is-hidden { opacity: 0; }
 @media (hover: none), (pointer: coarse) { .cursor { display: none; } }
 @media (hover: hover) and (pointer: fine) { html.has-cursor, html.has-cursor a, html.has-cursor button { cursor: none; } html.has-cursor .loader { cursor: auto; } html.has-cursor .loader button { cursor: pointer; } }
@@ -54,7 +59,7 @@ html.is-arriving .wipe i { transform: scaleY(1); }
   display: grid; place-items: center; width: 4.4rem; height: 4.4rem; border-radius: var(--radius);
   background: var(--accent); color: var(--white); font-size: 2.2rem; font-weight: 600;
 }
-.hud__meta { display: flex; flex-direction: column; gap: 0.2rem; background: var(--paper); padding: 0.4rem 0.6rem; border-radius: var(--radius); }
+.hud__meta { display: flex; flex-direction: column; gap: 0.2rem; background: var(--paper); color: var(--ink); padding: 0.4rem 0.6rem; border-radius: var(--radius); }
 .hud__inst { font-weight: 600; }
 .hud__help { opacity: 0.55; }
 
@@ -110,7 +115,7 @@ html.is-arriving .wipe i { transform: scaleY(1); }
 .row__arrow { grid-column: 12; text-align: right; font-family: var(--f-mono); font-size: var(--t-m); }
 .row__band {
   position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 2;
-  background: var(--ink); color: var(--paper); clip-path: inset(50% 0 50% 0);
+  background: var(--fg); color: var(--bg); clip-path: inset(50% 0 50% 0);
 }
 .dark .row__band, .rows--menu .row__band { background: var(--paper); color: var(--ink); }
 .row__band .marquee { position: absolute; inset: 0; align-items: center; }
@@ -148,9 +153,9 @@ html.is-arriving .wipe i { transform: scaleY(1); }
 
 /* ═════════════════════════ Buttons & links ═════════════════════════ */
 .btn, .loader__btn, .pill__cta {
-  --shadow: var(--ink);
+  --shadow: color-mix(in srgb, #5a1803 calc(var(--mix) * 100%), var(--ink));
   position: relative; display: inline-flex; align-items: center; gap: 1rem; isolation: isolate;
-  padding: 1.1rem 1.8rem; border-radius: 0.5rem; background: var(--ink); color: var(--paper); font-size: var(--t-s); white-space: nowrap;
+  padding: 1.1rem 1.8rem; border-radius: 0.5rem; background: var(--fg); color: var(--bg); font-size: var(--t-s); white-space: nowrap;
   box-shadow: 0 0 0 0 var(--shadow);
   /* quick dissolve for colour; a small springy lift that leaves a hard shadow where the button was */
   transition: background-color 0.16s ease-out, color 0.16s ease-out,
@@ -160,16 +165,20 @@ html.is-arriving .wipe i { transform: scaleY(1); }
   background: var(--accent); color: var(--white);
   transform: translate(-0.35rem, -0.35rem); box-shadow: 0.35rem 0.35rem 0 0 var(--shadow);
 }
-.btn--line, .loader__btn--quiet { background: transparent; color: inherit; box-shadow: inset 0 0 0 1px currentColor, 0 0 0 0 var(--shadow); }
+.btn--line { background: transparent; color: inherit; box-shadow: inset 0 0 0 1px currentColor, 0 0 0 0 var(--shadow); }
+.loader .loader__btn { background: var(--ink); color: var(--paper); --shadow: var(--ink); }
+.loader .loader__btn:hover { background: var(--accent); color: var(--white); }
+.loader .loader__btn--quiet { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px currentColor, 0 0 0 0 var(--shadow); }
 .btn--line:hover, .loader__btn--quiet:hover { box-shadow: inset 0 0 0 1px var(--accent), 0.35rem 0.35rem 0 0 var(--shadow); }
 .dark .btn { background: var(--paper); color: var(--ink); --shadow: #5a1803; }
 .dark .btn--line { background: transparent; color: inherit; }
 .dark .btn:hover { color: var(--white); background: var(--accent); }
 .btn .arrow { font-family: var(--f-mono); }
 /* text roll: the label rolls up and a copy rolls in from below */
-.roll { position: relative; display: inline-block; overflow: hidden; vertical-align: top; line-height: 1.25; padding-block: 0.05em; }
+.roll { position: relative !important; display: inline-block; overflow: hidden; height: 1.35em; vertical-align: top; line-height: 1.25; padding-block: 0.05em; }
 .roll__a, .roll__b { display: block; transition: transform 0.42s cubic-bezier(0.65, 0, 0.35, 1); }
-.roll__b { position: absolute; left: 0; top: 100%; padding-block: inherit; }
+.roll > .roll__a { position: relative; }
+.roll > .roll__b { position: absolute; left: 0; top: 100%; padding-block: inherit; }
 :is(.btn, .loader__btn, .pill__cta):hover .roll__a, :is(.btn, .loader__btn, .pill__cta):hover .roll__b { transform: translateY(-100%); }
 [data-hover-line] { position: relative; display: inline-block; }
 [data-hover-line]::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: right; transition: transform 0.6s var(--ease-out); }
@@ -229,7 +238,7 @@ html.is-arriving .wipe i { transform: scaleY(1); }
 }
 
 /* ═════════════════════════ Cards ═════════════════════════ */
-.card { position: relative; border-radius: var(--radius); background: var(--white); padding: 2rem; transform-style: preserve-3d; will-change: transform; }
+.card { position: relative; border-radius: var(--radius); background: var(--white); color: var(--ink); padding: 2rem; transform-style: preserve-3d; will-change: transform; }
 .card__glare { position: absolute; inset: 0; border-radius: inherit; pointer-events: none; background: radial-gradient(40rem circle at var(--gx, 50%) var(--gy, 50%), rgba(255,255,255,0.35), transparent 40%); opacity: 0; transition: opacity 0.4s; mix-blend-mode: soft-light; }
 .card:hover .card__glare { opacity: 1; }
 .dark .card { background: #171716; }

@@ -455,7 +455,7 @@ Square abstract photographs of Bay Area textures after dark. Deep blacks, one st
 
 - **File:** `42-a-ferry-deck-rail-in-the-dark.jpg`
 - **Where:** Home, Recent work wall (Ada Sol, "Night Ferry")
-- **Shape:** 1:1. Crops: square 1:1 file; Recent work wall tile cropped to 1:1.
+- **Shape:** 1:1. Crops: square 1:1 file; Recent work wall tile cropped to 1:1; Recent work wall tile on home, cropped to 3:4.
 - **People:** none
 
 > A white-painted ferry deck rail at night, wet with spray, city lights reduced to soft bokeh behind. COMPOSITION: The rail entering low from the left at a steep angle, bokeh clustered upper right. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. EDGE TO EDGE: the photograph fills the whole 1:1 canvas to every edge, with no border, frame, watermark or text. 1:1 aspect ratio.
@@ -464,7 +464,7 @@ Square abstract photographs of Bay Area textures after dark. Deep blacks, one st
 
 - **File:** `43-a-neon-sign-blurred-through-a-wet-window.jpg`
 - **Where:** Home, Recent work wall (Nightjar Assembly, "Telegraph")
-- **Shape:** 1:1. Crops: square 1:1 file; Recent work wall tile cropped to 4:5.
+- **Shape:** 1:1. Crops: square 1:1 file; Recent work wall tile cropped to 4:5; Recent work wall tile on home, cropped to 4:5.
 - **People:** none
 
 > A red and white neon shop sign (no readable letters) seen blurred through a rain-streaked window at night. COMPOSITION: The glow off-centre left, rain streaks running at a slight slant. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. EDGE TO EDGE: the photograph fills the whole 1:1 canvas to every edge, with no border, frame, watermark or text. 1:1 aspect ratio.
@@ -482,7 +482,7 @@ Square abstract photographs of Bay Area textures after dark. Deep blacks, one st
 
 - **File:** `45-a-weed-growing-from-a-crack-in-a-lit-car-park.jpg`
 - **Where:** Works, gallery (Kilo Ortega, "Concrete Garden")
-- **Shape:** 1:1. Crops: square 1:1; Recent work wall tile on home, cropped to 1:1.
+- **Shape:** 1:1. Crops: square 1:1; Recent work wall tile on home, cropped to 4:5.
 - **People:** none
 
 > A single weed with leaves growing from a crack in concrete, lit hard by a sodium lamp at night, long shadow. COMPOSITION: Plant slightly right of centre, crack running diagonally, shadow stretching to the top left. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. EDGE TO EDGE: the photograph fills the whole 1:1 canvas to every edge, with no border, frame, watermark or text. 1:1 aspect ratio.
@@ -495,7 +495,7 @@ Square abstract photographs of Bay Area textures by day: fog, salt, concrete, wa
 
 - **File:** `46-lake-water-and-a-stone-wall-in-flat-light.jpg`
 - **Where:** Home, Recent work wall (The Low Bridges, "Merritt")
-- **Shape:** 1:1. Crops: square 1:1 file; Recent work wall tile cropped to 4:3; Recent work wall tile on home, cropped to 3:4.
+- **Shape:** 1:1. Crops: square 1:1 file; Recent work wall tile cropped to 4:3; Recent work wall tile on home, cropped to 4:3.
 - **People:** none
 
 > Pale lake water lapping against an old stone embankment in flat overcast light, a few birds as tiny marks far away. COMPOSITION: Embankment edge running diagonally from bottom left, water filling most of the frame. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. EDGE TO EDGE: the photograph fills the whole 1:1 canvas to every edge, with no border, frame, watermark or text. 1:1 aspect ratio.
@@ -504,7 +504,7 @@ Square abstract photographs of Bay Area textures by day: fog, salt, concrete, wa
 
 - **File:** `47-a-bridge-tower-disappearing-into-fog.jpg`
 - **Where:** Home, Recent work wall (June & The Overpass, "Fog Index")
-- **Shape:** 1:1. Crops: square 1:1 file; Recent work wall tile cropped to 1:1.
+- **Shape:** 1:1. Crops: square 1:1 file; Recent work wall tile cropped to 1:1; Recent work wall tile on home, cropped to 1:1.
 - **People:** none
 
 > A steel suspension bridge tower fading into dense white fog, only the lower part visible, cables vanishing upward. COMPOSITION: The tower right of centre and leaning slightly from a low angle, empty fog on the left. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. EDGE TO EDGE: the photograph fills the whole 1:1 canvas to every edge, with no border, frame, watermark or text. 1:1 aspect ratio.
@@ -522,7 +522,7 @@ Square abstract photographs of Bay Area textures by day: fog, salt, concrete, wa
 
 - **File:** `49-a-headland-path-in-bright-sea-haze.jpg`
 - **Where:** Works, gallery (Halyard, "Point Bonita")
-- **Shape:** 1:1. Crops: square 1:1; Recent work wall tile on home, cropped to 16:10; marquee photo pill on works, about 2:1, keeps the middle half of the height.
+- **Shape:** 1:1. Crops: square 1:1; Recent work wall tile on home, cropped to 1:1; marquee photo pill on works, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > A narrow dirt path over a coastal headland disappearing into bright sea haze, dry grass, a weathered fence post. COMPOSITION: Path curving away from the bottom right, the fence post slightly left and leaning. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 1:1 canvas to every edge, with no border, frame, watermark or text. 1:1 aspect ratio.
@@ -531,7 +531,7 @@ Square abstract photographs of Bay Area textures by day: fog, salt, concrete, wa
 
 - **File:** `50-salt-pond-colours-seen-from-above.jpg`
 - **Where:** Works, gallery (Theo Asante, "Mile 0")
-- **Shape:** 1:1. Crops: square 1:1; Recent work wall tile on home, cropped to 4:5; marquee photo pill on works, about 2:1, keeps the middle half of the height.
+- **Shape:** 1:1. Crops: square 1:1; Recent work wall tile on home, cropped to 16:10; marquee photo pill on works, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > Aerial view of South Bay salt evaporation ponds in pale rust and mint tones, separated by thin levees. COMPOSITION: Levees crossing at irregular angles, no line level with the frame. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 1:1 canvas to every edge, with no border, frame, watermark or text. 1:1 aspect ratio.

@@ -148,11 +148,13 @@ export function initCursor() {
   if (!c) return;
   html.classList.add('has-cursor');
   const dot = c.querySelector('.cursor__dot'), ring = c.querySelector('.cursor__ring'), label = c.querySelector('.cursor__label');
-  let rx = -100, ry = -100;
+  let rx = -100, ry = -100, sc = 1;
   gsap.ticker.add(() => {
     rx += (pointer.x - rx) * 0.18; ry += (pointer.y - ry) * 0.18;
+    sc += ((c.classList.contains('is-down') ? 0.85 : 1) - sc) * 0.25;
     dot.style.transform = `translate3d(${pointer.x}px, ${pointer.y}px, 0)`;
-    ring.style.transform = `translate3d(${rx}px, ${ry}px, 0)`;
+    // scale after the translate, around the ring's own centre, so it never drifts off the pointer
+    ring.style.transform = `translate3d(${rx}px, ${ry}px, 0) scale(${sc.toFixed(3)})`;
   });
   document.addEventListener('pointerover', (e) => {
     const t = e.target.closest('a, button, [data-cursor], input, label, .row');
@@ -212,13 +214,7 @@ export function initMenu() {
     });
   });
 
-  // pill hides while scrolling down fast, comes back on the way up
-  let hidden = false;
-  lenis?.on('scroll', ({ velocity, direction }) => {
-    if (open) return;
-    const want = direction > 0 && velocity > 12;
-    if (want !== hidden) { hidden = want; gsap.to(pill, { yPercent: hidden ? 180 : 0, duration: 0.7, ease: 'expo.out' }); }
-  });
+  // the pill stays put at all times
 }
 
 /* ───────────────────────── Hover and click sounds ───────────────────────── */
