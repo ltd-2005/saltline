@@ -1,8 +1,9 @@
+import { grid } from './grid.js';
 import { gsap, ScrollTrigger, SplitText, reduced, touch, scroll } from './core.js';
 import { pointer } from './pointer.js';
 import { sound } from './sound/engine.js';
 
-const GLYPHS = '▁▂▃▄▅▆▇█';
+const GLYPHS = '.:-=+*#%';  // scramble steps, all in DM Mono
 const q = (s, r = document) => [...r.querySelectorAll(s)];
 
 /* ───────────────────────── Scramble: text resolves out of meter bars ───────────────────────── */
@@ -70,6 +71,20 @@ function initText() {
       onComplete: () => { split.revert(); el.dispatchEvent(new Event('revealed')); },
     });
   });
+  // 3D drum: each letter starts lying back on a drum behind the line and flips up into
+  // place as the heading scrolls in, one after another. Scrubbed, so it follows the scroll.
+  q('[data-reveal="3d"]').forEach((el) => {
+    const split = SplitText.create(el, { type: 'words,chars', charsClass: 'c3', wordsClass: 'w3' });
+    el.classList.add('r3d');
+    const n = split.chars.length;
+    gsap.set(split.chars, { transformOrigin: '50% 50% -0.55em', rotateX: -105, z: -80, yPercent: 18, opacity: 0 });
+    gsap.to(split.chars, {
+      rotateX: 0, z: 0, yPercent: 0, opacity: 1, ease: 'power2.out',
+      rotateY: 0,
+      stagger: { each: 0.5 / n, from: 'start' },
+      scrollTrigger: { trigger: el, start: 'top 98%', end: 'top 48%', scrub: 0.9 },
+    });
+  });
   // dim → ink as you read: paragraph lights up word by word with scroll
   q('[data-reveal="read"]').forEach((el) => {
     const split = SplitText.create(el, { type: 'words' });
@@ -109,7 +124,7 @@ function initMedia() {
   });
   q('[data-reveal="blinds"]').forEach((el) => {
     const b = document.createElement('div'); b.className = 'blinds';
-    const n = +(el.dataset.blinds || 7);
+    const n = Math.max(2, Math.round(el.getBoundingClientRect().height / grid.cell)); // one blind per grid row
     b.innerHTML = '<i></i>'.repeat(n); el.appendChild(b);
     gsap.to(b.children, { scaleY: 0, duration: 1.1, ease: 'expo.inOut', stagger: 0.07, scrollTrigger: { trigger: el, start: 'top 82%', once: true }, onComplete: () => b.remove() });
     const img = el.querySelector('img');
@@ -118,7 +133,7 @@ function initMedia() {
   q('[data-reveal="pixels"]').forEach((el) => {
     const p = document.createElement('div'); p.className = 'pixels';
     const r = el.getBoundingClientRect();
-    const cols = 12, rows = Math.max(4, Math.round((cols * r.height) / Math.max(1, r.width)));
+    const cols = Math.max(2, Math.round(r.width / grid.cell)), rows = Math.max(2, Math.round(r.height / grid.cell)); // blocks the size of a grid cell
     p.style.gridTemplateColumns = `repeat(${cols}, 1fr)`; p.style.gridTemplateRows = `repeat(${rows}, 1fr)`;
     p.innerHTML = '<i></i>'.repeat(cols * rows); el.appendChild(p);
     gsap.to(p.children, { opacity: 0, duration: 0.05, stagger: { each: 0.012, from: 'random' }, scrollTrigger: { trigger: el, start: 'top 80%', once: true }, onComplete: () => p.remove() });

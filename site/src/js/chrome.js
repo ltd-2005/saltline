@@ -1,3 +1,4 @@
+import { grid } from './grid.js';
 import { gsap, lenis, reduced, touch } from './core.js';
 import { sound } from './sound/engine.js';
 import { pointer } from './pointer.js';
@@ -108,11 +109,14 @@ export function initTransitions() {
   const wipe = document.querySelector('.wipe');
   if (!wipe) return;
   const bars = [...wipe.children];
+  // the faders move in whole grid cells, so the blocks line up with the system grid
+  const snap = (v) => { const step = grid.cell / innerHeight; return Math.min(1, Math.max(0, Math.round(v / step) * step)); };
+  const blocky = { scaleY: snap };
   const order = (i) => [5, 2, 9, 0, 7, 3, 11, 6, 1, 10, 4, 8][i] * 0.035;
 
   if (html.classList.contains('is-arriving')) {
     gsap.set(bars, { scaleY: 1, transformOrigin: 'top' });
-    gsap.to(bars, { scaleY: 0, duration: 0.9, ease: 'expo.inOut', delay: 0.05, stagger: (i) => order(i), onComplete: () => html.classList.remove('is-arriving') });
+    gsap.to(bars, { scaleY: 0, duration: 0.9, ease: 'expo.inOut', delay: 0.05, modifiers: blocky, stagger: (i) => order(i), onComplete: () => html.classList.remove('is-arriving') });
     sound.enabled && sound.ui.whoosh(false);
   }
 
@@ -132,8 +136,8 @@ export function initTransitions() {
     gsap.set(bars, { transformOrigin: 'bottom' });
     // faders rise to uneven levels first, then all the way, like a mix being pushed up
     gsap.timeline({ onComplete: () => { sessionStorage.setItem('fl-transition', '1'); location.href = url.href; } })
-      .to(bars, { scaleY: () => 0.2 + Math.random() * 0.5, duration: 0.35, ease: 'expo.out', stagger: (i) => order(i) * 0.6 })
-      .to(bars, { scaleY: 1, duration: 0.45, ease: 'expo.inOut', stagger: (i) => order(i) * 0.4 }, 0.28);
+      .to(bars, { scaleY: () => 0.2 + Math.random() * 0.5, duration: 0.35, ease: 'expo.out', modifiers: blocky, stagger: (i) => order(i) * 0.6 })
+      .to(bars, { scaleY: 1, duration: 0.45, ease: 'expo.inOut', modifiers: blocky, stagger: (i) => order(i) * 0.4 }, 0.28);
   });
 
   window.addEventListener('pageshow', (e) => {

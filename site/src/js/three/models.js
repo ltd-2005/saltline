@@ -20,6 +20,7 @@ export const MODEL_FILES = {
   knob: null,
   headphones: null,
   tape: null,
+  deck: null,
 };
 export const KEEP_MATERIALS = false;
 
@@ -255,7 +256,102 @@ function tape() {
   return g;
 }
 
-export const BUILDERS = { mic, speaker, fader, vinyl, wave, knob, headphones, tape };
+
+// ── Reel-to-reel tape machine: the detailed one for the story section
+function deck() {
+  const g = new THREE.Group();
+  const W = 2.6, H = 2.2, D = 0.55;
+  // cabinet with a recessed front panel and side cheeks
+  const cab = new THREE.Mesh(new THREE.BoxGeometry(W, H, D), grey(0.32));
+  g.add(cab);
+  const panel = new THREE.Mesh(new THREE.BoxGeometry(W - 0.14, H - 0.14, 0.04), grey(0.2));
+  panel.position.z = D / 2 + 0.01; g.add(panel);
+  for (const sx of [-1, 1]) {
+    const cheek = new THREE.Mesh(new THREE.BoxGeometry(0.1, H + 0.08, D + 0.12), grey(0.55));
+    cheek.position.x = sx * (W / 2 + 0.05); g.add(cheek);
+  }
+  const front = D / 2 + 0.03;
+  // two reels with spokes, flanges and a wound pack of tape
+  const reels = [];
+  const makeReel = (x, pack) => {
+    const r = new THREE.Group();
+    const flange = new THREE.Mesh(new THREE.CylinderGeometry(0.56, 0.56, 0.025, 96), white());
+    flange.rotation.x = Math.PI / 2; flange.position.z = 0.12; r.add(flange);
+    for (let i = 0; i < 3; i++) {
+      const a = (i / 3) * Math.PI * 2 + 0.5;
+      const hole = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.13, 0.04, 32), grey(0.04));
+      hole.rotation.x = Math.PI / 2; hole.position.set(Math.cos(a) * 0.32, Math.sin(a) * 0.32, 0.125); r.add(hole);
+    }
+    const wound = new THREE.Mesh(new THREE.CylinderGeometry(pack, pack, 0.1, 96), grey(0.07));
+    wound.rotation.x = Math.PI / 2; wound.position.z = 0.06; r.add(wound);
+    const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.2, 6), grey(0.8));
+    hub.rotation.x = Math.PI / 2; hub.position.z = 0.14; r.add(hub);
+    const back = flange.clone(); back.position.z = 0.0; r.add(back);
+    r.position.set(x, 0.42, front);
+    g.add(r); reels.push(r);
+    return r;
+  };
+  makeReel(-0.66, 0.46);
+  makeReel(0.66, 0.3);
+  // head block, capstan, pinch roller and guides along the bottom
+  const heads = new THREE.Mesh(new THREE.BoxGeometry(0.7, 0.22, 0.16), grey(0.35));
+  heads.position.set(0, -0.42, front + 0.08); g.add(heads);
+  for (let i = 0; i < 3; i++) {
+    const h = new THREE.Mesh(new THREE.CylinderGeometry(0.05, 0.05, 0.16, 24), white());
+    h.position.set(-0.22 + i * 0.22, -0.3, front + 0.12); g.add(h);
+  }
+  const capstan = new THREE.Mesh(new THREE.CylinderGeometry(0.035, 0.035, 0.3, 16), grey(0.9));
+  capstan.rotation.x = Math.PI / 2; capstan.position.set(0.5, -0.34, front + 0.15); g.add(capstan);
+  const pinch = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.1, 0.12, 32), grey(0.2));
+  pinch.rotation.x = Math.PI / 2; pinch.position.set(0.62, -0.46, front + 0.12); g.add(pinch);
+  for (const x of [-1.05, 1.05]) {
+    const guide = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.14, 24), white());
+    guide.rotation.x = Math.PI / 2; guide.position.set(x, -0.3, front + 0.1); g.add(guide);
+  }
+  // the tape itself: reel → guide → heads → capstan → guide → reel
+  const path = [[-0.66, -0.04], [-1.05, -0.3], [-0.35, -0.24], [0.35, -0.24], [0.5, -0.3], [1.05, -0.3], [0.66, 0.12]];
+  for (let i = 0; i < path.length - 1; i++) {
+    const [x0, y0] = path[i], [x1, y1] = path[i + 1];
+    const len = Math.hypot(x1 - x0, y1 - y0);
+    const seg = new THREE.Mesh(new THREE.BoxGeometry(len, 0.012, 0.08), grey(0.12));
+    seg.position.set((x0 + x1) / 2, (y0 + y1) / 2, front + 0.11);
+    seg.rotation.z = Math.atan2(y1 - y0, x1 - x0); g.add(seg);
+  }
+  // two VU meters with needles
+  const needles = [];
+  for (const x of [-0.55, 0.0]) {
+    const box = new THREE.Mesh(new THREE.BoxGeometry(0.46, 0.26, 0.06), grey(0.3));
+    box.position.set(x, -0.78, front + 0.02); g.add(box);
+    const face = new THREE.Mesh(new THREE.BoxGeometry(0.4, 0.2, 0.02), white());
+    face.position.set(x, -0.78, front + 0.05); g.add(face);
+    const n = new THREE.Mesh(new THREE.BoxGeometry(0.008, 0.17, 0.01), grey(0.05));
+    n.geometry.translate(0, 0.085, 0);
+    n.position.set(x, -0.87, front + 0.065); g.add(n); needles.push(n);
+  }
+  // knobs and transport keys
+  const knobs = [];
+  for (let i = 0; i < 4; i++) {
+    const k = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.07, 0.08, 24), grey(0.25));
+    k.rotation.x = Math.PI / 2; k.position.set(0.42 + (i % 2) * 0.2, -0.7 - Math.floor(i / 2) * 0.17, front + 0.05);
+    g.add(k); knobs.push(k);
+  }
+  for (let i = 0; i < 5; i++) {
+    const key = new THREE.Mesh(new THREE.BoxGeometry(0.16, 0.07, 0.07), i === 2 ? grey(0.1) : white());
+    key.position.set(-0.74 + i * 0.2, -0.99, front + 0.04); g.add(key);
+  }
+  for (let i = 0; i < 18; i++) { // vent slots along the top edge
+    const v = new THREE.Mesh(new THREE.BoxGeometry(0.05, 0.012, 0.02), grey(0.15));
+    v.position.set(-0.85 + i * 0.1, 0.99, front + 0.01); g.add(v);
+  }
+  g.userData.update = (t, lvl, p, dt) => {
+    const d = (dt || 0.016) * (1.1 + lvl * 4);
+    reels[0].rotation.z -= d * 0.7; reels[1].rotation.z -= d;
+    needles.forEach((n, i) => { n.rotation.z = -0.55 + 0.35 * Math.abs(Math.sin(t * (2.1 + i * 0.7))) + lvl * 0.7; });
+  };
+  return g;
+}
+
+export const BUILDERS = { mic, speaker, fader, vinyl, wave, knob, headphones, tape, deck };
 
 function normalise(obj, size = 2.4) {
   const box = new THREE.Box3().setFromObject(obj);

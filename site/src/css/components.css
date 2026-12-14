@@ -395,3 +395,53 @@ section.mq-sec { padding-block: 10rem; }
 /* press: the button lands back into its shadow */
 .btn:active, .loader__btn:active, .pill__cta:active { transform: none; box-shadow: 0 0 0 0 var(--shadow); transition-duration: 0.08s; }
 .btn--line:active, .loader__btn--quiet:active { box-shadow: inset 0 0 0 1px var(--accent), 0 0 0 0 var(--shadow); }
+
+/* ═════════════════════════ Crossing marquees: two angled bands over a photo ═════════════════════════ */
+.mqx {
+  position: relative; overflow: clip; height: clamp(40rem, 64vh, 68rem);
+  display: grid; place-items: center; isolation: isolate; margin-block: 4rem;
+}
+.mqx__img {
+  position: relative; z-index: 0; width: min(28vw, 40vh); aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden; background: #2a2a27;
+}
+.mqx__band { position: absolute; left: -20%; right: -20%; top: 50%; z-index: 1; pointer-events: none; }
+.mqx__band .mq { padding-block: 1.2rem; pointer-events: auto; }
+.mqx__band--a { transform: translateY(-50%) translateY(-3.5rem) rotate(var(--ra)); }
+.mqx__band--b { transform: translateY(-50%) translateY(4.5rem) rotate(var(--rb)); z-index: 2; }
+.mqx__band--a .mq { background: var(--fg); color: var(--bg); }
+.mqx__band--b .mq { background: var(--accent); color: var(--ink); }
+.mqx .mq__w, .mqx .mq__pill { font-size: var(--t-xl); }
+.mqx .mq__w { line-height: 1.05; }
+.mqx__band--b .mq__sep { background: var(--ink); }
+.mqx__band--b .mq__w:hover { color: var(--paper); }
+@media (max-width: 760px) {
+  .mqx { height: 46rem; }
+  .mqx__img { width: 52vw; }
+  .mqx .mq__w, .mqx .mq__pill { font-size: var(--t-l); }
+  .mqx__band--a { transform: translateY(-50%) translateY(-3rem) rotate(var(--ra)); }
+  .mqx__band--b { transform: translateY(-50%) translateY(3rem) rotate(var(--rb)); }
+}
+
+/* 2.5D stacking: each block is opaque (same colour and texture as the page) so the
+   next one can slide over the last. Colour comes from --bg, so the dark shift still runs. */
+html.js .stack-item.stack-item {
+  position: relative;
+  background-color: var(--bg);
+  background-image: var(--tex);
+  box-shadow: 0 -1px 0 color-mix(in srgb, var(--fg) 12%, transparent);
+}
+html.js .hero.stack-item.stack-item { box-shadow: none; }
+.stack-dim {
+  position: absolute; inset: 0; z-index: 40;
+  background: #0c0c0b; opacity: 0;
+  pointer-events: none;
+}
+
+/* 3D drum reveal on key headings */
+.r3d { perspective: 900px; perspective-origin: 50% 60%; }
+.r3d .w3 { display: inline-block; transform-style: preserve-3d; }
+.r3d .c3 { display: inline-block; backface-visibility: hidden; will-change: transform, opacity; }
+
+/* System grid: one fixed layer of faint lines over the page and under the grain */
+.sysgrid { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: 30; pointer-events: none; }
+@media (max-width: 760px) { .wipe i:nth-child(n+7) { display: none; } }

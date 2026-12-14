@@ -7,27 +7,39 @@ import { sound } from '../sound/engine.js';
  * Renders a three.js object as text: each screen cell samples a tiny render
  * of the scene and draws a glyph whose density matches the light there.
  *   data-ascii="mic"            model key (see models.js)
- *   data-glyphs="bars|ascii"    bars = little EQ bars, ascii = character ramp
- *   data-cell="11"              cell size in CSS px
+ *   data-cell="8"               cell width in CSS px (clamped 6 to 8 for detail)
+ *   data-spin="0.3"             steady turn in radians a second (on top of the pointer)
  *   data-tone="ink|paper"       glyph colour
  *   data-interactive            drag to spin, click to strike a note
  */
 
-const RAMP = ' .·:-=+*#%@';
+// 14 steps of density, mapped to light and depth (fog darkens the far side).
+// ▒ is a half-tone block, █ a solid one; both are drawn as rects, so no extra font is needed.
+const RAMP = ' .:-;i1tLC0@▒█';
 let atlasTex = null;
 
 async function glyphAtlas() {
   if (atlasTex) return atlasTex;
-  try { await document.fonts.load('600 64px "Geist Mono Variable"'); } catch (e) { /* fallback font is fine */ }
+  try { await document.fonts.load('500 64px "DM Mono"', RAMP); } catch (e) { /* fallback font is fine */ }
   const n = RAMP.length;
   const size = 64;
   const c = document.createElement('canvas');
   c.width = size * n; c.height = size;
   const x = c.getContext('2d');
   x.fillStyle = '#fff';
-  x.font = '600 56px "Geist Mono Variable", monospace';
+  x.font = '500 62px "DM Mono", monospace';
   x.textAlign = 'center'; x.textBaseline = 'middle';
-  [...RAMP].forEach((ch, i) => x.fillText(ch, i * size + size / 2, size / 2 + 3));
+  [...RAMP].forEach((ch, i) => {
+    if (ch === '█' || ch === '▒') {
+      x.globalAlpha = ch === '█' ? 1 : 0.5;
+      x.fillRect(i * size + size * 0.1, size * 0.04, size * 0.8, size * 0.92);
+      x.globalAlpha = 1;
+    } else {
+      x.fillText(ch, i * size + size / 2, size / 2 + 3);
+      // a little extra weight: DM Mono tops out at 500, so stroke the glyph too
+      x.lineWidth = 2; x.strokeStyle = '#fff'; x.strokeText(ch, i * size + size / 2, size / 2 + 3);
+    }
+  });
   atlasTex = new THREE.CanvasTexture(c);
   atlasTex.minFilter = THREE.LinearFilter;
   atlasTex.magFilter = THREE.LinearFilter;
@@ -64,7 +76,7 @@ void main(){
   vec2 cuv = (cell + 0.5) / uCells;
   vec4 s = texture2D(tScene, cuv);
   float lum = dot(s.rgb, vec3(0.299, 0.587, 0.114));
-  lum = smoothstep(0.03, 0.95, lum) * s.a;
+  lum = pow(smoothstep(0.03, 0.82, lum), 0.8) * s.a;   // more contrast, fuller mid-tones
 
   // reveal: cells switch on in a noisy sweep from bottom to top
   float rv = smoothstep(uReveal - 0.15, uReveal, (1.0 - cuv.y) * 0.7 + hash(cell) * 0.3);
@@ -79,7 +91,7 @@ void main(){
   float a = 0.0;
   if (uMode < 0.5) {
     // EQ bars: a vertical bar per cell, height = brightness
-    float gx = 0.2;
+    float gx = 0.1;
     float h = lum * 0.94;
     a = step(gx, local.x) * step(local.x, 1.0 - gx) * step(0.03, local.y) * step(local.y, h) * on;
   } else {
@@ -96,9 +108,13 @@ export class AsciiObject {
   constructor(el) {
     this.el = el;
     this.kind = el.dataset.ascii || 'mic';
-    this.mode = el.dataset.glyphs === 'ascii' ? 1 : 0;
-    this.cellPx = parseFloat(el.dataset.cell || (this.mode ? 12 : 9));
+    this.mode = 1; // every object prints as characters now (the old EQ-bar look is retired)
+    this.cellPx = Math.max(6, Math.min(8, parseFloat(el.dataset.cell || 8)));
+    this.spin = parseFloat(el.dataset.spin || 0.22); // idle turn, radians a second
+    this.near = 0;
+    this.spinAngle = 0;
     this.tone = el.dataset.tone || 'ink';
+    this.zoom = parseFloat(el.dataset.zoom || 1.15);   // >1 fills more of the frame
     this.visible = false;
     this.hover = 0;
     this.level = 0;
@@ -116,9 +132,10 @@ export class AsciiObject {
     this.el.appendChild(canvas);
     this.renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: false, powerPreference: 'high-performance' });
     this.renderer.setClearColor(0x000000, 0);
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
 
     this.scene = new THREE.Scene();
+    this.scene.fog = new THREE.Fog(0x000000, 5, 10); // depth cue: far surfaces print lighter glyphs
     this.camera = new THREE.PerspectiveCamera(28, 1, 0.1, 50);
     this.camera.position.set(0, 0, 7.2);
     this.scene.add(new THREE.AmbientLight(0xffffff, 0.12));
@@ -153,13 +170,30 @@ export class AsciiObject {
     this.resize();
     this.ro = new ResizeObserver(() => this.resize());
     this.ro.observe(this.el);
-    this.io = new IntersectionObserver(([e]) => {
-      this.visible = e.isIntersecting;
-      if (this.visible && !this.revealed) { this.revealed = true; this.playReveal(); }
-    }, { rootMargin: '10% 0px' });
+    // runs only near the screen; the prewarm below has already compiled and drawn it once
+    this.io = new IntersectionObserver(([e]) => { this.visible = e.isIntersecting; }, { rootMargin: '15% 0px' });
     this.io.observe(this.el);
+    // the glyph sweep plays when it is really on screen
+    this.io2 = new IntersectionObserver(([e]) => {
+      if (e.isIntersecting && !this.revealed) { this.revealed = true; this.playReveal(); this.io2.disconnect(); }
+    }, { threshold: 0.08 });
+    this.io2.observe(this.el);
     if (this.el.hasAttribute('data-interactive')) this.bindDrag();
     this.ready = true;
+    this.prewarm();
+  }
+
+  // compile both shaders and draw one frame at idle time, long before the object is reached,
+  // so the first frame on screen costs no more than any other
+  prewarm() {
+    const idle = window.requestIdleCallback ? (f) => requestIdleCallback(f, { timeout: 1500 }) : (f) => setTimeout(f, 60);
+    idle(() => {
+      try {
+        this.renderer.compile(this.scene, this.camera);
+        this.renderer.compile(this.post, this.postCam);
+        const v = this.visible; this.visible = true; this.render(true); this.visible = v;
+      } catch (e) { /* first real frame will compile instead */ }
+    });
   }
 
   playReveal() {
@@ -209,18 +243,23 @@ export class AsciiObject {
     this.camera.aspect = w / h;
     this.camera.updateProjectionMatrix();
     const cols = Math.max(8, Math.round(w / this.cellPx));
-    const rows = Math.max(8, Math.round(h / (this.cellPx * (this.mode ? 1.55 : 1.25))));
+    const rows = Math.max(8, Math.round(h / (this.cellPx * 1.5)));
     this.rt.setSize(cols, rows);
     this.mat.uniforms.uCells.value.set(cols, rows);
     this.mat.uniforms.uAspect.value = w / h;
     // keep the object inside the frame on tall/narrow containers
     const fit = Math.max(1, (1 / this.camera.aspect) * 0.9);
-    this.camera.position.z = 7.2 * fit;
+    this.camera.position.z = (7.2 * fit) / this.zoom;
+    this.scene.fog.near = this.camera.position.z - 1.6;
+    this.scene.fog.far = this.camera.position.z + 3.2;
   }
 
-  render() {
+  render(force) {
     if (!this.ready || !this.visible) return;
     const now = performance.now();
+    // glyphs step anyway, so 30 fps reads the same as 60 and halves the cost
+    if (!force && !this.drag && now - (this.lastDraw || 0) < 30) return;
+    this.lastDraw = now;
     const dt = Math.min(0.05, (now - this.last) / 1000);
     this.last = now;
     const t = (now - this.t0) / 1000;
@@ -232,16 +271,30 @@ export class AsciiObject {
     this.level += (lvl - this.level) * 0.2;
     // pointer in -1..1 relative to the element centre (clamped)
     const live = pointer.active && pointer.x > -9000;
-    this.px = (this.px || 0) + ((live ? THREE.MathUtils.clamp(mx * 2 - 1, -1.6, 1.6) : 0) - (this.px || 0)) * 0.08;
-    this.py = (this.py || 0) + ((live ? THREE.MathUtils.clamp(my * 2 - 1, -1.6, 1.6) : 0) - (this.py || 0)) * 0.08;
+    this.px = (this.px || 0) + ((live ? THREE.MathUtils.clamp(mx * 2 - 1, -1.3, 1.3) : 0) - (this.px || 0)) * 0.08;
+    this.py = (this.py || 0) + ((live ? THREE.MathUtils.clamp(my * 2 - 1, -1.3, 1.3) : 0) - (this.py || 0)) * 0.08;
     const px = this.px, py = this.py;
 
-    // look toward the pointer, plus drag inertia
+    // how close the cursor is: 1 over the object, fading to 0 about a third of a screen away
+    const dxr = Math.max(r.left - pointer.x, 0, pointer.x - r.right);
+    const dyr = Math.max(r.top - pointer.y, 0, pointer.y - r.bottom);
+    const reach = Math.max(window.innerWidth, window.innerHeight) * 0.35;
+    const nearT = live ? THREE.MathUtils.smoothstep(1 - Math.hypot(dxr, dyr) / reach, 0, 1) : 0;
+    this.near += (nearT - this.near) * 0.06;
+    const near = this.near;
+
+    // idle: a slow turn. Near the cursor: stop turning, swing round to face it and follow it.
     if (!this.drag) { this.rot.vy *= 0.94; this.rot.vx *= 0.9; this.extra.drag *= 0.94; }
     this.rot.y += this.rot.vy; this.rot.x += this.rot.vx;
     this.rot.x *= 0.96;
-    const ty = px * 0.55 + this.rot.y + this.scrollSpin + Math.sin(t * 0.35) * 0.12;
-    const tx = py * 0.32 + this.rot.x + Math.cos(t * 0.3) * 0.05;
+    this.spinAngle += this.spin * dt * (1 - near);
+    const face = Math.round(this.spinAngle / (Math.PI * 2)) * Math.PI * 2; // nearest front-facing turn
+    const idleY = this.spinAngle + Math.sin(t * 0.35) * 0.12 + px * 0.25;
+    const trackY = face + px * 1.25;           // up to about 90 degrees either way
+    const idleX = Math.cos(t * 0.3) * 0.05 + py * 0.12;
+    const trackX = py * 0.65;
+    const ty = idleY + (trackY - idleY) * near + this.rot.y + this.scrollSpin;
+    const tx = idleX + (trackX - idleX) * near + this.rot.x;
     this.model.rotation.y += (ty - this.model.rotation.y) * 0.07;
     this.model.rotation.x += (tx - this.model.rotation.x) * 0.07;
     this.pulse = (this.pulse || 0) * 0.9;
@@ -267,7 +320,7 @@ export class AsciiObject {
   }
 
   dispose() {
-    this.ro?.disconnect(); this.io?.disconnect();
+    this.ro?.disconnect(); this.io?.disconnect(); this.io2?.disconnect();
     this.renderer?.dispose(); this.rt?.dispose();
   }
 }

@@ -17,11 +17,12 @@ const reuse = {};
     if (n !== 'index.html') continue;
     const html = readFileSync(f, 'utf8');
     const page = f.replace(root, '').replace(/\/?index\.html$/, '') || 'home';
-    for (const m of html.matchAll(/<span class="(mq__pill|inline-pill|wgal__img)"[^>]*>\s*<img src="\{\{reuse:([\w-]+)\}\}"/g)) {
+    for (const m of html.matchAll(/<(?:span|figure) class="(mq__pill|inline-pill|wgal__img|mqx__img)"[^>]*>\s*<img src="\{\{reuse:([\w-]+)\}\}"/g)) {
       const [, kind, key] = m;
       let crop;
       if (kind === 'mq__pill') crop = `marquee photo pill on ${page}, about 2:1, keeps the middle half of the height`;
       else if (kind === 'inline-pill') crop = `headline pill 3:2 centre crop on ${page}`;
+      else if (kind === 'mqx__img') crop = `4:5 centre picture under the crossing marquees on ${page}, keeps the middle 64% of the width; bands cross its middle third`;
       else {
         const r = html.slice(m.index - 200, m.index).match(/--r:([\d.]+ \/ [\d.]+)/);
         crop = `Recent work wall tile on ${page}, cropped to ${r ? r[1].replace(' / ', ':') : 'its frame'}`;

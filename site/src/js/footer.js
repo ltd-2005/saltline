@@ -27,8 +27,13 @@ export function initFooter() {
     atlas = document.createElement('canvas');
     gw = Math.ceil(cell * 0.62); atlas.width = gw * GLYPHS.length; atlas.height = cell * 2;
     const a = atlas.getContext('2d');
-    a.font = `${cell}px "Geist Mono Variable", monospace`; a.textBaseline = 'top';
-    [...GLYPHS].forEach((g, i) => { a.fillStyle = '#f3f2ee'; a.fillText(g, i * gw, 0); a.fillStyle = '#ff4a14'; a.fillText(g, i * gw, cell); });
+    // meter bars drawn as rectangles (eighth-block heights), so the footer needs no extra font
+    [...GLYPHS].forEach((g, i) => {
+      const bh = Math.round((cell * 0.9 * i) / (GLYPHS.length - 1));
+      if (!bh) return;
+      a.fillStyle = '#f3f2ee'; a.fillRect(i * gw + gw * 0.12, cell - bh, gw * 0.76, bh);
+      a.fillStyle = '#ff4a14'; a.fillRect(i * gw + gw * 0.12, cell * 2 - bh, gw * 0.76, bh);
+    });
   };
   let atlas, gw;
   resize();

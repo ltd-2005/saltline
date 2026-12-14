@@ -33,7 +33,9 @@ export function initTheme() {
     const h = window.innerHeight;
     let d = 0;
     for (const s of secs) {
-      const r = s.getBoundingClientRect();
+      const b = s.getBoundingClientRect();
+      const off = s._stackY || 0; // ignore the 2.5D stacking drift, so the colour follows the page itself
+      const r = { top: b.top - off, bottom: b.bottom - off };
       if (r.bottom < -h || r.top > 2 * h) continue;
       const enter = smooth(h * 0.78, h * 0.42, r.top);
       const leave = smooth(h * 0.5, h * 0.18, r.bottom);
@@ -43,7 +45,7 @@ export function initTheme() {
     if (d !== last) { last = d; root.style.setProperty('--mix', d); root.classList.toggle('is-dark', d > 0.5); }
   };
   tick();
-  gsap.ticker.add(tick);
+  gsap.ticker.add(tick, false, true); // read before this frame's scroll writes
 }
 
 /* ───────────────────────── Ordered (Bayer) dither of an image into two tones ───────────────────────── */
@@ -173,7 +175,7 @@ export function initScrollParallax() {
 // near the cursor by stretching them taller. Letters never move sideways.
 export function initKinetic() {
   if (reduced) return;
-  const heads = q('[data-kinetic], main h2.t-xxl');
+  const heads = q('[data-kinetic], main h2.t-xxl').filter((el) => el.dataset.reveal !== '3d');
   const live = [];
   const setup = (el) => {
     if (el._kin) return; el._kin = true;
@@ -294,4 +296,136 @@ export function initGallery() {
     bg.style.transform = `translate3d(0, ${(-p * travel).toFixed(1)}px, 0)`;
   });
   lastScroll = window.scrollY || 0;
+}
+
+/* ───────────── 2.5D section stacking ─────────────
+ * Each top-level block slides up over the one before it. While the next block
+ * rises from the bottom of the screen to the top, the previous one falls behind:
+ * it drifts down (so it moves up slower than the page), shrinks a little toward
+ * the middle of the screen and dims. Only transform and opacity change, so layout,
+ * anchors and the drawn scrollbar are untouched. Transforms are cleared at rest so
+ * pinned scenes inside a block still pin correctly. */
+export function initStack() {
+  if (reduced || /nostack/.test(location.search)) return;
+  const main = document.querySelector('main');
+  if (!main) return;
+  const items = [...main.children]
+    .map((c) => (c.classList.contains('pin-spacer') ? c.firstElementChild : c))
+    .filter((c) => c && !c.matches('script, template, [hidden]'));
+  const foot = document.querySelector('footer.footer, body > footer');
+  if (foot) items.push(foot);
+  if (items.length < 2) return;
+  const small = window.matchMedia('(max-width: 760px)').matches;
+  items.forEach((el) => el !== foot && el.classList.add('stack-item')); // the footer keeps its own dark fill
+  for (let i = 0; i < items.length - 1; i++) {
+    const prev = items[i], next = items[i + 1];
+    const dim = document.createElement('i');
+    dim.className = 'stack-dim';
+    dim.setAttribute('aria-hidden', 'true');
+    prev.appendChild(dim);
+    let last = -1;
+    const apply = (p) => {
+      p = Math.round(p * 1000) / 1000;
+      if (p === last) return;
+      last = p;
+      if (p <= 0) { prev._stackY = 0; prev.style.willChange = ''; prev.style.transform = ''; prev.style.transformOrigin = ''; dim.style.opacity = ''; return; }
+      const vh = innerHeight;
+      // never sink further than the next block is tall, so nothing pokes out beneath it
+      const lag = Math.min(vh * (small ? 0.22 : 0.4), next.offsetHeight * 0.6);
+      const e = p * p * (3 - 2 * p);
+      prev._stackY = e * lag;
+      prev.style.willChange = p < 1 ? 'transform' : '';
+      prev.style.transformOrigin = `50% calc(100% - ${Math.round(vh / 2)}px)`;
+      prev.style.transform = `translate3d(0, ${(e * lag).toFixed(1)}px, 0) scale(${(1 - e * (small ? 0.03 : 0.06)).toFixed(4)})`;
+      dim.style.opacity = (e * 0.42).toFixed(3);
+    };
+    ScrollTrigger.create({
+      trigger: next, start: 'top bottom', end: 'top top',
+      onUpdate: (st) => apply(st.progress),
+      onLeaveBack: () => apply(0),
+      onLeave: () => apply(1),
+    });
+  }
+}
+
+/* ───────────── Story glyph field ─────────────
+ * A screen-high field of characters behind the story: dense round the tape machine,
+ * thinning out toward the text. Value noise drifts it slowly, and a few cells
+ * re-roll every tick so it flickers. Runs at about 10 fps and only near the screen. */
+export function initStoryField() {
+  const cv = document.querySelector('.story__field');
+  if (!cv) return;
+  const ctx = cv.getContext('2d');
+  const CH = ' .·:;i1tL0@';
+  const hash = (x, y) => { let h = (x * 374761393 + y * 668265263) | 0; h = (h ^ (h >>> 13)) * 1274126177; return ((h ^ (h >>> 16)) >>> 0) / 4294967296; };
+  const noise = (x, y) => {
+    const xi = Math.floor(x), yi = Math.floor(y), xf = x - xi, yf = y - yi;
+    const u = xf * xf * (3 - 2 * xf), v = yf * yf * (3 - 2 * yf);
+    const a = hash(xi, yi), b = hash(xi + 1, yi), c = hash(xi, yi + 1), d = hash(xi + 1, yi + 1);
+    return a + (b - a) * u + (c - a) * v + (a - b - c + d) * u * v;
+  };
+  let W = 0, H = 0, dpr = 1, cell = 14, rowH = 20, cols = 0, rows = 0, flick = new Float32Array(0);
+  const small = matchMedia('(max-width: 760px)').matches;
+  const size = () => {
+    dpr = 1; // soft glyphs are the point here, so no need for retina sharpness
+    W = cv.clientWidth; H = cv.clientHeight;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    cell = small ? 12 : 15; rowH = Math.round(cell * 1.45);
+    cols = Math.ceil(W / cell); rows = Math.ceil(H / rowH);
+    flick = new Float32Array(cols * rows);
+  };
+  size();
+  new ResizeObserver(size).observe(cv);
+  let visible = false, last = 0;
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; }, { rootMargin: '50% 0px' }).observe(cv.parentElement);
+  const fg = () => getComputedStyle(document.body).color;
+  // glyphs are drawn once into a small sprite sheet (rebuilt when the page colour shifts),
+  // then stamped with drawImage, which is far cheaper than thousands of fillText calls
+  const sheet = document.createElement('canvas');
+  document.fonts.ready.then(() => { sheetKey = ''; });
+  let sheetKey = '';
+  const buildSheet = (col) => {
+    const gw = Math.ceil(cell * dpr), gh = Math.ceil(rowH * dpr);
+    sheet.width = gw * CH.length; sheet.height = gh;
+    const x = sheet.getContext('2d');
+    x.font = `400 ${cell * dpr}px "DM Mono", monospace`;
+    x.textBaseline = 'top'; x.fillStyle = col;
+    [...CH].forEach((c, i) => x.fillText(c, i * gw, 0));
+    sheetKey = col + gw;
+  };
+  const draw = (t) => {
+    ctx.setTransform(1, 0, 0, 1, 0, 0);
+    ctx.clearRect(0, 0, cv.width, cv.height);
+    const col = fg();
+    const gw = Math.ceil(cell * dpr), gh = Math.ceil(rowH * dpr);
+    if (sheetKey !== col + gw) buildSheet(col);
+    const cx = small ? 0.5 : 0.7, cy = small ? 0.3 : 0.5;
+    const s = t * 0.00006;
+    for (let j = 0; j < rows; j++) {
+      const ny = j / rows;
+      for (let i = 0; i < cols; i++) {
+        const nx = i / cols;
+        const k = j * cols + i;
+        if (Math.random() < 0.04) flick[k] = Math.random() * 0.5;   // a few cells re-roll each tick
+        flick[k] *= 0.82;
+        // dense near the object, thin by the text column
+        const dx = (nx - cx) * (W / H), dy = ny - cy;
+        const fall = Math.max(0, 1 - Math.hypot(dx, dy) / 0.95);
+        const keepText = small ? 1 : 0.35 + 0.65 * Math.min(1, Math.max(0, (nx - 0.3) / 0.2));
+        let v = noise(i * 0.09 + s * 60, j * 0.12 - s * 40) * 0.8 + noise(i * 0.35 - s * 90, j * 0.4) * 0.35;
+        v = (v - 0.45) * 1.6 * fall * keepText + flick[k] * fall;
+        if (v <= 0.04) continue;
+        const idx = Math.min(CH.length - 1, 1 + Math.floor(v * (CH.length - 1)));
+        ctx.globalAlpha = Math.min(0.42, 0.12 + v * 0.35);
+        ctx.drawImage(sheet, idx * gw, 0, gw, gh, Math.round(i * cell * dpr), Math.round(j * rowH * dpr), gw, gh);
+      }
+    }
+    ctx.globalAlpha = 1;
+  };
+  const tick = (t) => {
+    if (visible && !document.hidden && t - last > 95) { last = t; draw(t); }
+    requestAnimationFrame(tick);
+  };
+  if (reduced) { document.fonts.ready.then(() => draw(0)); return; }
+  requestAnimationFrame(tick);
 }

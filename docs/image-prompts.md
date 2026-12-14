@@ -76,7 +76,7 @@ Exposed brick, old timber trusses, worn rugs, tungsten lamps and a thin haze in 
 
 - **File:** `3-the-live-room-under-amber-haze.jpg`
 - **Where:** The Rooms, full-screen header
-- **Shape:** 16:9. Crops: full-screen 16:9; phone 9:19 (middle 30%); marquee photo pill on booking, about 2:1, keeps the middle half of the height; marquee photo pill on rooms, about 2:1, keeps the middle half of the height.
+- **Shape:** 16:9. Crops: full-screen 16:9; phone 9:19 (middle 30%); 4:5 centre picture under the crossing marquees on booking, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on booking, about 2:1, keeps the middle half of the height; 4:5 centre picture under the crossing marquees on rooms, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on rooms, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > A large live recording room with a 38-foot timbered ceiling and bare brick walls, worn Persian rugs, a grand piano under a dust cover, microphone stands left mid-session, thin haze catching beams from tungsten lamps. COMPOSITION: Wide view from a raised corner, the piano off to the left third, light beams falling diagonally from the right, an empty chair slightly askew. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 16:9 canvas to every edge, with no border, frame, watermark or text. 16:9 aspect ratio.
@@ -112,7 +112,7 @@ Exposed brick, old timber trusses, worn rugs, tungsten lamps and a thin haze in 
 
 - **File:** `7-the-synth-corner-after-a-long-session.jpg`
 - **Where:** Production, tall image
-- **Shape:** 4:5. Crops: tall 4:5; marquee photo pill on production, about 2:1, keeps the middle half of the height.
+- **Shape:** 4:5. Crops: tall 4:5; 4:5 centre picture under the crossing marquees on production, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on production, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > A corner of the live room stacked with vintage synthesizers and drum machines on mismatched stands, coffee mug, a coiled cable, warm lamp light and brick behind. COMPOSITION: Three-quarter view into the corner, stands at uneven heights, the mug at the right edge. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 4:5 canvas to every edge, with no border, frame, watermark or text. 4:5 aspect ratio.
@@ -121,7 +121,7 @@ Exposed brick, old timber trusses, worn rugs, tungsten lamps and a thin haze in 
 
 - **File:** `8-a-reel-of-tape-on-an-old-machine.jpg`
 - **Where:** Home, small pill inside the intro headline "We make records sound like the room they were made in"
-- **Shape:** 3:2. Crops: headline pill 3:2 centre crop, about 1/6 of its height visible as a rounded lozenge; marquee photo pill on home, about 2:1, keeps the middle half of the height; marquee photo pill on pricing, about 2:1, keeps the middle half of the height.
+- **Shape:** 3:2. Crops: headline pill 3:2 centre crop, about 1/6 of its height visible as a rounded lozenge; 4:5 centre picture under the crossing marquees on home, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on home, about 2:1, keeps the middle half of the height; marquee photo pill on pricing, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > A bold close-up of a large reel of brown magnetic tape threaded on a vintage tape machine, amber light on the metal flange. One simple strong subject. COMPOSITION: The reel fills the middle band of the frame, slightly left of centre, rotated off-axis so the spokes are not level. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 3:2 canvas to every edge, with no border, frame, watermark or text. 3:2 aspect ratio.
@@ -134,7 +134,7 @@ Charcoal acoustic panels, a long analogue console, cool daylight from a high cle
 
 - **File:** `9-the-long-console-in-the-mix-room.jpg`
 - **Where:** Home, rooms accordion panel (Room B)
-- **Shape:** 3:4. Crops: tall panel 3:4; collapsed sliver 1:4 (middle 30%); marquee photo pill on mixing, about 2:1, keeps the middle half of the height; marquee photo pill on pricing, about 2:1, keeps the middle half of the height; marquee photo pill on team, about 2:1, keeps the middle half of the height.
+- **Shape:** 3:4. Crops: tall panel 3:4; collapsed sliver 1:4 (middle 30%); marquee photo pill on mixing, about 2:1, keeps the middle half of the height; 4:5 centre picture under the crossing marquees on pricing, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on pricing, about 2:1, keeps the middle half of the height; marquee photo pill on team, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > A long analogue mixing console in a dark room with charcoal acoustic panels, near-field speakers on stands, cool daylight from a high window and two small amber desk lamps. COMPOSITION: From the end of the console looking along its length, channels converging off-axis to the right, one lamp left of centre. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 3:4 canvas to every edge, with no border, frame, watermark or text. 3:4 aspect ratio.
@@ -143,7 +143,7 @@ Charcoal acoustic panels, a long analogue console, cool daylight from a high cle
 
 - **File:** `10-fader-caps-in-a-row-one-pushed-up.jpg`
 - **Where:** Home, service row preview (Mixing)
-- **Shape:** 4:5. Crops: floating preview 4:5; marquee photo pill on about, about 2:1, keeps the middle half of the height; marquee photo pill on faq, about 2:1, keeps the middle half of the height; headline pill 3:2 centre crop on home.
+- **Shape:** 4:5. Crops: floating preview 4:5; marquee photo pill on about, about 2:1, keeps the middle half of the height; marquee photo pill on faq, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > A macro of console fader caps in daylight from above, one fader pushed far higher than the rest, little hand-written tape labels. COMPOSITION: Tilted diagonal view, the raised fader slightly right of centre, shallow focus falling off on both sides. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 4:5 canvas to every edge, with no border, frame, watermark or text. 4:5 aspect ratio.
@@ -170,7 +170,7 @@ Charcoal acoustic panels, a long analogue console, cool daylight from a high cle
 
 - **File:** `13-channel-strips-in-cold-window-light.jpg`
 - **Where:** Mixing, page header image
-- **Shape:** 16:9. Crops: full width 16:9; phone 4:5 (middle 45%); marquee photo pill on mixing, about 2:1, keeps the middle half of the height.
+- **Shape:** 16:9. Crops: full width 16:9; phone 4:5 (middle 45%); 4:5 centre picture under the crossing marquees on mixing, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on mixing, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > A dramatic close view across many console channel strips with knobs and meters, cold window light from the side, deep shadows between rows. COMPOSITION: Low raking angle, knobs receding to the top right, focus on a strip slightly left of centre. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 16:9 canvas to every edge, with no border, frame, watermark or text. 16:9 aspect ratio.
@@ -219,7 +219,7 @@ Pale oak, white plaster, soft north light, very few objects. Calm and bright, wi
 
 - **File:** `18-the-calm-of-the-mastering-suite.jpg`
 - **Where:** Home, rooms accordion panel (Room C)
-- **Shape:** 3:4. Crops: tall panel 3:4; collapsed sliver 1:4 (middle 30%); marquee photo pill on home, about 2:1, keeps the middle half of the height; marquee photo pill on mastering, about 2:1, keeps the middle half of the height.
+- **Shape:** 3:4. Crops: tall panel 3:4; collapsed sliver 1:4 (middle 30%); 4:5 centre picture under the crossing marquees on home, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on home, about 2:1, keeps the middle half of the height; marquee photo pill on mastering, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > A minimal mastering room: pale oak desk, two tall floor-standing monitors, white plaster walls, a single rack of equipment, soft north light. COMPOSITION: Off-axis from the left, one monitor close and cropped, the other further away, desk crossing at an angle. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 3:4 canvas to every edge, with no border, frame, watermark or text. 3:4 aspect ratio.
@@ -246,7 +246,7 @@ Pale oak, white plaster, soft north light, very few objects. Calm and bright, wi
 
 - **File:** `21-the-vinyl-cutting-lathe-mid-cut.jpg`
 - **Where:** Mastering, wide image
-- **Shape:** 3:2. Crops: wide 3:2; phone 4:5 (middle 53%); marquee photo pill on editing, about 2:1, keeps the middle half of the height; marquee photo pill on mastering, about 2:1, keeps the middle half of the height.
+- **Shape:** 3:2. Crops: wide 3:2; phone 4:5 (middle 53%); marquee photo pill on editing, about 2:1, keeps the middle half of the height; 4:5 centre picture under the crossing marquees on mastering, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on mastering, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > A vintage vinyl cutting lathe with a lacquer disc on the platter, microscope arm and cutting head lowered, a thin curl of swarf, bright north light. COMPOSITION: Three-quarter from the right, the platter slightly left, microscope arm crossing the frame diagonally. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 3:2 canvas to every edge, with no border, frame, watermark or text. 3:2 aspect ratio.
@@ -313,7 +313,7 @@ Small rooms after dark: grey felt walls, desk lamps, screen glow, a little orang
 
 - **File:** `28-light-through-a-pop-filter.jpg`
 - **Where:** Vocal Tuning, wide image
-- **Shape:** 3:2. Crops: wide 3:2; phone 4:5 (middle 53%); marquee photo pill on vocal-tuning, about 2:1, keeps the middle half of the height.
+- **Shape:** 3:2. Crops: wide 3:2; phone 4:5 (middle 53%); 4:5 centre picture under the crossing marquees on vocal-tuning, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on vocal-tuning, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > Macro through the mesh of a pop filter toward the microphone grille, warm bulb light making a soft circular glow, felt texture behind. COMPOSITION: Pop filter ring cutting across the frame off-axis, mic grille slightly right, deep falloff. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 3:2 canvas to every edge, with no border, frame, watermark or text. 3:2 aspect ratio.
@@ -331,7 +331,7 @@ Small rooms after dark: grey felt walls, desk lamps, screen glow, a little orang
 
 - **File:** `30-a-box-of-old-cassettes-waiting-for-restoration.jpg`
 - **Where:** Editing & Restoration, square image
-- **Shape:** 1:1. Crops: square 1:1; marquee photo pill on editing, about 2:1, keeps the middle half of the height; marquee photo pill on faq, about 2:1, keeps the middle half of the height.
+- **Shape:** 1:1. Crops: square 1:1; 4:5 centre picture under the crossing marquees on editing, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on editing, about 2:1, keeps the middle half of the height; marquee photo pill on faq, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > A cardboard box of old cassette tapes and a few reel boxes with faded hand-written labels (illegible), under a desk lamp in the editing pod. COMPOSITION: From above at an angle, tapes spilling unevenly toward the bottom left, lamp light falling from the right. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 1:1 canvas to every edge, with no border, frame, watermark or text. 1:1 aspect ratio.
@@ -344,7 +344,7 @@ Close, tactile macro shots with hard raking light from one side and dark falloff
 
 - **File:** `31-inside-the-microphone-locker.jpg`
 - **Where:** Gear, wide image
-- **Shape:** 3:2. Crops: wide 3:2; phone 4:5 (middle 53%); marquee photo pill on faq, about 2:1, keeps the middle half of the height; marquee photo pill on gear, about 2:1, keeps the middle half of the height.
+- **Shape:** 3:2. Crops: wide 3:2; phone 4:5 (middle 53%); 4:5 centre picture under the crossing marquees on faq, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on faq, about 2:1, keeps the middle half of the height; 4:5 centre picture under the crossing marquees on gear, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on gear, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > An open wooden cabinet holding vintage microphones on foam and in wooden boxes, one box open, hard raking light from the left. COMPOSITION: Angled view into the cabinet, shelves on a slant, the open box slightly off-centre. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 3:2 canvas to every edge, with no border, frame, watermark or text. 3:2 aspect ratio.
@@ -362,7 +362,7 @@ Close, tactile macro shots with hard raking light from one side and dark falloff
 
 - **File:** `33-the-tech-bench-mid-repair.jpg`
 - **Where:** Team, square image
-- **Shape:** 1:1. Crops: square 1:1; marquee photo pill on team, about 2:1, keeps the middle half of the height.
+- **Shape:** 1:1. Crops: square 1:1; 4:5 centre picture under the crossing marquees on team, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on team, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > A workbench with an opened vintage compressor showing tubes and wiring, soldering iron in its stand, little drawers of parts, a magnifier lamp. COMPOSITION: Top-down skewed view, the open unit slightly left, tools scattered at uneven angles. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 1:1 canvas to every edge, with no border, frame, watermark or text. 1:1 aspect ratio.
@@ -375,7 +375,7 @@ Kitchen, lounge and tracking days. Low gold afternoon sun through tall factory w
 
 - **File:** `34-the-mill-kitchen-in-late-sun.jpg`
 - **Where:** About, wide image
-- **Shape:** 3:2. Crops: wide 3:2; phone 4:5 (middle 53%); marquee photo pill on about, about 2:1, keeps the middle half of the height.
+- **Shape:** 3:2. Crops: wide 3:2; phone 4:5 (middle 53%); 4:5 centre picture under the crossing marquees on about, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on about, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > A studio kitchen in an old factory: long wooden table, mismatched chairs, a record player on the counter, coffee press, gold late-afternoon light through tall steel windows. COMPOSITION: From one end of the table at an angle, chairs pushed out unevenly, sun stripes across the table. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 3:2 canvas to every edge, with no border, frame, watermark or text. 3:2 aspect ratio.
@@ -393,7 +393,7 @@ Kitchen, lounge and tracking days. Low gold afternoon sun through tall factory w
 
 - **File:** `36-test-pressings-on-the-kitchen-table.jpg`
 - **Where:** Case Study, wide header image
-- **Shape:** 16:9. Crops: full width 16:9; phone 4:5 (middle 45%); marquee photo pill on works/saltwater-hymns, about 2:1, keeps the middle half of the height.
+- **Shape:** 16:9. Crops: full width 16:9; phone 4:5 (middle 45%); 4:5 centre picture under the crossing marquees on works/saltwater-hymns, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on works/saltwater-hymns, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > Several black vinyl test pressings in plain white sleeves fanned unevenly across a wooden table in gold afternoon light, one record half out of its sleeve. COMPOSITION: Low angle along the table, records overlapping at different angles, the half-out record slightly left. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 16:9 canvas to every edge, with no border, frame, watermark or text. 16:9 aspect ratio.
@@ -424,7 +424,7 @@ Faded, slightly warm colour like a 2010-era photo print scan, soft contrast. Sam
 
 - **File:** `39-the-first-garage-setup-in-emeryville.jpg`
 - **Where:** Story, square image (2009)
-- **Shape:** 1:1. Crops: square 1:1; marquee photo pill on story, about 2:1, keeps the middle half of the height.
+- **Shape:** 1:1. Crops: square 1:1; 4:5 centre picture under the crossing marquees on story, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on story, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > A cramped garage studio: moving blankets stapled to the walls, a small mixer on a door laid over two filing cabinets, a single microphone, a space heater, faded colour. COMPOSITION: From the garage doorway at an angle, the makeshift desk left of centre, blankets sagging unevenly. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 1:1 canvas to every edge, with no border, frame, watermark or text. 1:1 aspect ratio.
@@ -473,7 +473,7 @@ Square abstract photographs of Bay Area textures after dark. Deep blacks, one st
 
 - **File:** `44-freeway-light-trails-under-an-overpass.jpg`
 - **Where:** Works, gallery (Saint Juniper, "880 Southbound")
-- **Shape:** 1:1. Crops: square 1:1; Recent work wall tile on home, cropped to 5:4; marquee photo pill on works, about 2:1, keeps the middle half of the height.
+- **Shape:** 1:1. Crops: square 1:1; Recent work wall tile on home, cropped to 5:4; 4:5 centre picture under the crossing marquees on works, keeps the middle 64% of the width; bands cross its middle third; marquee photo pill on works, about 2:1, keeps the middle half of the height.
 - **People:** none
 
 > Long-exposure light trails of traffic under a concrete freeway overpass at night, columns in silhouette. COMPOSITION: Trails curving from the bottom left, columns at uneven intervals, overpass edge cut by the top. Keep the main subject within the middle half of the frame, a little off centre, with small real-life imperfections such as a slightly crooked object or uneven light. This photo also appears as a small pill inside a headline, so the subject must read clearly at a tiny size in the middle band. EDGE TO EDGE: the photograph fills the whole 1:1 canvas to every edge, with no border, frame, watermark or text. 1:1 aspect ratio.

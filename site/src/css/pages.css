@@ -363,3 +363,36 @@ fieldset.field { border: 0; }
 .demo__copy, .split__copy, .room__specs { justify-items: start; }
 .price--feature .btn { background: var(--accent); color: var(--white); --shadow: #5a1803; }
 .price--feature .btn:hover { background: var(--paper); color: var(--ink); }
+
+/* Big drawn-in-type objects between sections */
+.bigobj { position: relative; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); padding: 6rem var(--pad); align-items: end; }
+.bigobj__obj { grid-column: 4 / span 9; aspect-ratio: 1; width: min(100%, 88vh); justify-self: end; }
+.bigobj__cap { grid-column: 1 / span 3; grid-row: 1; align-self: end; padding-bottom: 6rem; opacity: 0.6; max-width: 24ch; }
+.bigobj--l .bigobj__obj { grid-column: 1 / span 9; justify-self: start; }
+.bigobj--l .bigobj__cap { grid-column: 10 / span 3; }
+@media (max-width: 760px) {
+  .bigobj { grid-template-columns: 1fr; padding-block: 3rem; }
+  .bigobj__obj, .bigobj--l .bigobj__obj { grid-column: 1; width: 100%; }
+  .bigobj__cap, .bigobj--l .bigobj__cap { grid-column: 1; grid-row: 2; padding-bottom: 0; }
+}
+
+/* ── Story: a narrow column of plain paragraphs beside a big turning ASCII tape machine,
+   over a field of glyphs that flicker and drift. */
+.story { position: relative; padding-block: 14rem 16rem; overflow: clip; }
+.story__field { position: sticky; top: 0; display: block; width: 100%; height: 100vh; margin-bottom: -100vh; z-index: 0; pointer-events: none; }
+.story__grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--gutter); padding-inline: var(--pad); }
+.story__text { grid-column: 1 / span 4; display: grid; gap: 5.2rem; align-content: start; justify-items: start; max-width: 46rem; padding-block: 6vh 10vh; }
+.story__text p { color: var(--fg); }
+.story__text p:not(.story__lead) { max-width: 38ch; line-height: 1.38; }
+.story__lead { line-height: 1.08; letter-spacing: -0.02em; }
+.story__obj { grid-column: 6 / -1; position: relative; }
+.story__ascii { position: sticky; top: 4vh; width: 100%; height: 92vh; cursor: grab; }
+@media (max-width: 1100px) { .story__text { grid-column: 1 / span 5; } .story__obj { grid-column: 6 / -1; } }
+@media (max-width: 760px) {
+  .story { padding-block: 9rem 10rem; }
+  .story__grid { grid-template-columns: 1fr; }
+  .story__text, .story__obj { grid-column: 1; }
+  .story__obj { order: -1; }
+  .story__ascii { position: relative; top: 0; height: 62vh; margin-bottom: 3rem; }
+  .story__text { gap: 3.6rem; padding-block: 0; }
+}
