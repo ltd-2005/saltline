@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0c0c0b" />
+<meta property="og:site_name" content="Saltline" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://ltd-2005.github.io/saltline/og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/saltline/favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="/saltline/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/saltline/fonts/martian-mono-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');var h=document.documentElement;if(sessionStorage.getItem('fl-entered'))h.classList.add('is-returning');if(sessionStorage.getItem('fl-transition')){h.classList.add('is-arriving');sessionStorage.removeItem('fl-transition');}</script>
+
+  <title>Vocal Tuning · Saltline</title>
+  <meta name="description" content="Vocal tuning, comping and vocal production at Saltline. Natural, by-ear tuning or deliberate effect, from $85 a song." />
+  <script type="module" crossorigin src="/saltline/assets/main-CU9rmNDq.js"></script>
+  <link rel="stylesheet" crossorigin href="/saltline/assets/main-Dcq0TE4N.css">
+  <link rel="modulepreload" fetchpriority="low" crossorigin href="/saltline/assets/ascii-BSLM6wU1.js">
+</head>
+<body class="page-vocal-tuning ">
+  <div class="grain" aria-hidden="true"></div>
+
+<!-- Custom scrollbar: always on screen, takes no layout space, so nothing shifts -->
+<div class="sbar" aria-hidden="true"><i class="sbar__thumb"></i></div>
+
+<!-- Loader: first visit of a session only -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__row">
+    <span class="loader__side">Saltline</span>
+    <span class="loader__meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="loader__side loader__side--r">West Oakland, CA</span>
+  </div>
+  <div class="loader__enter">
+    <button class="loader__btn" data-enter="sound"><span>Enter with sound</span></button>
+    <button class="loader__btn loader__btn--quiet" data-enter="quiet"><span>Enter quietly</span></button>
+  </div>
+  <p class="loader__hint mono">Headphones recommended. Type any letter to play the room.</p>
+</div>
+
+<!-- Page transition: a bank of faders -->
+<div class="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<!-- Cursor -->
+<div class="cursor" aria-hidden="true"><div class="cursor__b"><span class="cursor__label"></span></div></div>
+
+<!-- Instrument HUD (type to play) -->
+<div class="hud" aria-live="polite">
+  <span class="hud__key">A</span>
+  <span class="hud__meta mono"><b class="hud__inst">Rhodes</b><span class="hud__help">1-0 instrument, ↑↓ octave, ←→ echo</span></span>
+</div>
+
+<!-- Floating pill menu -->
+<nav class="pill" aria-label="Main">
+  <div class="pill__panel" id="menu-panel">
+    <ul class="menu rows rows--menu">
+      <li><a class="row menu__link" href="/saltline/" data-note="0"><span class="mono dim">00</span><span class="menu__t">Home</span></a></li>
+      <li><a class="row menu__link" href="/saltline/about/" data-note="1"><span class="mono dim">01</span><span class="menu__t">About</span></a></li>
+      <li><a class="row menu__link" href="/saltline/story/" data-note="2"><span class="mono dim">02</span><span class="menu__t">Story</span></a></li>
+      <li><a class="row menu__link" href="/saltline/team/" data-note="3"><span class="mono dim">03</span><span class="menu__t">Team</span></a></li>
+      <li><a class="row menu__link" href="/saltline/rooms/" data-note="4"><span class="mono dim">04</span><span class="menu__t">The Rooms</span></a></li>
+      <li><a class="row menu__link" href="/saltline/gear/" data-note="5"><span class="mono dim">05</span><span class="menu__t">Gear</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mixing/" data-note="6"><span class="mono dim">06</span><span class="menu__t">Mixing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mastering/" data-note="7"><span class="mono dim">07</span><span class="menu__t">Mastering</span></a></li>
+      <li><a class="row menu__link" href="/saltline/vocal-tuning/" data-note="8"><span class="mono dim">08</span><span class="menu__t">Vocal Tuning</span></a></li>
+      <li><a class="row menu__link" href="/saltline/editing/" data-note="9"><span class="mono dim">09</span><span class="menu__t">Editing &amp; Restoration</span></a></li>
+      <li><a class="row menu__link" href="/saltline/production/" data-note="10"><span class="mono dim">10</span><span class="menu__t">Production</span></a></li>
+      <li><a class="row menu__link" href="/saltline/pricing/" data-note="11"><span class="mono dim">11</span><span class="menu__t">Pricing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/" data-note="12"><span class="mono dim">12</span><span class="menu__t">Works</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/saltwater-hymns/" data-note="13"><span class="mono dim">13</span><span class="menu__t">Case: Saltwater Hymns</span></a></li>
+      <li><a class="row menu__link" href="/saltline/booking/" data-note="14"><span class="mono dim">14</span><span class="menu__t">Booking</span></a></li>
+      <li><a class="row menu__link" href="/saltline/faq/" data-note="15"><span class="mono dim">15</span><span class="menu__t">FAQ</span></a></li>
+    </ul>
+    <div class="pill__panel-foot mono"><span>1720 Wood St, Oakland CA 94607</span><span class="js-clock">--:--</span></div>
+  </div>
+  <div class="pill__bar">
+    <button class="pill__sq" aria-controls="menu-panel" aria-expanded="false" aria-label="Open menu"><i></i><i></i></button>
+    <a href="/saltline/" class="pill__name">Saltline</a>
+    <span class="pill__role dim">Recording, mixing and mastering</span>
+    <a href="/saltline/booking/" class="pill__cta">Book a session</a>
+    <button class="pill__sound" aria-pressed="false" aria-label="Toggle sound"><span class="eq"><i></i><i></i><i></i><i></i></span><span class="pill__sound-t">Off</span></button>
+  </div>
+</nav>
+
+
+  <main>
+    <section class="phero phero--alt" data-intro data-cue>
+      <div class="phero__obj ascii" data-ascii="mic" data-glyphs="ascii" data-tone="ink" data-interactive data-cursor="Drag"></div>
+      <h1 class="phero__title" data-intro-title>Vocal tuning</h1>
+      <div class="phero__meta">
+        <p class="phero__lede pretty" data-intro-fade><strong>Tuning you can’t hear, or tuning you can.</strong> Junie and the Annex team work note by note, by ear, so the voice still sounds like a person singing.</p>
+        <dl class="phero__facts" data-intro-fade><div><dt>From</dt><dd>$85 a song</dd></div><div><dt>Turnaround</dt><dd>48 hours</dd></div><div><dt>Method</dt><dd>By hand</dd></div></dl>
+      </div>
+    </section>
+    <section class="page-intro" data-cue>
+      <p class="page-intro__big t-xl balance" data-reveal="read"><strong class="hl">Most tuning is too fast and too even, and that is what people hear.</strong> We leave the slides, the breaths and the slightly sharp note that makes the line hurt in the right way, and fix the ones that pull you out of the song.</p>
+      
+    </section>
+    <section class="demo dark" data-cue>
+      <div class="demo__copy"><h2 data-reveal="words">Hear the pitch</h2><p class="t-m pretty" data-reveal="lines"><strong>The orange line is what was sung.</strong> The pale blocks are the notes it was aiming for. Switch to Tuned and drag the retune speed: slow keeps the scoops and vibrato, fast snaps every note flat.</p><a href="/saltline/booking/" class="btn btn--line">Book a tuning pass <span class="arrow">→</span></a></div>
+      <div class="demo__player" data-reveal="up"><div class="player" data-player="tune" data-title="A sung line, before and after" data-sub="Synthesised voice, 16 notes, played live"></div></div>
+    </section>
+    <section class="split" data-cue>
+      <div class="split__media">
+        <figure class="">
+          <div class="media media--zoom" data-reveal="clip" data-dither data-parallax-img="10" style="aspect-ratio: 4 / 5"><picture><source type="image/avif" data-hold-srcset="/saltline/images/27-a-singer-in-headphones-from-behind-480.avif 480w, /saltline/images/27-a-singer-in-headphones-from-behind-800.avif 800w, /saltline/images/27-a-singer-in-headphones-from-behind-999.avif 999w" /><img alt="A singer in headphones, from behind" loading="lazy" data-hold-srcset="/saltline/images/27-a-singer-in-headphones-from-behind-480.webp 480w, /saltline/images/27-a-singer-in-headphones-from-behind-800.webp 800w, /saltline/images/27-a-singer-in-headphones-from-behind-999.webp 999w" data-src="/saltline/images/27-a-singer-in-headphones-from-behind-800.webp" width="999" height="1249" decoding="async" style="background-color:#2a2219" data-lqip="data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQBACdASoUABkAPt1kqU+opaOiKAqpEBuJYwDCgBIyFQ1wGCaUYztwTEJLpXO4NAD+8tm80j4bYf6Vy7lPI0UoI4+TFIMyuDkEFQXj8jF49m+vVxf773oNHp43XmSmXcrcQitMkdu8WrsWv3CFjr2ejzKO0jhC3K7gAA==" /></picture></div>
+          <figcaption class="media__fig"><span>Fig. 27</span><span>A singer in headphones, from behind</span></figcaption>
+        </figure>
+      </div>
+      <div class="split__copy">
+        <h2 data-reveal="words">Tuned by ear, not by grid</h2>
+        <p class="t-m pretty" data-reveal="lines"><strong>We tune with Melodyne and our ears, one phrase at a time, listening in the track rather than soloed.</strong> A note that is 20 cents flat can sound perfect against the right chord and wrong against another.</p><p class="t-m pretty" data-reveal="lines"><strong>You get a tuned lead and harmonies</strong>, a version with timing tightened, and the untouched takes, so you can always go back.</p>
+      </div>
+    </section>
+    <section class="split split--rev" data-cue>
+      <div class="split__media">
+        <figure class="">
+          <div class="media media--zoom" data-reveal="pixels" data-parallax-img="10" style="aspect-ratio: 3 / 2"><picture><source type="image/avif" data-hold-srcset="/saltline/images/28-light-through-a-pop-filter-480.avif 480w, /saltline/images/28-light-through-a-pop-filter-800.avif 800w, /saltline/images/28-light-through-a-pop-filter-1372.avif 1372w" /><img alt="Light through a pop filter" loading="lazy" data-hold-srcset="/saltline/images/28-light-through-a-pop-filter-480.webp 480w, /saltline/images/28-light-through-a-pop-filter-800.webp 800w, /saltline/images/28-light-through-a-pop-filter-1372.webp 1372w" data-src="/saltline/images/28-light-through-a-pop-filter-800.webp" width="1372" height="915" decoding="async" style="background-color:#3f3930" data-lqip="data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoUAA0APt1cpkyopSOiMAgBEBuJZwAAW+tBry36hVkAAP7kHruW6MVW1DFtVi1FAqtnsucEQ5guP8kPYpOV6ZTkDwAAAA==" /></picture></div>
+          <figcaption class="media__fig"><span>Fig. 28</span><span>Light through a pop filter</span></figcaption>
+        </figure>
+      </div>
+      <div class="split__copy">
+        <h2 data-reveal="words">Comping, timing and breaths</h2>
+        <p class="t-m pretty" data-reveal="lines"><strong>Tuning usually comes with comping: building one great take from your best phrases.</strong> We pick, you approve, and we keep a list of every source take.</p><p class="t-m pretty" data-reveal="lines"><strong>Breaths are tamed, not deleted.</strong> Sibilance is softened by hand. Nothing gets the robot treatment unless you ask for it, and sometimes you should.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="sec-head"><h2 data-reveal="chars">Three levels</h2><p class="t-m pretty dim" data-reveal="lines">Tell us how much you want it to show.</p></div>
+      <div class="cards" data-stagger="0.1">
+        <article class="card" data-tilt="5"><span class="card__n">01</span><div><h3>Invisible</h3><p class="t-s pretty" style="margin-top:1.4rem"><strong>Only the notes that pull focus get touched.</strong> Most listeners, and most singers, will never know.</p></div><div class="card__foot"><span>Most common</span><span>$85 a song</span></div></article>
+        <article class="card" data-tilt="5"><span class="card__n">02</span><div><h3>Polished</h3><p class="t-s pretty" style="margin-top:1.4rem"><strong>Every phrase checked and lined up, harmonies stacked tight.</strong> The modern pop standard, still with a human in it.</p></div><div class="card__foot"><span>Lead plus stacks</span><span>$140 a song</span></div></article>
+        <article class="card" data-tilt="5"><span class="card__n">03</span><div><h3>Obvious</h3><p class="t-s pretty" style="margin-top:1.4rem"><strong>Hard tuning as an effect, designed with you as part of the arrangement.</strong> Fast retune, formant play, the lot.</p></div><div class="card__foot"><span>On purpose</span><span>$120 a song</span></div></article>
+      </div>
+    </section>
+
+    <section class="bigobj bigobj--l" aria-label="A waveform, carved in type">
+      <div class="bigobj__obj ascii" data-zoom="1.4" data-ascii="wave" data-glyphs="bars" data-cell="9" data-interactive data-cursor="Drag"></div>
+      <p class="bigobj__cap mono">A waveform, carved in type. Drag to turn it.</p>
+    </section>
+
+    <div class="mqx" style="--ra:-4deg;--rb:8deg" aria-hidden="true"><figure class="mqx__img" data-depth="14"><picture><source type="image/avif" data-hold-srcset="/saltline/images/28-light-through-a-pop-filter-480.avif 480w, /saltline/images/28-light-through-a-pop-filter-800.avif 800w, /saltline/images/28-light-through-a-pop-filter-1372.avif 1372w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/28-light-through-a-pop-filter-480.webp 480w, /saltline/images/28-light-through-a-pop-filter-800.webp 800w, /saltline/images/28-light-through-a-pop-filter-1372.webp 1372w" data-src="/saltline/images/28-light-through-a-pop-filter-800.webp" width="1372" height="915" decoding="async" style="background-color:#3f3930" data-lqip="data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoUAA0APt1cpkyopSOiMAgBEBuJZwAAW+tBry36hVkAAP7kHruW6MVW1DFtVi1FAqtnsucEQ5guP8kPYpOV6ZTkDwAAAA==" /></picture></figure><div class="mqx__band mqx__band--a"><div class="marquee mq" data-speed="50" data-dir="left" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Pitch</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/28-light-through-a-pop-filter-480.avif 480w, /saltline/images/28-light-through-a-pop-filter-800.avif 800w, /saltline/images/28-light-through-a-pop-filter-1372.avif 1372w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/28-light-through-a-pop-filter-480.webp 480w, /saltline/images/28-light-through-a-pop-filter-800.webp 800w, /saltline/images/28-light-through-a-pop-filter-1372.webp 1372w" data-src="/saltline/images/28-light-through-a-pop-filter-800.webp" width="1372" height="915" decoding="async" style="background-color:#3f3930" data-lqip="data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACQAwCdASoUAA0APt1cpkyopSOiMAgBEBuJZwAAW+tBry36hVkAAP7kHruW6MVW1DFtVi1FAqtnsucEQ5guP8kPYpOV6ZTkDwAAAA==" /></picture></span><span class="mq__w">Timing</span><i class="mq__sep"></i><span class="mq__w">Breath</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/24-a-condenser-mic-in-the-booth-480.avif 480w, /saltline/images/24-a-condenser-mic-in-the-booth-800.avif 800w, /saltline/images/24-a-condenser-mic-in-the-booth-999.avif 999w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/24-a-condenser-mic-in-the-booth-480.webp 480w, /saltline/images/24-a-condenser-mic-in-the-booth-800.webp 800w, /saltline/images/24-a-condenser-mic-in-the-booth-999.webp 999w" data-src="/saltline/images/24-a-condenser-mic-in-the-booth-800.webp" width="999" height="1249" decoding="async" style="background-color:#2b2b27" data-lqip="data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQBACdASoUABkAPt1iqE2opaOiMBgIARAbiWcAzNAQ721qguO7/KpGQT+IhQAA/tp1yej0+F3E4/XZ/ItD6U0QvmJJkfz1DDGKqi6PFNzrwcWSNrFIgRKWyuTyeAAA" /></picture></span><span class="mq__w">Feel</span><i class="mq__sep"></i><span class="mq__w">Nobody will know</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/23-the-vocal-booth-door-ajar-at-night-480.avif 480w, /saltline/images/23-the-vocal-booth-door-ajar-at-night-800.avif 800w, /saltline/images/23-the-vocal-booth-door-ajar-at-night-964.avif 964w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/23-the-vocal-booth-door-ajar-at-night-480.webp 480w, /saltline/images/23-the-vocal-booth-door-ajar-at-night-800.webp 800w, /saltline/images/23-the-vocal-booth-door-ajar-at-night-964.webp 964w" data-src="/saltline/images/23-the-vocal-booth-door-ajar-at-night-800.webp" width="964" height="1285" decoding="async" style="background-color:#3f2e1c" data-lqip="data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQBACdASoUABsAPt1cqU0opSQiKA1REBuJZACdABEcyQhTEH+zzrTplFynh4AA/vDTVJ4eyvwsWTcQNXMIGhKyxoh++YiK5CHaq2q8ZfmuaNlxigUaCrbu3t8Tg8XneCs5T5btn1n1NmlYUcxErLoy9xKVHe6n8GqtvAAA" /></picture></span></span></div></div></div><div class="mqx__band mqx__band--b"><div class="marquee mq" data-speed="38" data-dir="right" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Nobody will know</span><i class="mq__sep"></i><span class="mq__w">Feel</span><i class="mq__sep"></i><span class="mq__w">Breath</span><i class="mq__sep"></i><span class="mq__w">Timing</span><i class="mq__sep"></i><span class="mq__w">Pitch</span><i class="mq__sep"></i></span></div></div></div></div>
+
+    <a class="next" href="/saltline/editing/" data-cursor="Next">
+      <span class="next__fill"></span>
+      <span class="next__t">Editing <span class="arrow">→</span></span>
+      <span class="next__label">Next page</span>
+    </a>
+  </main>
+
+  <footer class="footer dark" data-cursor="Book">
+  <canvas class="footer__canvas" aria-hidden="true"></canvas>
+  <div class="footer__inner">
+    <div class="grid footer__top">
+      <div class="footer__col t-m">
+        <p>Saltline<br /><span class="dim">1720 Wood Street<br />Oakland, CA 94607</span></p>
+        <p class="footer__hours"><span class="dim">Sessions</span> 10:00 to 02:00, seven days<br /><span class="dim">Front desk</span> Mon to Fri, 10:00 to 18:00</p>
+      </div>
+      <ul class="footer__links t-m">
+        <li><a href="#" data-hover-line>Instagram</a></li>
+        <li><a href="#" data-hover-line>Bandcamp</a></li>
+        <li><a href="#" data-hover-line>Spotify playlist</a></li>
+        <li><a href="#" data-hover-line>YouTube sessions</a></li>
+        <li><a href="#" data-hover-line>Newsletter</a></li>
+      </ul>
+      <ul class="footer__links t-m">
+        <li><a href="/saltline/rooms/" data-hover-line>The Rooms</a></li>
+        <li><a href="/saltline/pricing/" data-hover-line>Pricing</a></li>
+        <li><a href="/saltline/works/" data-hover-line>Works</a></li>
+        <li><a href="/saltline/faq/" data-hover-line>FAQ</a></li>
+        <li><a href="/saltline/booking/" data-hover-line>Booking</a></li>
+      </ul>
+    </div>
+    <a class="footer__big" href="mailto:sessions@saltline.studio">
+      <span class="footer__big-t" data-scramble>sessions@saltline.studio</span>
+    </a>
+    <div class="grid footer__bottom mono">
+      <span class="dim">Set in Hanken Grotesk &amp; Martian Mono</span>
+      <span>Oakland <span class="js-clock">--:--</span></span>
+      <span class="dim">© 2026 Saltline LLC</span>
+      <button class="footer__top-btn" data-scroll-top>Back to top ↑</button>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

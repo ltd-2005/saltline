@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0c0c0b" />
+<meta property="og:site_name" content="Saltline" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://ltd-2005.github.io/saltline/og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/saltline/favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="/saltline/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/saltline/fonts/martian-mono-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');var h=document.documentElement;if(sessionStorage.getItem('fl-entered'))h.classList.add('is-returning');if(sessionStorage.getItem('fl-transition')){h.classList.add('is-arriving');sessionStorage.removeItem('fl-transition');}</script>
+
+  <title>Editing & Restoration · Saltline</title>
+  <meta name="description" content="Audio editing and restoration at Saltline: drum editing, vocal comping, podcast cleanup and tape transfers from reel, cassette and DAT." />
+  <script type="module" crossorigin src="/saltline/assets/main-CU9rmNDq.js"></script>
+  <link rel="stylesheet" crossorigin href="/saltline/assets/main-Dcq0TE4N.css">
+  <link rel="modulepreload" fetchpriority="low" crossorigin href="/saltline/assets/ascii-BSLM6wU1.js">
+</head>
+<body class="page-editing ">
+  <div class="grain" aria-hidden="true"></div>
+
+<!-- Custom scrollbar: always on screen, takes no layout space, so nothing shifts -->
+<div class="sbar" aria-hidden="true"><i class="sbar__thumb"></i></div>
+
+<!-- Loader: first visit of a session only -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__row">
+    <span class="loader__side">Saltline</span>
+    <span class="loader__meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="loader__side loader__side--r">West Oakland, CA</span>
+  </div>
+  <div class="loader__enter">
+    <button class="loader__btn" data-enter="sound"><span>Enter with sound</span></button>
+    <button class="loader__btn loader__btn--quiet" data-enter="quiet"><span>Enter quietly</span></button>
+  </div>
+  <p class="loader__hint mono">Headphones recommended. Type any letter to play the room.</p>
+</div>
+
+<!-- Page transition: a bank of faders -->
+<div class="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<!-- Cursor -->
+<div class="cursor" aria-hidden="true"><div class="cursor__b"><span class="cursor__label"></span></div></div>
+
+<!-- Instrument HUD (type to play) -->
+<div class="hud" aria-live="polite">
+  <span class="hud__key">A</span>
+  <span class="hud__meta mono"><b class="hud__inst">Rhodes</b><span class="hud__help">1-0 instrument, ↑↓ octave, ←→ echo</span></span>
+</div>
+
+<!-- Floating pill menu -->
+<nav class="pill" aria-label="Main">
+  <div class="pill__panel" id="menu-panel">
+    <ul class="menu rows rows--menu">
+      <li><a class="row menu__link" href="/saltline/" data-note="0"><span class="mono dim">00</span><span class="menu__t">Home</span></a></li>
+      <li><a class="row menu__link" href="/saltline/about/" data-note="1"><span class="mono dim">01</span><span class="menu__t">About</span></a></li>
+      <li><a class="row menu__link" href="/saltline/story/" data-note="2"><span class="mono dim">02</span><span class="menu__t">Story</span></a></li>
+      <li><a class="row menu__link" href="/saltline/team/" data-note="3"><span class="mono dim">03</span><span class="menu__t">Team</span></a></li>
+      <li><a class="row menu__link" href="/saltline/rooms/" data-note="4"><span class="mono dim">04</span><span class="menu__t">The Rooms</span></a></li>
+      <li><a class="row menu__link" href="/saltline/gear/" data-note="5"><span class="mono dim">05</span><span class="menu__t">Gear</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mixing/" data-note="6"><span class="mono dim">06</span><span class="menu__t">Mixing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mastering/" data-note="7"><span class="mono dim">07</span><span class="menu__t">Mastering</span></a></li>
+      <li><a class="row menu__link" href="/saltline/vocal-tuning/" data-note="8"><span class="mono dim">08</span><span class="menu__t">Vocal Tuning</span></a></li>
+      <li><a class="row menu__link" href="/saltline/editing/" data-note="9"><span class="mono dim">09</span><span class="menu__t">Editing &amp; Restoration</span></a></li>
+      <li><a class="row menu__link" href="/saltline/production/" data-note="10"><span class="mono dim">10</span><span class="menu__t">Production</span></a></li>
+      <li><a class="row menu__link" href="/saltline/pricing/" data-note="11"><span class="mono dim">11</span><span class="menu__t">Pricing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/" data-note="12"><span class="mono dim">12</span><span class="menu__t">Works</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/saltwater-hymns/" data-note="13"><span class="mono dim">13</span><span class="menu__t">Case: Saltwater Hymns</span></a></li>
+      <li><a class="row menu__link" href="/saltline/booking/" data-note="14"><span class="mono dim">14</span><span class="menu__t">Booking</span></a></li>
+      <li><a class="row menu__link" href="/saltline/faq/" data-note="15"><span class="mono dim">15</span><span class="menu__t">FAQ</span></a></li>
+    </ul>
+    <div class="pill__panel-foot mono"><span>1720 Wood St, Oakland CA 94607</span><span class="js-clock">--:--</span></div>
+  </div>
+  <div class="pill__bar">
+    <button class="pill__sq" aria-controls="menu-panel" aria-expanded="false" aria-label="Open menu"><i></i><i></i></button>
+    <a href="/saltline/" class="pill__name">Saltline</a>
+    <span class="pill__role dim">Recording, mixing and mastering</span>
+    <a href="/saltline/booking/" class="pill__cta">Book a session</a>
+    <button class="pill__sound" aria-pressed="false" aria-label="Toggle sound"><span class="eq"><i></i><i></i><i></i><i></i></span><span class="pill__sound-t">Off</span></button>
+  </div>
+</nav>
+
+
+  <main>
+    <section class="phero" data-intro data-cue>
+      <div class="phero__obj ascii" data-ascii="wave" data-glyphs="bars" data-tone="ink" data-interactive data-cursor="Drag"></div>
+      <h1 class="phero__title" data-intro-title>Editing and restoration</h1>
+      <div class="phero__meta">
+        <p class="phero__lede pretty" data-intro-fade><strong>Timing, comping, cleanup and rescue.</strong> From tightening a drum take to bringing a 1978 cassette back to life.</p>
+        <dl class="phero__facts" data-intro-fade><div><dt>Rate</dt><dd>$75 an hour</dd></div><div><dt>Transfers</dt><dd>Tape, cassette, DAT</dd></div><div><dt>Archives</dt><dd>4 institutions</dd></div></dl>
+      </div>
+    </section>
+    <section class="demo dark" data-cue>
+      <div class="demo__copy"><h2 data-reveal="words">Hear the rescue</h2><p class="t-m pretty" data-reveal="lines"><strong>The Damaged side runs the band through a worn cassette: band-limited, with 60 Hz hum, tape hiss and crackle.</strong> Switch to Restored to hear what careful cleanup gives back. Watch the spectrogram as the noise floor drops.</p><a href="/saltline/booking/" class="btn btn--line">Send us a tape <span class="arrow">→</span></a></div>
+      <div class="demo__player" data-reveal="up"><div class="player" data-player="restore" data-title="An old cassette transfer" data-sub="Hiss, hum and clicks added live, then removed"></div></div>
+    </section>
+    <section class="split" data-cue>
+      <div class="split__media">
+        <figure class="">
+          <div class="media media--zoom" data-reveal="clip" data-dither data-parallax-img="10" style="aspect-ratio: 3 / 2"><picture><source type="image/avif" data-hold-srcset="/saltline/images/29-an-editor-working-late-seen-from-behind-480.avif 480w, /saltline/images/29-an-editor-working-late-seen-from-behind-800.avif 800w, /saltline/images/29-an-editor-working-late-seen-from-behind-1372.avif 1372w" /><img alt="An editor working late, seen from behind" loading="lazy" data-hold-srcset="/saltline/images/29-an-editor-working-late-seen-from-behind-480.webp 480w, /saltline/images/29-an-editor-working-late-seen-from-behind-800.webp 800w, /saltline/images/29-an-editor-working-late-seen-from-behind-1372.webp 1372w" data-src="/saltline/images/29-an-editor-working-late-seen-from-behind-800.webp" width="1372" height="915" decoding="async" style="background-color:#272722" data-lqip="data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAABwAwCdASoUAA0APt1cpkyopSOiMAgBEBuJZwAAXBuWW0WSjAAA/u8+boNc+/twTwU2+yL5u/QiJO49j4atL1oJer6591/Rg/2JZHX7/fWGzYAWstjJFAAA" /></picture></div>
+          <figcaption class="media__fig"><span>Fig. 29</span><span>An editor working late, seen from behind</span></figcaption>
+        </figure>
+      </div>
+      <div class="split__copy">
+        <h2 data-reveal="words">Edits you can’t hear</h2>
+        <p class="t-m pretty" data-reveal="lines"><strong>Des edits drum takes, bass and full-band performances so they feel tight without feeling quantised.</strong> He keeps the push and pull of the band and fixes only what distracts.</p><p class="t-m pretty" data-reveal="lines">For podcasts, audiobooks and film dialogue we offer cleanup, leveling and loudness delivery to broadcast specs.</p>
+      </div>
+    </section>
+    <section class="split split--rev" data-cue>
+      <div class="split__media">
+        <figure class="">
+          <div class="media media--zoom" data-reveal="blinds" data-parallax-img="10" style="aspect-ratio: 1 / 1"><picture><source type="image/avif" data-hold-srcset="/saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-480.avif 480w, /saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-800.avif 800w, /saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-1126.avif 1126w" /><img alt="A box of old cassettes waiting for restoration" loading="lazy" data-hold-srcset="/saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-480.webp 480w, /saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-800.webp 800w, /saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-1126.webp 1126w" data-src="/saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-800.webp" width="1126" height="1126" decoding="async" style="background-color:#5c4a38" data-lqip="data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAACwBQCdASoUABQAPt1orFEopaQiqAgBEBuJYgC7MyS200ic4W+5Z9UVsNZ8wCOGEYiAD9ahTwAA/u9hhb3yEDACEkdaKFDoKd/U0LAG+pm07q47I4Dewng9RwQ7BxakGjsOn/CzVCkEfcPcoTqCfj4pBH/aNBK2FrCnWG7OJ64E48GB3u53G1ZPfQ14HCoPw5DE3x9KZ8wGfnPqb+5pLe090bVAaeKl1A8/HBbp6wpG/Ow3V64c63KzwAA=" /></picture></div>
+          <figcaption class="media__fig"><span>Fig. 30</span><span>A box of old cassettes waiting for restoration</span></figcaption>
+        </figure>
+      </div>
+      <div class="split__copy">
+        <h2 data-reveal="words">Bring old tapes back</h2>
+        <p class="t-m pretty" data-reveal="lines"><strong>We transfer reel-to-reel, cassette, DAT, ADAT and MiniDisc, baking tapes where needed, then restore them by hand.</strong> Hum, hiss, clicks, dropouts and wow are treated with as light a touch as the material allows.</p><p class="t-m pretty" data-reveal="lines"><strong>We have restored archives for two Bay Area libraries</strong>, a radio station and a lot of families who found a box in the garage.</p>
+      </div>
+    </section>
+    <section class="section">
+      <div class="sec-head"><h2 data-reveal="chars">What we edit</h2><p class="t-m pretty dim" data-reveal="lines">Billed by the hour, quoted up front.</p></div>
+      <ul class="rows ">
+        <li class="row-li"><div class="row" data-note="0"><span class="row__grid"><span class="row__n">01</span><span class="row__t">Drum and band editing</span><span class="row__tags"><span>Timing, feel kept</span><span>Per song or hourly</span></span><span class="row__arrow"></span></span></div></li>
+        <li class="row-li"><div class="row" data-note="1"><span class="row__grid"><span class="row__n">02</span><span class="row__t">Vocal comping</span><span class="row__tags"><span>Best takes, phrase by phrase</span><span>Usually 1 to 2 hours</span></span><span class="row__arrow"></span></span></div></li>
+        <li class="row-li"><div class="row" data-note="2"><span class="row__grid"><span class="row__n">03</span><span class="row__t">Dialogue and podcast</span><span class="row__tags"><span>Cleanup, leveling, loudness</span><span>Broadcast ready</span></span><span class="row__arrow"></span></span></div></li>
+        <li class="row-li"><div class="row" data-note="3"><span class="row__grid"><span class="row__n">04</span><span class="row__t">Tape transfers</span><span class="row__tags"><span>Reel, cassette, DAT, ADAT</span><span>From $40 a tape</span></span><span class="row__arrow"></span></span></div></li>
+        <li class="row-li"><div class="row" data-note="4"><span class="row__grid"><span class="row__n">05</span><span class="row__t">Restoration</span><span class="row__tags"><span>De-noise, de-click, de-hum</span><span>Quoted per project</span></span><span class="row__arrow"></span></span></div></li>
+        <li class="row-li"><div class="row" data-note="5"><span class="row__grid"><span class="row__n">06</span><span class="row__t">Archive projects</span><span class="row__tags"><span>Cataloguing and metadata</span><span>For institutions</span></span><span class="row__arrow"></span></span></div></li>
+      </ul>
+    </section>
+
+    <section class="bigobj bigobj--r" aria-label="Closed-back headphones">
+      <div class="bigobj__obj ascii" data-zoom="1.4" data-ascii="headphones" data-glyphs="bars" data-cell="9" data-interactive data-cursor="Drag"></div>
+      <p class="bigobj__cap mono">Closed-back headphones. Drag to turn them.</p>
+    </section>
+
+    <div class="mqx" style="--ra:-4deg;--rb:8deg" aria-hidden="true"><figure class="mqx__img" data-depth="14"><picture><source type="image/avif" data-hold-srcset="/saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-480.avif 480w, /saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-800.avif 800w, /saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-1126.avif 1126w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-480.webp 480w, /saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-800.webp 800w, /saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-1126.webp 1126w" data-src="/saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-800.webp" width="1126" height="1126" decoding="async" style="background-color:#5c4a38" data-lqip="data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAACwBQCdASoUABQAPt1orFEopaQiqAgBEBuJYgC7MyS200ic4W+5Z9UVsNZ8wCOGEYiAD9ahTwAA/u9hhb3yEDACEkdaKFDoKd/U0LAG+pm07q47I4Dewng9RwQ7BxakGjsOn/CzVCkEfcPcoTqCfj4pBH/aNBK2FrCnWG7OJ64E48GB3u53G1ZPfQ14HCoPw5DE3x9KZ8wGfnPqb+5pLe090bVAaeKl1A8/HBbp6wpG/Ow3V64c63KzwAA=" /></picture></figure><div class="mqx__band mqx__band--a"><div class="marquee mq" data-speed="50" data-dir="left" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Comping</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-480.avif 480w, /saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-800.avif 800w, /saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-1126.avif 1126w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-480.webp 480w, /saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-800.webp 800w, /saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-1126.webp 1126w" data-src="/saltline/images/30-a-box-of-old-cassettes-waiting-for-restoration-800.webp" width="1126" height="1126" decoding="async" style="background-color:#5c4a38" data-lqip="data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAACwBQCdASoUABQAPt1orFEopaQiqAgBEBuJYgC7MyS200ic4W+5Z9UVsNZ8wCOGEYiAD9ahTwAA/u9hhb3yEDACEkdaKFDoKd/U0LAG+pm07q47I4Dewng9RwQ7BxakGjsOn/CzVCkEfcPcoTqCfj4pBH/aNBK2FrCnWG7OJ64E48GB3u53G1ZPfQ14HCoPw5DE3x9KZ8wGfnPqb+5pLe090bVAaeKl1A8/HBbp6wpG/Ow3V64c63KzwAA=" /></picture></span><span class="mq__w">Timing</span><i class="mq__sep"></i><span class="mq__w">De-noise</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-480.avif 480w, /saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-800.avif 800w, /saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-999.avif 999w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-480.webp 480w, /saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-800.webp 800w, /saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-999.webp 999w" data-src="/saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-800.webp" width="999" height="1249" decoding="async" style="background-color:#222d2b" data-lqip="data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACwBACdASoUABkAPt1irU8opaSiKAqpEBuJQBbZAiObLjLtVvqwF4R56TeUnmWwAP71b7/iqfRc+hdMN49rzinrht7aWKS34Lh1NRna2l/+ci8CdG2kWZYzM6Z7BUldydyMinOlVJY+aw3BbZndqMaHOT1u9I08QAQgleTwZ0xio2GTtBkL07QZSIvTufLZO8Izw1UkBvOwk18Vr1ChbBVVJevclKTC/2z3HyQAAAA=" /></picture></span><span class="mq__w">Restoration</span><i class="mq__sep"></i><span class="mq__w">Tape transfers</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/21-the-vinyl-cutting-lathe-mid-cut-480.avif 480w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-800.avif 800w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-1372.avif 1372w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/21-the-vinyl-cutting-lathe-mid-cut-480.webp 480w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-800.webp 800w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-1372.webp 1372w" data-src="/saltline/images/21-the-vinyl-cutting-lathe-mid-cut-800.webp" width="1372" height="915" decoding="async" style="background-color:#887f73" data-lqip="data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBfNDgBgk/i//LQVJ5D9QAD+3rSZI7Hr5N2IlKH85l+l9rPObb2t6LFidw77i+cshPDqedlJEHELlT5z1o9EpwbEznr0kS1f+2pLz59ODI8goIkqC07BVX4UFmgcNueStnJ+n9YuD6eAAAA=" /></picture></span></span></div></div></div><div class="mqx__band mqx__band--b"><div class="marquee mq" data-speed="38" data-dir="right" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Tape transfers</span><i class="mq__sep"></i><span class="mq__w">Restoration</span><i class="mq__sep"></i><span class="mq__w">De-noise</span><i class="mq__sep"></i><span class="mq__w">Timing</span><i class="mq__sep"></i><span class="mq__w">Comping</span><i class="mq__sep"></i></span></div></div></div></div>
+
+    <a class="next" href="/saltline/production/" data-cursor="Next">
+      <span class="next__fill"></span>
+      <span class="next__t">Production <span class="arrow">→</span></span>
+      <span class="next__label">Next page</span>
+    </a>
+  </main>
+
+  <footer class="footer dark" data-cursor="Book">
+  <canvas class="footer__canvas" aria-hidden="true"></canvas>
+  <div class="footer__inner">
+    <div class="grid footer__top">
+      <div class="footer__col t-m">
+        <p>Saltline<br /><span class="dim">1720 Wood Street<br />Oakland, CA 94607</span></p>
+        <p class="footer__hours"><span class="dim">Sessions</span> 10:00 to 02:00, seven days<br /><span class="dim">Front desk</span> Mon to Fri, 10:00 to 18:00</p>
+      </div>
+      <ul class="footer__links t-m">
+        <li><a href="#" data-hover-line>Instagram</a></li>
+        <li><a href="#" data-hover-line>Bandcamp</a></li>
+        <li><a href="#" data-hover-line>Spotify playlist</a></li>
+        <li><a href="#" data-hover-line>YouTube sessions</a></li>
+        <li><a href="#" data-hover-line>Newsletter</a></li>
+      </ul>
+      <ul class="footer__links t-m">
+        <li><a href="/saltline/rooms/" data-hover-line>The Rooms</a></li>
+        <li><a href="/saltline/pricing/" data-hover-line>Pricing</a></li>
+        <li><a href="/saltline/works/" data-hover-line>Works</a></li>
+        <li><a href="/saltline/faq/" data-hover-line>FAQ</a></li>
+        <li><a href="/saltline/booking/" data-hover-line>Booking</a></li>
+      </ul>
+    </div>
+    <a class="footer__big" href="mailto:sessions@saltline.studio">
+      <span class="footer__big-t" data-scramble>sessions@saltline.studio</span>
+    </a>
+    <div class="grid footer__bottom mono">
+      <span class="dim">Set in Hanken Grotesk &amp; Martian Mono</span>
+      <span>Oakland <span class="js-clock">--:--</span></span>
+      <span class="dim">© 2026 Saltline LLC</span>
+      <button class="footer__top-btn" data-scroll-top>Back to top ↑</button>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0c0c0b" />
+<meta property="og:site_name" content="Saltline" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://ltd-2005.github.io/saltline/og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/saltline/favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="/saltline/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/saltline/fonts/martian-mono-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');var h=document.documentElement;if(sessionStorage.getItem('fl-entered'))h.classList.add('is-returning');if(sessionStorage.getItem('fl-transition')){h.classList.add('is-arriving');sessionStorage.removeItem('fl-transition');}</script>
+
+  <title>Mastering · Saltline</title>
+  <meta name="description" content="Mastering at Saltline: streaming, vinyl and Dolby Atmos masters, attended sessions and lacquers cut on site on a Neumann lathe." />
+  <script type="module" crossorigin src="/saltline/assets/main-CU9rmNDq.js"></script>
+  <link rel="stylesheet" crossorigin href="/saltline/assets/main-Dcq0TE4N.css">
+  <link rel="modulepreload" fetchpriority="low" crossorigin href="/saltline/assets/ascii-BSLM6wU1.js">
+</head>
+<body class="page-mastering ">
+  <div class="grain" aria-hidden="true"></div>
+
+<!-- Custom scrollbar: always on screen, takes no layout space, so nothing shifts -->
+<div class="sbar" aria-hidden="true"><i class="sbar__thumb"></i></div>
+
+<!-- Loader: first visit of a session only -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__row">
+    <span class="loader__side">Saltline</span>
+    <span class="loader__meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="loader__side loader__side--r">West Oakland, CA</span>
+  </div>
+  <div class="loader__enter">
+    <button class="loader__btn" data-enter="sound"><span>Enter with sound</span></button>
+    <button class="loader__btn loader__btn--quiet" data-enter="quiet"><span>Enter quietly</span></button>
+  </div>
+  <p class="loader__hint mono">Headphones recommended. Type any letter to play the room.</p>
+</div>
+
+<!-- Page transition: a bank of faders -->
+<div class="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<!-- Cursor -->
+<div class="cursor" aria-hidden="true"><div class="cursor__b"><span class="cursor__label"></span></div></div>
+
+<!-- Instrument HUD (type to play) -->
+<div class="hud" aria-live="polite">
+  <span class="hud__key">A</span>
+  <span class="hud__meta mono"><b class="hud__inst">Rhodes</b><span class="hud__help">1-0 instrument, ↑↓ octave, ←→ echo</span></span>
+</div>
+
+<!-- Floating pill menu -->
+<nav class="pill" aria-label="Main">
+  <div class="pill__panel" id="menu-panel">
+    <ul class="menu rows rows--menu">
+      <li><a class="row menu__link" href="/saltline/" data-note="0"><span class="mono dim">00</span><span class="menu__t">Home</span></a></li>
+      <li><a class="row menu__link" href="/saltline/about/" data-note="1"><span class="mono dim">01</span><span class="menu__t">About</span></a></li>
+      <li><a class="row menu__link" href="/saltline/story/" data-note="2"><span class="mono dim">02</span><span class="menu__t">Story</span></a></li>
+      <li><a class="row menu__link" href="/saltline/team/" data-note="3"><span class="mono dim">03</span><span class="menu__t">Team</span></a></li>
+      <li><a class="row menu__link" href="/saltline/rooms/" data-note="4"><span class="mono dim">04</span><span class="menu__t">The Rooms</span></a></li>
+      <li><a class="row menu__link" href="/saltline/gear/" data-note="5"><span class="mono dim">05</span><span class="menu__t">Gear</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mixing/" data-note="6"><span class="mono dim">06</span><span class="menu__t">Mixing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mastering/" data-note="7"><span class="mono dim">07</span><span class="menu__t">Mastering</span></a></li>
+      <li><a class="row menu__link" href="/saltline/vocal-tuning/" data-note="8"><span class="mono dim">08</span><span class="menu__t">Vocal Tuning</span></a></li>
+      <li><a class="row menu__link" href="/saltline/editing/" data-note="9"><span class="mono dim">09</span><span class="menu__t">Editing &amp; Restoration</span></a></li>
+      <li><a class="row menu__link" href="/saltline/production/" data-note="10"><span class="mono dim">10</span><span class="menu__t">Production</span></a></li>
+      <li><a class="row menu__link" href="/saltline/pricing/" data-note="11"><span class="mono dim">11</span><span class="menu__t">Pricing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/" data-note="12"><span class="mono dim">12</span><span class="menu__t">Works</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/saltwater-hymns/" data-note="13"><span class="mono dim">13</span><span class="menu__t">Case: Saltwater Hymns</span></a></li>
+      <li><a class="row menu__link" href="/saltline/booking/" data-note="14"><span class="mono dim">14</span><span class="menu__t">Booking</span></a></li>
+      <li><a class="row menu__link" href="/saltline/faq/" data-note="15"><span class="mono dim">15</span><span class="menu__t">FAQ</span></a></li>
+    </ul>
+    <div class="pill__panel-foot mono"><span>1720 Wood St, Oakland CA 94607</span><span class="js-clock">--:--</span></div>
+  </div>
+  <div class="pill__bar">
+    <button class="pill__sq" aria-controls="menu-panel" aria-expanded="false" aria-label="Open menu"><i></i><i></i></button>
+    <a href="/saltline/" class="pill__name">Saltline</a>
+    <span class="pill__role dim">Recording, mixing and mastering</span>
+    <a href="/saltline/booking/" class="pill__cta">Book a session</a>
+    <button class="pill__sound" aria-pressed="false" aria-label="Toggle sound"><span class="eq"><i></i><i></i><i></i><i></i></span><span class="pill__sound-t">Off</span></button>
+  </div>
+</nav>
+
+
+  <main>
+    <section class="phero" data-intro data-cue>
+      <div class="phero__obj ascii" data-ascii="vinyl" data-glyphs="bars" data-tone="ink" data-interactive data-cursor="Drag"></div>
+      <h1 class="phero__title" data-intro-title>Mastering</h1>
+      <div class="phero__meta">
+        <p class="phero__lede pretty" data-intro-fade><strong>The last set of ears.</strong> Masters for streaming, vinyl and Atmos from one listening session in Room C, with lacquers cut on site.</p>
+        <dl class="phero__facts" data-intro-fade><div><dt>From</dt><dd>$120 a track</dd></div><div><dt>Turnaround</dt><dd>3 days</dd></div><div><dt>Vinyl</dt><dd>Cut in house</dd></div></dl>
+      </div>
+    </section>
+    <section class="page-intro" data-cue>
+      <p class="page-intro__big t-xl balance" data-reveal="read"><strong class="hl">Mastering is where a record stops being a pile of songs and starts being an album.</strong> Levels that hold together, a sequence that breathes, and a final check in a room that tells the truth.</p>
+      <div class="page-intro__cols"><p class="t-m pretty dim" data-reveal="lines"><strong>Ines and the Room C team master around 200 records a year, from debut singles to box-set reissues.</strong> We work on a hybrid chain: a few pieces of analogue that do one thing beautifully, and digital tools for everything precise.</p><p class="t-m pretty dim" data-reveal="lines"><strong>Every master comes with streaming and download files, a DDP for CD, and a vinyl pre-master if you are pressing.</strong> If you want, we will cut the lacquers too.</p></div>
+    </section>
+    <section class="demo dark" data-cue>
+      <div class="demo__copy"><h2 data-reveal="words">Before and after</h2><p class="t-m pretty" data-reveal="lines"><strong>Flip between the mix and the master while it plays.</strong> The mastered side gets gentle EQ, glue compression, a limiter and a little more width. Notice that it gets louder without getting smaller.</p><a href="/saltline/works/" class="btn btn--line">Hear more on Works <span class="arrow">→</span></a></div>
+      <div class="demo__player" data-reveal="up"><div class="player" data-player="master" data-title="“Low Light”, a session excerpt" data-sub="Saltline house band, 92 bpm, played live"></div></div>
+    </section>
+    <section class="split" data-cue>
+      <div class="split__media">
+        <figure class="">
+          <div class="media media--zoom" data-reveal="wipe" data-dither data-parallax-img="10" style="aspect-ratio: 3 / 2"><picture><source type="image/avif" data-hold-srcset="/saltline/images/21-the-vinyl-cutting-lathe-mid-cut-480.avif 480w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-800.avif 800w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-1372.avif 1372w" /><img alt="The vinyl cutting lathe mid-cut" loading="lazy" data-hold-srcset="/saltline/images/21-the-vinyl-cutting-lathe-mid-cut-480.webp 480w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-800.webp 800w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-1372.webp 1372w" data-src="/saltline/images/21-the-vinyl-cutting-lathe-mid-cut-800.webp" width="1372" height="915" decoding="async" style="background-color:#887f73" data-lqip="data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBfNDgBgk/i//LQVJ5D9QAD+3rSZI7Hr5N2IlKH85l+l9rPObb2t6LFidw77i+cshPDqedlJEHELlT5z1o9EpwbEznr0kS1f+2pLz59ODI8goIkqC07BVX4UFmgcNueStnJ+n9YuD6eAAAA=" /></picture></div>
+          <figcaption class="media__fig"><span>Fig. 21</span><span>The vinyl cutting lathe mid-cut</span></figcaption>
+        </figure>
+      </div>
+      <div class="split__copy">
+        <h2 data-reveal="words">Cut on site</h2>
+        <p class="t-m pretty" data-reveal="lines"><strong>Our Neumann VMS 70 lathe was built in 1972</strong>, rescued from a closing plant in Hamburg and restored by Hollis over eighteen months. Ines cuts lacquers for pressing and one-off dubplates for DJs and test listening.</p><p class="t-m pretty" data-reveal="lines"><strong>Cutting in the same room as mastering means the person who made your master also decides how it goes onto vinyl.</strong> Nothing gets lost in the handover.</p>
+      </div>
+    </section>
+    <section class="split split--rev" data-cue>
+      <div class="split__media">
+        <figure class="">
+          <div class="media media--zoom" data-reveal="blinds" data-parallax-img="10" style="aspect-ratio: 4 / 5"><picture><source type="image/avif" data-hold-srcset="/saltline/images/22-one-monitor-at-dusk-480.avif 480w, /saltline/images/22-one-monitor-at-dusk-800.avif 800w, /saltline/images/22-one-monitor-at-dusk-999.avif 999w" /><img alt="One monitor at dusk" loading="lazy" data-hold-srcset="/saltline/images/22-one-monitor-at-dusk-480.webp 480w, /saltline/images/22-one-monitor-at-dusk-800.webp 800w, /saltline/images/22-one-monitor-at-dusk-999.webp 999w" data-src="/saltline/images/22-one-monitor-at-dusk-800.webp" width="999" height="1249" decoding="async" style="background-color:#615d58" data-lqip="data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwBACdASoUABkAPt1iqU4opaOiMBgIARAbiWUAvdAQ3LVJKNKoZnEw25bgLHY9vwAA4bXWzFSwbVSjrtrST7vVmEWj2Y1rsCKRf7mc6JLuew0Rm1j607/20Ydl3iXkZc7FVV0iGE5Z0/tbP3S7meO5zVFTp+MHT2QFlmGPJEAAAA==" /></picture></div>
+          <figcaption class="media__fig"><span>Fig. 22</span><span>One monitor at dusk</span></figcaption>
+        </figure>
+      </div>
+      <div class="split__copy">
+        <h2 data-reveal="words">A room that tells the truth</h2>
+        <p class="t-m pretty" data-reveal="lines"><strong>Room C was built to be boring in the best way: flat, quiet and consistent.</strong> If it sounds good here, it will sound good on earbuds, in a car and on a festival system.</p><p class="t-m pretty" data-reveal="lines"><strong>Attended sessions are welcome.</strong> Most people sit in for the first song, then go for a walk by the water and come back for the sequence.</p>
+      </div>
+    </section>
+    <section class="section--tight">
+    <dl class="facts" data-stagger="0.08"><div><dt>Masters in 2026</dt><dd><span data-count="212">212</span></dd></div><div><dt>Lacquers cut</dt><dd><span data-count="86">86</span></dd></div><div><dt>Average LUFS</dt><dd>−10</dd></div><div><dt>Reissues</dt><dd><span data-count="31">31</span></dd></div></dl>
+    </section>
+    <section class="section">
+      <div class="sec-head"><h2 data-reveal="chars">Formats</h2><p class="t-m pretty dim" data-reveal="lines">One session, every format you need.</p></div>
+      <div class="cards" data-stagger="0.1">
+        <article class="card" data-tilt="5"><span class="card__n">01</span><div><h3>Streaming and download</h3><p class="t-s pretty" style="margin-top:1.4rem">Masters tuned for every platform’s loudness normalisation, plus high-resolution files.</p></div><div class="card__foot"><span>WAV, 24/96</span><span>From $120</span></div></article>
+        <article class="card" data-tilt="5"><span class="card__n">02</span><div><h3>Vinyl</h3><p class="t-s pretty" style="margin-top:1.4rem"><strong>A separate vinyl pre-master and side sequencing</strong>, with lacquers cut on site and test pressings checked.</p></div><div class="card__foot"><span>Lacquers</span><span>From $180 a side</span></div></article>
+        <article class="card" data-tilt="5"><span class="card__n">03</span><div><h3>Dolby Atmos</h3><p class="t-s pretty" style="margin-top:1.4rem"><strong>Immersive masters with loudness and binaural checks</strong>, delivered as an ADM file.</p></div><div class="card__foot"><span>ADM BWF</span><span>From $160</span></div></article>
+      </div>
+    </section>
+
+    <section class="bigobj bigobj--r" aria-label="A waveform, carved in type">
+      <div class="bigobj__obj ascii" data-zoom="1.4" data-ascii="wave" data-glyphs="ascii" data-cell="11" data-interactive data-cursor="Drag"></div>
+      <p class="bigobj__cap mono">A waveform, carved in type. Drag to turn it.</p>
+    </section>
+
+    <div class="mqx" style="--ra:9deg;--rb:-3deg" aria-hidden="true"><figure class="mqx__img" data-depth="14"><picture><source type="image/avif" data-hold-srcset="/saltline/images/21-the-vinyl-cutting-lathe-mid-cut-480.avif 480w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-800.avif 800w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-1372.avif 1372w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/21-the-vinyl-cutting-lathe-mid-cut-480.webp 480w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-800.webp 800w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-1372.webp 1372w" data-src="/saltline/images/21-the-vinyl-cutting-lathe-mid-cut-800.webp" width="1372" height="915" decoding="async" style="background-color:#887f73" data-lqip="data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBfNDgBgk/i//LQVJ5D9QAD+3rSZI7Hr5N2IlKH85l+l9rPObb2t6LFidw77i+cshPDqedlJEHELlT5z1o9EpwbEznr0kS1f+2pLz59ODI8goIkqC07BVX4UFmgcNueStnJ+n9YuD6eAAAA=" /></picture></figure><div class="mqx__band mqx__band--a"><div class="marquee mq" data-speed="50" data-dir="left" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Streaming</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/21-the-vinyl-cutting-lathe-mid-cut-480.avif 480w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-800.avif 800w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-1372.avif 1372w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/21-the-vinyl-cutting-lathe-mid-cut-480.webp 480w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-800.webp 800w, /saltline/images/21-the-vinyl-cutting-lathe-mid-cut-1372.webp 1372w" data-src="/saltline/images/21-the-vinyl-cutting-lathe-mid-cut-800.webp" width="1372" height="915" decoding="async" style="background-color:#887f73" data-lqip="data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAAAQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBfNDgBgk/i//LQVJ5D9QAD+3rSZI7Hr5N2IlKH85l+l9rPObb2t6LFidw77i+cshPDqedlJEHELlT5z1o9EpwbEznr0kS1f+2pLz59ODI8goIkqC07BVX4UFmgcNueStnJ+n9YuD6eAAAA=" /></picture></span><span class="mq__w">Vinyl</span><i class="mq__sep"></i><span class="mq__w">Atmos</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/22-one-monitor-at-dusk-480.avif 480w, /saltline/images/22-one-monitor-at-dusk-800.avif 800w, /saltline/images/22-one-monitor-at-dusk-999.avif 999w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/22-one-monitor-at-dusk-480.webp 480w, /saltline/images/22-one-monitor-at-dusk-800.webp 800w, /saltline/images/22-one-monitor-at-dusk-999.webp 999w" data-src="/saltline/images/22-one-monitor-at-dusk-800.webp" width="999" height="1249" decoding="async" style="background-color:#615d58" data-lqip="data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAADwBACdASoUABkAPt1iqU4opaOiMBgIARAbiWUAvdAQ3LVJKNKoZnEw25bgLHY9vwAA4bXWzFSwbVSjrtrST7vVmEWj2Y1rsCKRf7mc6JLuew0Rm1j607/20Ydl3iXkZc7FVV0iGE5Z0/tbP3S7meO5zVFTp+MHT2QFlmGPJEAAAA==" /></picture></span><span class="mq__w">DDP</span><i class="mq__sep"></i><span class="mq__w">One listening session</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/18-the-calm-of-the-mastering-suite-480.avif 480w, /saltline/images/18-the-calm-of-the-mastering-suite-800.avif 800w, /saltline/images/18-the-calm-of-the-mastering-suite-964.avif 964w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/18-the-calm-of-the-mastering-suite-480.webp 480w, /saltline/images/18-the-calm-of-the-mastering-suite-800.webp 800w, /saltline/images/18-the-calm-of-the-mastering-suite-964.webp 964w" data-src="/saltline/images/18-the-calm-of-the-mastering-suite-800.webp" width="964" height="1285" decoding="async" style="background-color:#8f867b" data-lqip="data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAwBQCdASoUABsAPt1kqk8opaOiKAqpEBuJZQC9WDTfg0PnmigQX0Nkmq0xC+KJRIuYAAD+4SDJ+G+nV7vqSDf56pRC5sfnxbYYYBAZeSOee8T6C9HiPA5avZpqsUmIkgi+PAuHNy6EL2DKAzOgKIN3yTZ6sQJadwdFYZ5qhhMg9SSSiCzCeW5CIS7nu6cMerweSNPHqmZtc1AFlOjWIGJ8pWdpYQyRLzP6bPwA" /></picture></span></span></div></div></div><div class="mqx__band mqx__band--b"><div class="marquee mq" data-speed="38" data-dir="right" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">One listening session</span><i class="mq__sep"></i><span class="mq__w">DDP</span><i class="mq__sep"></i><span class="mq__w">Atmos</span><i class="mq__sep"></i><span class="mq__w">Vinyl</span><i class="mq__sep"></i><span class="mq__w">Streaming</span><i class="mq__sep"></i></span></div></div></div></div>
+
+    <a class="next" href="/saltline/vocal-tuning/" data-cursor="Next">
+      <span class="next__fill"></span>
+      <span class="next__t">Vocal Tuning <span class="arrow">→</span></span>
+      <span class="next__label">Next page</span>
+    </a>
+  </main>
+
+  <footer class="footer dark" data-cursor="Book">
+  <canvas class="footer__canvas" aria-hidden="true"></canvas>
+  <div class="footer__inner">
+    <div class="grid footer__top">
+      <div class="footer__col t-m">
+        <p>Saltline<br /><span class="dim">1720 Wood Street<br />Oakland, CA 94607</span></p>
+        <p class="footer__hours"><span class="dim">Sessions</span> 10:00 to 02:00, seven days<br /><span class="dim">Front desk</span> Mon to Fri, 10:00 to 18:00</p>
+      </div>
+      <ul class="footer__links t-m">
+        <li><a href="#" data-hover-line>Instagram</a></li>
+        <li><a href="#" data-hover-line>Bandcamp</a></li>
+        <li><a href="#" data-hover-line>Spotify playlist</a></li>
+        <li><a href="#" data-hover-line>YouTube sessions</a></li>
+        <li><a href="#" data-hover-line>Newsletter</a></li>
+      </ul>
+      <ul class="footer__links t-m">
+        <li><a href="/saltline/rooms/" data-hover-line>The Rooms</a></li>
+        <li><a href="/saltline/pricing/" data-hover-line>Pricing</a></li>
+        <li><a href="/saltline/works/" data-hover-line>Works</a></li>
+        <li><a href="/saltline/faq/" data-hover-line>FAQ</a></li>
+        <li><a href="/saltline/booking/" data-hover-line>Booking</a></li>
+      </ul>
+    </div>
+    <a class="footer__big" href="mailto:sessions@saltline.studio">
+      <span class="footer__big-t" data-scramble>sessions@saltline.studio</span>
+    </a>
+    <div class="grid footer__bottom mono">
+      <span class="dim">Set in Hanken Grotesk &amp; Martian Mono</span>
+      <span>Oakland <span class="js-clock">--:--</span></span>
+      <span class="dim">© 2026 Saltline LLC</span>
+      <button class="footer__top-btn" data-scroll-top>Back to top ↑</button>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

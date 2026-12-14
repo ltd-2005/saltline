@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0c0c0b" />
+<meta property="og:site_name" content="Saltline" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://ltd-2005.github.io/saltline/og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/saltline/favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="/saltline/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/saltline/fonts/martian-mono-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');var h=document.documentElement;if(sessionStorage.getItem('fl-entered'))h.classList.add('is-returning');if(sessionStorage.getItem('fl-transition')){h.classList.add('is-arriving');sessionStorage.removeItem('fl-transition');}</script>
+
+  <title>Story · Saltline</title>
+  <meta name="description" content="The history of Saltline, from a rented Emeryville garage in 2009 to four rooms in a 1924 spice mill in West Oakland." />
+  <script type="module" crossorigin src="/saltline/assets/main-CU9rmNDq.js"></script>
+  <link rel="stylesheet" crossorigin href="/saltline/assets/main-Dcq0TE4N.css">
+  <link rel="modulepreload" fetchpriority="low" crossorigin href="/saltline/assets/ascii-BSLM6wU1.js">
+</head>
+<body class="page-story ">
+  <div class="grain" aria-hidden="true"></div>
+
+<!-- Custom scrollbar: always on screen, takes no layout space, so nothing shifts -->
+<div class="sbar" aria-hidden="true"><i class="sbar__thumb"></i></div>
+
+<!-- Loader: first visit of a session only -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__row">
+    <span class="loader__side">Saltline</span>
+    <span class="loader__meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="loader__side loader__side--r">West Oakland, CA</span>
+  </div>
+  <div class="loader__enter">
+    <button class="loader__btn" data-enter="sound"><span>Enter with sound</span></button>
+    <button class="loader__btn loader__btn--quiet" data-enter="quiet"><span>Enter quietly</span></button>
+  </div>
+  <p class="loader__hint mono">Headphones recommended. Type any letter to play the room.</p>
+</div>
+
+<!-- Page transition: a bank of faders -->
+<div class="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<!-- Cursor -->
+<div class="cursor" aria-hidden="true"><div class="cursor__b"><span class="cursor__label"></span></div></div>
+
+<!-- Instrument HUD (type to play) -->
+<div class="hud" aria-live="polite">
+  <span class="hud__key">A</span>
+  <span class="hud__meta mono"><b class="hud__inst">Rhodes</b><span class="hud__help">1-0 instrument, ↑↓ octave, ←→ echo</span></span>
+</div>
+
+<!-- Floating pill menu -->
+<nav class="pill" aria-label="Main">
+  <div class="pill__panel" id="menu-panel">
+    <ul class="menu rows rows--menu">
+      <li><a class="row menu__link" href="/saltline/" data-note="0"><span class="mono dim">00</span><span class="menu__t">Home</span></a></li>
+      <li><a class="row menu__link" href="/saltline/about/" data-note="1"><span class="mono dim">01</span><span class="menu__t">About</span></a></li>
+      <li><a class="row menu__link" href="/saltline/story/" data-note="2"><span class="mono dim">02</span><span class="menu__t">Story</span></a></li>
+      <li><a class="row menu__link" href="/saltline/team/" data-note="3"><span class="mono dim">03</span><span class="menu__t">Team</span></a></li>
+      <li><a class="row menu__link" href="/saltline/rooms/" data-note="4"><span class="mono dim">04</span><span class="menu__t">The Rooms</span></a></li>
+      <li><a class="row menu__link" href="/saltline/gear/" data-note="5"><span class="mono dim">05</span><span class="menu__t">Gear</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mixing/" data-note="6"><span class="mono dim">06</span><span class="menu__t">Mixing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mastering/" data-note="7"><span class="mono dim">07</span><span class="menu__t">Mastering</span></a></li>
+      <li><a class="row menu__link" href="/saltline/vocal-tuning/" data-note="8"><span class="mono dim">08</span><span class="menu__t">Vocal Tuning</span></a></li>
+      <li><a class="row menu__link" href="/saltline/editing/" data-note="9"><span class="mono dim">09</span><span class="menu__t">Editing &amp; Restoration</span></a></li>
+      <li><a class="row menu__link" href="/saltline/production/" data-note="10"><span class="mono dim">10</span><span class="menu__t">Production</span></a></li>
+      <li><a class="row menu__link" href="/saltline/pricing/" data-note="11"><span class="mono dim">11</span><span class="menu__t">Pricing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/" data-note="12"><span class="mono dim">12</span><span class="menu__t">Works</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/saltwater-hymns/" data-note="13"><span class="mono dim">13</span><span class="menu__t">Case: Saltwater Hymns</span></a></li>
+      <li><a class="row menu__link" href="/saltline/booking/" data-note="14"><span class="mono dim">14</span><span class="menu__t">Booking</span></a></li>
+      <li><a class="row menu__link" href="/saltline/faq/" data-note="15"><span class="mono dim">15</span><span class="menu__t">FAQ</span></a></li>
+    </ul>
+    <div class="pill__panel-foot mono"><span>1720 Wood St, Oakland CA 94607</span><span class="js-clock">--:--</span></div>
+  </div>
+  <div class="pill__bar">
+    <button class="pill__sq" aria-controls="menu-panel" aria-expanded="false" aria-label="Open menu"><i></i><i></i></button>
+    <a href="/saltline/" class="pill__name">Saltline</a>
+    <span class="pill__role dim">Recording, mixing and mastering</span>
+    <a href="/saltline/booking/" class="pill__cta">Book a session</a>
+    <button class="pill__sound" aria-pressed="false" aria-label="Toggle sound"><span class="eq"><i></i><i></i><i></i><i></i></span><span class="pill__sound-t">Off</span></button>
+  </div>
+</nav>
+
+
+  <main>
+    <section class="phero phero--alt" data-intro data-cue>
+      <div class="phero__obj ascii" data-ascii="tape" data-glyphs="ascii" data-tone="ink" data-interactive data-cursor="Drag"></div>
+      <h1 class="phero__title" data-intro-title>Our story</h1>
+      <div class="phero__meta">
+        <p class="phero__lede pretty" data-intro-fade><strong>From a rented garage in Emeryville to four rooms in an old spice mill.</strong> Seventeen years, told in the order it happened.</p>
+        <dl class="phero__facts" data-intro-fade><div><dt>Began</dt><dd>March 2009</dd></div><div><dt>Moved</dt><dd>June 2012</dd></div><div><dt>Now</dt><dd>Wood Street</dd></div></dl>
+      </div>
+    </section>
+    <section class="timeline">
+      <div class="timeline__line"><i></i></div>
+      <article class="tl-item">
+        <p class="tl-item__year tabular" data-scramble>2009</p>
+        <div class="tl-item__body"><h3 data-reveal="words">A garage in Emeryville</h3><p class="t-m pretty dim" data-reveal="lines"><strong>Ines and Callum rent a single garage behind a bike shop on 59th Street.</strong> Moving blankets on the walls, a 16-channel mixer on a door laid across two filing cabinets, and one good microphone they took turns paying off. The first record they finish is a seven-song EP for a band called Paper Moths. It costs $400.</p></div>
+        <div class="tl-item__media"><figure class="">
+          <div class="media media--zoom media--soft" data-reveal="clip" data-parallax-img="10" style="aspect-ratio: 1 / 1"><picture><source type="image/avif" data-hold-srcset="/saltline/images/39-the-first-garage-setup-in-emeryville-480.avif 480w, /saltline/images/39-the-first-garage-setup-in-emeryville-800.avif 800w, /saltline/images/39-the-first-garage-setup-in-emeryville-1062.avif 1062w" /><img alt="The first garage setup in Emeryville" loading="lazy" data-hold-srcset="/saltline/images/39-the-first-garage-setup-in-emeryville-480.webp 480w, /saltline/images/39-the-first-garage-setup-in-emeryville-800.webp 800w, /saltline/images/39-the-first-garage-setup-in-emeryville-1062.webp 1062w" data-src="/saltline/images/39-the-first-garage-setup-in-emeryville-800.webp" width="1062" height="1062" decoding="async" style="background-color:#60584d" data-lqip="data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADwBACdASoUABQAPt1orFCopaQiqAgBEBuJZQDKABF+5P/JWSUcdaWvHuqYkpaRvQAA/cIRe+zb6ZDr+eBlyjImY/KIGZnRKiY7mzeYwX1huQ9xc4UrGig5NuNMFwenrQYAUXGPoDZqZ6nTicry615x2lmrap0AQ0mU3YrZ14LErJe3sq0AtEOIFc3wBYRSN2sGnRfPRvnR8wsAAAA=" /></picture></div>
+          <figcaption class="media__fig"><span>Fig. 39</span><span>The first garage setup in Emeryville</span></figcaption>
+        </figure></div>
+      </article>
+      <article class="tl-item">
+        <p class="tl-item__year tabular" data-scramble>2011</p>
+        <div class="tl-item__body"><h3 data-reveal="words">Finding the mill</h3><p class="t-m pretty dim" data-reveal="lines"><strong>Driving home from a gig</strong>, Callum takes a wrong turn onto Wood Street and sees a “For Lease” sign on the old Pacific Coast Spice Mill, empty since 1987. The ground floor still smells of clove when it rains. They clap in the middle of the room and listen to the reverb for a full four seconds.</p></div>
+        <div class="tl-item__media"><figure class="">
+          <div class="media media--zoom media--soft" data-reveal="pixels" data-parallax-img="10" style="aspect-ratio: 3 / 2"><picture><source type="image/avif" data-hold-srcset="/saltline/images/38-the-empty-spice-mill-floor-in-2011-480.avif 480w, /saltline/images/38-the-empty-spice-mill-floor-in-2011-800.avif 800w, /saltline/images/38-the-empty-spice-mill-floor-in-2011-1372.avif 1372w" /><img alt="The empty spice mill floor in 2011" loading="lazy" data-hold-srcset="/saltline/images/38-the-empty-spice-mill-floor-in-2011-480.webp 480w, /saltline/images/38-the-empty-spice-mill-floor-in-2011-800.webp 800w, /saltline/images/38-the-empty-spice-mill-floor-in-2011-1372.webp 1372w" data-src="/saltline/images/38-the-empty-spice-mill-floor-in-2011-800.webp" width="1372" height="915" decoding="async" style="background-color:#5c5146" data-lqip="data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwAwCdASoUAA0APt1cpkyopSOiMAgBEBuJZwAAYf7i/GpW6g+lAAD+8ZGhp8dxPD3cWGzR0JNr2jn1Wr+lQ+mQwc1aqy/tp6Q82fJQlX565Me9XYjq9zy2XAZSOqesnx0I3o2zedsmDZvaylnf/4P+RRjZGAAA" /></picture></div>
+          <figcaption class="media__fig"><span>Fig. 38</span><span>The empty spice mill floor in 2011</span></figcaption>
+        </figure></div>
+      </article>
+      <article class="tl-item">
+        <p class="tl-item__year tabular" data-scramble>2012</p>
+        <div class="tl-item__body"><h3 data-reveal="words">Building the rooms</h3><p class="t-m pretty dim" data-reveal="lines"><strong>Eight months of renovation, most of it done by friends paid in pizza and studio time.</strong> The timber trusses in Room A are cleaned by hand. A 1976 Neve console arrives from a closing studio in Burbank on the back of a rented truck, and Hollis Brandt joins to wire it. Under the floorboards they find a white tide line of old sea salt on every wall, and the studio finally has a name.</p></div>
+        <div class="tl-item__media"><figure class="">
+          <div class="media media--zoom media--soft" data-reveal="blinds" data-dither data-parallax-img="10" style="aspect-ratio: 4 / 5"><picture><source type="image/avif" data-hold-srcset="/saltline/images/40-scaffolding-in-the-live-room-2012-480.avif 480w, /saltline/images/40-scaffolding-in-the-live-room-2012-800.avif 800w, /saltline/images/40-scaffolding-in-the-live-room-2012-999.avif 999w" /><img alt="Scaffolding in the live room, 2012" loading="lazy" data-hold-srcset="/saltline/images/40-scaffolding-in-the-live-room-2012-480.webp 480w, /saltline/images/40-scaffolding-in-the-live-room-2012-800.webp 800w, /saltline/images/40-scaffolding-in-the-live-room-2012-999.webp 999w" data-src="/saltline/images/40-scaffolding-in-the-live-room-2012-800.webp" width="999" height="1249" decoding="async" style="background-color:#584b3e" data-lqip="data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACQBQCdASoUABkAPt1mq1EopSOiqAgBEBuJZwC/OBBR+eReRic8fj9c5TTWypqbb2U5/ZE4AAD+8tyK96le8ZVc0ICoYWynHUjFJ3PIJCfqHChVDbtzNbiLdjO3pPfGp6FAEY44Te07zGzZP3k0QPbcwgd5zodfeZpnjSVqm0tBx5JwMJyn/IIR19PBiMm9DrT6gBBZUFQ9VG2KNC1XPl4UNRVrZaKR9koL5o3VYAA=" /></picture></div>
+          <figcaption class="media__fig"><span>Fig. 40</span><span>Scaffolding in the live room, 2012</span></figcaption>
+        </figure></div>
+      </article>
+      <article class="tl-item">
+        <p class="tl-item__year tabular" data-scramble>2015</p>
+        <div class="tl-item__body"><h3 data-reveal="words">Room B opens</h3><p class="t-m pretty dim" data-reveal="lines"><strong>The old packing room becomes Salt, a dedicated mix room built around an SSL 4048 E.</strong> Junie Park joins as the first full-time vocal producer, and the Annex booths go in next door.</p></div>
+        <div class="tl-item__media"><div class="ascii" style="aspect-ratio:1" data-ascii="fader" data-glyphs="bars" data-cell="8"></div></div>
+      </article>
+      <article class="tl-item">
+        <p class="tl-item__year tabular" data-scramble>2018</p>
+        <div class="tl-item__body"><h3 data-reveal="words">First nomination</h3><p class="t-m pretty dim" data-reveal="lines"><strong>Ines’s master of Halyard’s debut is nominated for Best Engineered Album, Non-Classical.</strong> They don’t win. The party is excellent anyway, and the phone starts ringing from labels in LA and New York.</p></div>
+        <div class="tl-item__media"><div class="ascii" style="aspect-ratio:1" data-ascii="vinyl" data-glyphs="bars" data-cell="8"></div></div>
+      </article>
+      <article class="tl-item">
+        <p class="tl-item__year tabular" data-scramble>2020</p>
+        <div class="tl-item__body"><h3 data-reveal="words">Sessions from anywhere</h3><p class="t-m pretty dim" data-reveal="lines"><strong>With the doors shut</strong>, the team builds a remote workflow: streamed sessions, mixes reviewed with timestamped notes, and drives couriered across the Bay. Half of our clients still work this way.</p></div>
+        <div class="tl-item__media"><div class="ascii" style="aspect-ratio:1" data-ascii="headphones" data-glyphs="bars" data-cell="8"></div></div>
+      </article>
+      <article class="tl-item">
+        <p class="tl-item__year tabular" data-scramble>2023</p>
+        <div class="tl-item__body"><h3 data-reveal="words">Atmos and a lathe</h3><p class="t-m pretty dim" data-reveal="lines"><strong>Room B is rebuilt for Dolby Atmos 9.1.4</strong>, and a restored Neumann VMS 70 cutting lathe moves into Room C, which gets its name, Lantern, from the lamp above it.</p></div>
+        <div class="tl-item__media"><div class="ascii" style="aspect-ratio:1" data-ascii="speaker" data-glyphs="bars" data-cell="8"></div></div>
+      </article>
+      <article class="tl-item">
+        <p class="tl-item__year tabular" data-scramble>2026</p>
+        <div class="tl-item__body"><h3 data-reveal="words">Seventeen years in</h3><p class="t-m pretty dim" data-reveal="lines"><strong>Nine people, four rooms and 1,412 records.</strong> Wren Calloway’s Saltwater Hymns is cut to lacquer in Room C in October. We are booking into the spring of 2027.</p></div>
+        <div class="tl-item__media"><div class="ascii" style="aspect-ratio:1" data-ascii="mic" data-glyphs="bars" data-cell="8"></div></div>
+      </article>
+    </section>
+    <section class="quote-band dark" data-cue>
+      <figure><blockquote class="balance" data-reveal="words">“We clapped once in the middle of the empty floor and listened to it ring for four seconds. <strong class="hl">We signed the lease the next morning.</strong>”</blockquote><figcaption><span>Callum Reyes-Whitford</span><span class="dim">Co-founder, on finding the mill</span></figcaption></figure>
+    </section>
+
+    <section class="bigobj bigobj--l" aria-label="A waveform, carved in type">
+      <div class="bigobj__obj ascii" data-zoom="1.4" data-ascii="wave" data-glyphs="bars" data-cell="9" data-interactive data-cursor="Drag"></div>
+      <p class="bigobj__cap mono">A waveform, carved in type. Drag to turn it.</p>
+    </section>
+
+    <div class="mqx" style="--ra:-7deg;--rb:5deg" aria-hidden="true"><figure class="mqx__img" data-depth="14"><picture><source type="image/avif" data-hold-srcset="/saltline/images/39-the-first-garage-setup-in-emeryville-480.avif 480w, /saltline/images/39-the-first-garage-setup-in-emeryville-800.avif 800w, /saltline/images/39-the-first-garage-setup-in-emeryville-1062.avif 1062w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/39-the-first-garage-setup-in-emeryville-480.webp 480w, /saltline/images/39-the-first-garage-setup-in-emeryville-800.webp 800w, /saltline/images/39-the-first-garage-setup-in-emeryville-1062.webp 1062w" data-src="/saltline/images/39-the-first-garage-setup-in-emeryville-800.webp" width="1062" height="1062" decoding="async" style="background-color:#60584d" data-lqip="data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADwBACdASoUABQAPt1orFCopaQiqAgBEBuJZQDKABF+5P/JWSUcdaWvHuqYkpaRvQAA/cIRe+zb6ZDr+eBlyjImY/KIGZnRKiY7mzeYwX1huQ9xc4UrGig5NuNMFwenrQYAUXGPoDZqZ6nTicry615x2lmrap0AQ0mU3YrZ14LErJe3sq0AtEOIFc3wBYRSN2sGnRfPRvnR8wsAAAA=" /></picture></figure><div class="mqx__band mqx__band--a"><div class="marquee mq" data-speed="50" data-dir="left" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Emeryville garage</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/39-the-first-garage-setup-in-emeryville-480.avif 480w, /saltline/images/39-the-first-garage-setup-in-emeryville-800.avif 800w, /saltline/images/39-the-first-garage-setup-in-emeryville-1062.avif 1062w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/39-the-first-garage-setup-in-emeryville-480.webp 480w, /saltline/images/39-the-first-garage-setup-in-emeryville-800.webp 800w, /saltline/images/39-the-first-garage-setup-in-emeryville-1062.webp 1062w" data-src="/saltline/images/39-the-first-garage-setup-in-emeryville-800.webp" width="1062" height="1062" decoding="async" style="background-color:#60584d" data-lqip="data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAADwBACdASoUABQAPt1orFCopaQiqAgBEBuJZQDKABF+5P/JWSUcdaWvHuqYkpaRvQAA/cIRe+zb6ZDr+eBlyjImY/KIGZnRKiY7mzeYwX1huQ9xc4UrGig5NuNMFwenrQYAUXGPoDZqZ6nTicry615x2lmrap0AQ0mU3YrZ14LErJe3sq0AtEOIFc3wBYRSN2sGnRfPRvnR8wsAAAA=" /></picture></span><span class="mq__w">Wood Street</span><i class="mq__sep"></i><span class="mq__w">1924</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/38-the-empty-spice-mill-floor-in-2011-480.avif 480w, /saltline/images/38-the-empty-spice-mill-floor-in-2011-800.avif 800w, /saltline/images/38-the-empty-spice-mill-floor-in-2011-1372.avif 1372w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/38-the-empty-spice-mill-floor-in-2011-480.webp 480w, /saltline/images/38-the-empty-spice-mill-floor-in-2011-800.webp 800w, /saltline/images/38-the-empty-spice-mill-floor-in-2011-1372.webp 1372w" data-src="/saltline/images/38-the-empty-spice-mill-floor-in-2011-800.webp" width="1372" height="915" decoding="async" style="background-color:#5c5146" data-lqip="data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwAwCdASoUAA0APt1cpkyopSOiMAgBEBuJZwAAYf7i/GpW6g+lAAD+8ZGhp8dxPD3cWGzR0JNr2jn1Wr+lQ+mQwc1aqy/tp6Q82fJQlX565Me9XYjq9zy2XAZSOqesnx0I3o2zedsmDZvaylnf/4P+RRjZGAAA" /></picture></span><span class="mq__w">Salt on the walls</span><i class="mq__sep"></i><span class="mq__w">Still here</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/40-scaffolding-in-the-live-room-2012-480.avif 480w, /saltline/images/40-scaffolding-in-the-live-room-2012-800.avif 800w, /saltline/images/40-scaffolding-in-the-live-room-2012-999.avif 999w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/40-scaffolding-in-the-live-room-2012-480.webp 480w, /saltline/images/40-scaffolding-in-the-live-room-2012-800.webp 800w, /saltline/images/40-scaffolding-in-the-live-room-2012-999.webp 999w" data-src="/saltline/images/40-scaffolding-in-the-live-room-2012-800.webp" width="999" height="1249" decoding="async" style="background-color:#584b3e" data-lqip="data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACQBQCdASoUABkAPt1mq1EopSOiqAgBEBuJZwC/OBBR+eReRic8fj9c5TTWypqbb2U5/ZE4AAD+8tyK96le8ZVc0ICoYWynHUjFJ3PIJCfqHChVDbtzNbiLdjO3pPfGp6FAEY44Te07zGzZP3k0QPbcwgd5zodfeZpnjSVqm0tBx5JwMJyn/IIR19PBiMm9DrT6gBBZUFQ9VG2KNC1XPl4UNRVrZaKR9koL5o3VYAA=" /></picture></span></span></div></div></div><div class="mqx__band mqx__band--b"><div class="marquee mq" data-speed="38" data-dir="right" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Still here</span><i class="mq__sep"></i><span class="mq__w">Salt on the walls</span><i class="mq__sep"></i><span class="mq__w">1924</span><i class="mq__sep"></i><span class="mq__w">Wood Street</span><i class="mq__sep"></i><span class="mq__w">Emeryville garage</span><i class="mq__sep"></i></span></div></div></div></div>
+
+    <a class="next" href="/saltline/team/" data-cursor="Next">
+      <span class="next__fill"></span>
+      <span class="next__t">Team <span class="arrow">→</span></span>
+      <span class="next__label">Next page</span>
+    </a>
+  </main>
+
+  <footer class="footer dark" data-cursor="Book">
+  <canvas class="footer__canvas" aria-hidden="true"></canvas>
+  <div class="footer__inner">
+    <div class="grid footer__top">
+      <div class="footer__col t-m">
+        <p>Saltline<br /><span class="dim">1720 Wood Street<br />Oakland, CA 94607</span></p>
+        <p class="footer__hours"><span class="dim">Sessions</span> 10:00 to 02:00, seven days<br /><span class="dim">Front desk</span> Mon to Fri, 10:00 to 18:00</p>
+      </div>
+      <ul class="footer__links t-m">
+        <li><a href="#" data-hover-line>Instagram</a></li>
+        <li><a href="#" data-hover-line>Bandcamp</a></li>
+        <li><a href="#" data-hover-line>Spotify playlist</a></li>
+        <li><a href="#" data-hover-line>YouTube sessions</a></li>
+        <li><a href="#" data-hover-line>Newsletter</a></li>
+      </ul>
+      <ul class="footer__links t-m">
+        <li><a href="/saltline/rooms/" data-hover-line>The Rooms</a></li>
+        <li><a href="/saltline/pricing/" data-hover-line>Pricing</a></li>
+        <li><a href="/saltline/works/" data-hover-line>Works</a></li>
+        <li><a href="/saltline/faq/" data-hover-line>FAQ</a></li>
+        <li><a href="/saltline/booking/" data-hover-line>Booking</a></li>
+      </ul>
+    </div>
+    <a class="footer__big" href="mailto:sessions@saltline.studio">
+      <span class="footer__big-t" data-scramble>sessions@saltline.studio</span>
+    </a>
+    <div class="grid footer__bottom mono">
+      <span class="dim">Set in Hanken Grotesk &amp; Martian Mono</span>
+      <span>Oakland <span class="js-clock">--:--</span></span>
+      <span class="dim">© 2026 Saltline LLC</span>
+      <button class="footer__top-btn" data-scroll-top>Back to top ↑</button>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

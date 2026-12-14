@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0c0c0b" />
+<meta property="og:site_name" content="Saltline" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://ltd-2005.github.io/saltline/og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/saltline/favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="/saltline/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/saltline/fonts/martian-mono-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');var h=document.documentElement;if(sessionStorage.getItem('fl-entered'))h.classList.add('is-returning');if(sessionStorage.getItem('fl-transition')){h.classList.add('is-arriving');sessionStorage.removeItem('fl-transition');}</script>
+
+  <title>Mixing · Saltline</title>
+  <meta name="description" content="Mixing at Saltline in West Oakland: analogue SSL mixes, Dolby Atmos immersive mixes, two rounds of revisions and stems included." />
+  <script type="module" crossorigin src="/saltline/assets/main-CU9rmNDq.js"></script>
+  <link rel="stylesheet" crossorigin href="/saltline/assets/main-Dcq0TE4N.css">
+  <link rel="modulepreload" fetchpriority="low" crossorigin href="/saltline/assets/ascii-BSLM6wU1.js">
+</head>
+<body class="page-mixing ">
+  <div class="grain" aria-hidden="true"></div>
+
+<!-- Custom scrollbar: always on screen, takes no layout space, so nothing shifts -->
+<div class="sbar" aria-hidden="true"><i class="sbar__thumb"></i></div>
+
+<!-- Loader: first visit of a session only -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__row">
+    <span class="loader__side">Saltline</span>
+    <span class="loader__meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="loader__side loader__side--r">West Oakland, CA</span>
+  </div>
+  <div class="loader__enter">
+    <button class="loader__btn" data-enter="sound"><span>Enter with sound</span></button>
+    <button class="loader__btn loader__btn--quiet" data-enter="quiet"><span>Enter quietly</span></button>
+  </div>
+  <p class="loader__hint mono">Headphones recommended. Type any letter to play the room.</p>
+</div>
+
+<!-- Page transition: a bank of faders -->
+<div class="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<!-- Cursor -->
+<div class="cursor" aria-hidden="true"><div class="cursor__b"><span class="cursor__label"></span></div></div>
+
+<!-- Instrument HUD (type to play) -->
+<div class="hud" aria-live="polite">
+  <span class="hud__key">A</span>
+  <span class="hud__meta mono"><b class="hud__inst">Rhodes</b><span class="hud__help">1-0 instrument, ↑↓ octave, ←→ echo</span></span>
+</div>
+
+<!-- Floating pill menu -->
+<nav class="pill" aria-label="Main">
+  <div class="pill__panel" id="menu-panel">
+    <ul class="menu rows rows--menu">
+      <li><a class="row menu__link" href="/saltline/" data-note="0"><span class="mono dim">00</span><span class="menu__t">Home</span></a></li>
+      <li><a class="row menu__link" href="/saltline/about/" data-note="1"><span class="mono dim">01</span><span class="menu__t">About</span></a></li>
+      <li><a class="row menu__link" href="/saltline/story/" data-note="2"><span class="mono dim">02</span><span class="menu__t">Story</span></a></li>
+      <li><a class="row menu__link" href="/saltline/team/" data-note="3"><span class="mono dim">03</span><span class="menu__t">Team</span></a></li>
+      <li><a class="row menu__link" href="/saltline/rooms/" data-note="4"><span class="mono dim">04</span><span class="menu__t">The Rooms</span></a></li>
+      <li><a class="row menu__link" href="/saltline/gear/" data-note="5"><span class="mono dim">05</span><span class="menu__t">Gear</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mixing/" data-note="6"><span class="mono dim">06</span><span class="menu__t">Mixing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mastering/" data-note="7"><span class="mono dim">07</span><span class="menu__t">Mastering</span></a></li>
+      <li><a class="row menu__link" href="/saltline/vocal-tuning/" data-note="8"><span class="mono dim">08</span><span class="menu__t">Vocal Tuning</span></a></li>
+      <li><a class="row menu__link" href="/saltline/editing/" data-note="9"><span class="mono dim">09</span><span class="menu__t">Editing &amp; Restoration</span></a></li>
+      <li><a class="row menu__link" href="/saltline/production/" data-note="10"><span class="mono dim">10</span><span class="menu__t">Production</span></a></li>
+      <li><a class="row menu__link" href="/saltline/pricing/" data-note="11"><span class="mono dim">11</span><span class="menu__t">Pricing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/" data-note="12"><span class="mono dim">12</span><span class="menu__t">Works</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/saltwater-hymns/" data-note="13"><span class="mono dim">13</span><span class="menu__t">Case: Saltwater Hymns</span></a></li>
+      <li><a class="row menu__link" href="/saltline/booking/" data-note="14"><span class="mono dim">14</span><span class="menu__t">Booking</span></a></li>
+      <li><a class="row menu__link" href="/saltline/faq/" data-note="15"><span class="mono dim">15</span><span class="menu__t">FAQ</span></a></li>
+    </ul>
+    <div class="pill__panel-foot mono"><span>1720 Wood St, Oakland CA 94607</span><span class="js-clock">--:--</span></div>
+  </div>
+  <div class="pill__bar">
+    <button class="pill__sq" aria-controls="menu-panel" aria-expanded="false" aria-label="Open menu"><i></i><i></i></button>
+    <a href="/saltline/" class="pill__name">Saltline</a>
+    <span class="pill__role dim">Recording, mixing and mastering</span>
+    <a href="/saltline/booking/" class="pill__cta">Book a session</a>
+    <button class="pill__sound" aria-pressed="false" aria-label="Toggle sound"><span class="eq"><i></i><i></i><i></i><i></i></span><span class="pill__sound-t">Off</span></button>
+  </div>
+</nav>
+
+
+  <main>
+    <section class="phero phero--image dark" data-intro data-cue>
+      <div class="phero__bg" data-intro-bg><picture><source type="image/avif" media="(max-width: 600px)" srcset="/saltline/images/13-channel-strips-in-cold-window-light-1200.avif 1x, /saltline/images/13-channel-strips-in-cold-window-light-1496.avif 2x" /><source type="image/webp" media="(max-width: 600px)" srcset="/saltline/images/13-channel-strips-in-cold-window-light-1200.webp 1x, /saltline/images/13-channel-strips-in-cold-window-light-1496.webp 2x" /><source type="image/avif" srcset="/saltline/images/13-channel-strips-in-cold-window-light-480.avif 480w, /saltline/images/13-channel-strips-in-cold-window-light-800.avif 800w, /saltline/images/13-channel-strips-in-cold-window-light-1200.avif 1200w, /saltline/images/13-channel-strips-in-cold-window-light-1496.avif 1496w" sizes="(min-aspect-ratio: 1496/842) 100vw, 178vh" /><img alt="Channel strips in cold window light" fetchpriority="high" src="/saltline/images/13-channel-strips-in-cold-window-light-800.webp" srcset="/saltline/images/13-channel-strips-in-cold-window-light-480.webp 480w, /saltline/images/13-channel-strips-in-cold-window-light-800.webp 800w, /saltline/images/13-channel-strips-in-cold-window-light-1200.webp 1200w, /saltline/images/13-channel-strips-in-cold-window-light-1496.webp 1496w" sizes="(min-aspect-ratio: 1496/842) 100vw, 178vh" width="1496" height="842" decoding="async" style="background-color:#51514a" data-lqip="data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoUAAsAPt1apkyopSOiMAgBEBuJZwAAXK7UnWqwj4xG/DgA/ulf1dcyOz2b6c/9cex/JRqknco5QKCXsP+PK9l5CYDjB5qnTiWjE4ecqRvbPvP4iKTBG9DuHkAAAA==" /></picture></div>
+      <h1 class="phero__title" data-intro-title>Mixing</h1>
+      <div class="phero__meta">
+        <p class="phero__lede pretty" data-intro-fade><strong>Analogue, in the box, or both.</strong> We mix on the SSL in Room B with your session open next to it, and we send you mixes you can comment on to the second.</p>
+        <dl class="phero__facts" data-intro-fade><div><dt>From</dt><dd>$650 a song</dd></div><div><dt>Turnaround</dt><dd>5 days</dd></div><div><dt>Revisions</dt><dd>Two rounds</dd></div></dl>
+      </div>
+    </section>
+    <section class="page-intro" data-cue>
+      <p class="page-intro__big t-xl balance" data-reveal="read"><strong class="hl">A good mix is mostly decisions.</strong> Which guitar leads, where the vocal sits on a quiet verse, how loud the kick should be when nobody is dancing. We make those decisions with you, not for you.</p>
+      <div class="page-intro__cols"><p class="t-m pretty dim" data-reveal="lines"><strong>Every mix starts with a call and your reference tracks.</strong> We do a first pass, you send notes in plain language on a timestamped player, we do a second pass. Most songs land on the second round.</p><p class="t-m pretty dim" data-reveal="lines"><strong>Mixes are printed through the SSL and our outboard and recalled in hours.</strong> You get the stereo mix, an instrumental, an a cappella and stems for every group, without asking.</p></div>
+    </section>
+    <section class="demo dark" data-cue>
+      <div class="demo__copy"><h2 data-reveal="words">Ride the faders</h2><p class="t-m pretty" data-reveal="lines"><strong>This is the house band, split into five stems.</strong> Push the vocal up, mute the drums, solo the room reverb. It is roughly how the first hour of a mix feels, minus the coffee.</p><a href="/saltline/rooms/#room-b" class="btn btn--line">See the rooms <span class="arrow">→</span></a></div>
+      <div class="demo__player" data-reveal="up"><div class="player" data-player="mix" data-title="Mix it yourself" data-sub="Five stems · played live in your browser"></div></div>
+    </section>
+    <section class="section">
+      <div class="sec-head"><h2 data-reveal="chars">How a mix goes</h2><p class="t-m pretty dim" data-reveal="lines">Five steps, most of them involving you.</p></div>
+      <ol class="steps"><li data-reveal="up"><span class="mono">01</span><h3>Send the session</h3><p class="pretty"><strong>Upload your multitracks or Pro Tools session.</strong> We check every file the same day and tell you if anything is missing or clipped.</p></li><li data-reveal="up"><span class="mono">02</span><h3>A call and a plan</h3><p class="pretty"><strong>Thirty minutes with your engineer about the song</strong>, the references and anything that keeps you up at night.</p></li><li data-reveal="up"><span class="mono">03</span><h3>First mix</h3><p class="pretty">Delivered in five working days on a private player where you can leave notes on the exact second.</p></li><li data-reveal="up"><span class="mono">04</span><h3>Two rounds of notes</h3><p class="pretty"><strong>We take your notes, and our own, and send revised mixes.</strong> Extra rounds are $90 a song.</p></li><li data-reveal="up"><span class="mono">05</span><h3>Delivery</h3><p class="pretty">Final mixes, instrumentals, a cappellas and stems at your session’s sample rate, ready for mastering.</p></li></ol>
+    </section>
+    <section class="split" data-cue>
+      <div class="split__media">
+        <figure class="">
+          <div class="media media--zoom" data-reveal="pixels" data-parallax-img="10" style="aspect-ratio: 1 / 1"><picture><source type="image/avif" data-hold-srcset="/saltline/images/16-session-notes-on-the-console-bridge-480.avif 480w, /saltline/images/16-session-notes-on-the-console-bridge-800.avif 800w, /saltline/images/16-session-notes-on-the-console-bridge-1126.avif 1126w" /><img alt="Session notes on the console bridge" loading="lazy" data-hold-srcset="/saltline/images/16-session-notes-on-the-console-bridge-480.webp 480w, /saltline/images/16-session-notes-on-the-console-bridge-800.webp 800w, /saltline/images/16-session-notes-on-the-console-bridge-1126.webp 1126w" data-src="/saltline/images/16-session-notes-on-the-console-bridge-800.webp" width="1126" height="1126" decoding="async" style="background-color:#6b685c" data-lqip="data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAwBQCdASoUABQAPt1mq1EopSOiqAgBEBuJZQDE2YukW/346OYCmKlfCTSo8FGkY6fkAAD977XUU0vPzVpjA7srElRYdMc34T3aMCakte3OPcNVTKam8Fysb93ZX23NLVLTDn72kyaOxho1miQDez6tdnarRlAig4U1ic6g5Fj5AfWNhzFc2hTz8XhzhwCzFHLRw5fSf2nQ7uLMWdUmKHFQVvu/6kUgfbgo/ooxjQ4HKZIgAAA=" /></picture></div>
+          <figcaption class="media__fig"><span>Fig. 16</span><span>Session notes on the console bridge</span></figcaption>
+        </figure>
+      </div>
+      <div class="split__copy">
+        <h2 data-reveal="words">Notes in plain language</h2>
+        <p class="t-m pretty" data-reveal="lines"><strong>You don’t need to know the words.</strong> “The chorus feels small” is a perfectly good note, and so is “I miss the bit where the guitar squeaks.” We will translate.</p><p class="t-m pretty" data-reveal="lines"><strong>Every comment is kept with its mix version</strong>, so nothing gets lost between rounds and you can always go back.</p>
+      </div>
+    </section>
+    <section class="demo dark" id="immersive" data-cue>
+      <div class="demo__copy"><h2 data-reveal="words">Immersive mixing</h2><p class="t-m pretty" data-reveal="lines"><strong>Room B is a full Dolby Atmos 9.1.4 room.</strong> We mix for Apple Music spatial audio and Tidal, and deliver an ADM file plus a binaural fold-down that sounds right on any pair of headphones.</p><p class="t-m pretty dim" data-reveal="lines"><strong>From $900 a song</strong>, or $400 to convert an existing stereo mix with stems.</p></div>
+      <div class="demo__player ascii" style="min-height:56rem" data-ascii="speaker" data-glyphs="bars" data-tone="paper" data-cell="9" data-interactive data-cursor="Strike"></div>
+    </section>
+    <section class="section">
+      <div class="sec-head"><h2 data-reveal="chars">What you get</h2><p class="t-m pretty dim" data-reveal="lines">Included in every mix, no upsell.</p></div>
+      <div class="cards" data-stagger="0.1">
+        <article class="card" data-tilt="5"><span class="card__n">01</span><div><h3>Stereo master-ready mix</h3><p class="t-s pretty" style="margin-top:1.4rem"><strong>24 or 32-bit at your session rate</strong>, with 3 dB of headroom for mastering.</p></div><div class="card__foot"><span>WAV</span><span>Included</span></div></article>
+        <article class="card" data-tilt="5"><span class="card__n">02</span><div><h3>Alternate versions</h3><p class="t-s pretty" style="margin-top:1.4rem">Instrumental, a cappella, TV mix and a clean version if you need one.</p></div><div class="card__foot"><span>Four versions</span><span>Included</span></div></article>
+        <article class="card" data-tilt="5"><span class="card__n">03</span><div><h3>Stems</h3><p class="t-s pretty" style="margin-top:1.4rem">Drums, bass, music, vocals and effects, aligned from zero, for sync and remixes.</p></div><div class="card__foot"><span>Five groups</span><span>Included</span></div></article>
+      </div>
+    </section>
+
+    <section class="bigobj bigobj--l" aria-label="Two-inch tape reel">
+      <div class="bigobj__obj ascii" data-zoom="1.4" data-ascii="tape" data-glyphs="bars" data-cell="9" data-interactive data-cursor="Drag"></div>
+      <p class="bigobj__cap mono">Two-inch tape reel. Drag to turn it.</p>
+    </section>
+
+    <div class="mqx" style="--ra:-7deg;--rb:5deg" aria-hidden="true"><figure class="mqx__img" data-depth="14"><picture><source type="image/avif" data-hold-srcset="/saltline/images/13-channel-strips-in-cold-window-light-480.avif 480w, /saltline/images/13-channel-strips-in-cold-window-light-800.avif 800w, /saltline/images/13-channel-strips-in-cold-window-light-1200.avif 1200w, /saltline/images/13-channel-strips-in-cold-window-light-1496.avif 1496w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/13-channel-strips-in-cold-window-light-480.webp 480w, /saltline/images/13-channel-strips-in-cold-window-light-800.webp 800w, /saltline/images/13-channel-strips-in-cold-window-light-1200.webp 1200w, /saltline/images/13-channel-strips-in-cold-window-light-1496.webp 1496w" data-src="/saltline/images/13-channel-strips-in-cold-window-light-800.webp" width="1496" height="842" decoding="async" style="background-color:#51514a" data-lqip="data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoUAAsAPt1apkyopSOiMAgBEBuJZwAAXK7UnWqwj4xG/DgA/ulf1dcyOz2b6c/9cex/JRqknco5QKCXsP+PK9l5CYDjB5qnTiWjE4ecqRvbPvP4iKTBG9DuHkAAAA==" /></picture></figure><div class="mqx__band mqx__band--a"><div class="marquee mq" data-speed="50" data-dir="left" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Balance</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/13-channel-strips-in-cold-window-light-480.avif 480w, /saltline/images/13-channel-strips-in-cold-window-light-800.avif 800w, /saltline/images/13-channel-strips-in-cold-window-light-1200.avif 1200w, /saltline/images/13-channel-strips-in-cold-window-light-1496.avif 1496w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/13-channel-strips-in-cold-window-light-480.webp 480w, /saltline/images/13-channel-strips-in-cold-window-light-800.webp 800w, /saltline/images/13-channel-strips-in-cold-window-light-1200.webp 1200w, /saltline/images/13-channel-strips-in-cold-window-light-1496.webp 1496w" data-src="/saltline/images/13-channel-strips-in-cold-window-light-800.webp" width="1496" height="842" decoding="async" style="background-color:#51514a" data-lqip="data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADQAwCdASoUAAsAPt1apkyopSOiMAgBEBuJZwAAXK7UnWqwj4xG/DgA/ulf1dcyOz2b6c/9cex/JRqknco5QKCXsP+PK9l5CYDjB5qnTiWjE4ecqRvbPvP4iKTBG9DuHkAAAA==" /></picture></span><span class="mq__w">Depth</span><i class="mq__sep"></i><span class="mq__w">Glue</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/16-session-notes-on-the-console-bridge-480.avif 480w, /saltline/images/16-session-notes-on-the-console-bridge-800.avif 800w, /saltline/images/16-session-notes-on-the-console-bridge-1126.avif 1126w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/16-session-notes-on-the-console-bridge-480.webp 480w, /saltline/images/16-session-notes-on-the-console-bridge-800.webp 800w, /saltline/images/16-session-notes-on-the-console-bridge-1126.webp 1126w" data-src="/saltline/images/16-session-notes-on-the-console-bridge-800.webp" width="1126" height="1126" decoding="async" style="background-color:#6b685c" data-lqip="data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAwBQCdASoUABQAPt1mq1EopSOiqAgBEBuJZQDE2YukW/346OYCmKlfCTSo8FGkY6fkAAD977XUU0vPzVpjA7srElRYdMc34T3aMCakte3OPcNVTKam8Fysb93ZX23NLVLTDn72kyaOxho1miQDez6tdnarRlAig4U1ic6g5Fj5AfWNhzFc2hTz8XhzhwCzFHLRw5fSf2nQ7uLMWdUmKHFQVvu/6kUgfbgo/ooxjQ4HKZIgAAA=" /></picture></span><span class="mq__w">Air</span><i class="mq__sep"></i><span class="mq__w">Two rounds of notes</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/9-the-long-console-in-the-mix-room-480.avif 480w, /saltline/images/9-the-long-console-in-the-mix-room-800.avif 800w, /saltline/images/9-the-long-console-in-the-mix-room-964.avif 964w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/9-the-long-console-in-the-mix-room-480.webp 480w, /saltline/images/9-the-long-console-in-the-mix-room-800.webp 800w, /saltline/images/9-the-long-console-in-the-mix-room-964.webp 964w" data-src="/saltline/images/9-the-long-console-in-the-mix-room-800.webp" width="964" height="1285" decoding="async" style="background-color:#3c3933" data-lqip="data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACQBQCdASoUABsAPt1iqE2opaQiMBgIARAbiWcAwP0gAUEB2A0dcFHsyGNT00eyZRc8AnOBgADOObDZZbPjyW7EFm5xPMKGVqNQR53YCp2uVlHQ2rk/uovg2J6S7ZC9V4twbk/pthOAUmRLL1115+Op3IpxY1TGmoym6Yh75Rt9R0Re5KoSFR9TujLG0+jXnwydy04jXvzA6sUwSjBh0OhMycVg50SglMvwxG8N6gAAAA==" /></picture></span></span></div></div></div><div class="mqx__band mqx__band--b"><div class="marquee mq" data-speed="38" data-dir="right" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Two rounds of notes</span><i class="mq__sep"></i><span class="mq__w">Air</span><i class="mq__sep"></i><span class="mq__w">Glue</span><i class="mq__sep"></i><span class="mq__w">Depth</span><i class="mq__sep"></i><span class="mq__w">Balance</span><i class="mq__sep"></i></span></div></div></div></div>
+
+    <a class="next" href="/saltline/mastering/" data-cursor="Next">
+      <span class="next__fill"></span>
+      <span class="next__t">Mastering <span class="arrow">→</span></span>
+      <span class="next__label">Next page</span>
+    </a>
+  </main>
+
+  <footer class="footer dark" data-cursor="Book">
+  <canvas class="footer__canvas" aria-hidden="true"></canvas>
+  <div class="footer__inner">
+    <div class="grid footer__top">
+      <div class="footer__col t-m">
+        <p>Saltline<br /><span class="dim">1720 Wood Street<br />Oakland, CA 94607</span></p>
+        <p class="footer__hours"><span class="dim">Sessions</span> 10:00 to 02:00, seven days<br /><span class="dim">Front desk</span> Mon to Fri, 10:00 to 18:00</p>
+      </div>
+      <ul class="footer__links t-m">
+        <li><a href="#" data-hover-line>Instagram</a></li>
+        <li><a href="#" data-hover-line>Bandcamp</a></li>
+        <li><a href="#" data-hover-line>Spotify playlist</a></li>
+        <li><a href="#" data-hover-line>YouTube sessions</a></li>
+        <li><a href="#" data-hover-line>Newsletter</a></li>
+      </ul>
+      <ul class="footer__links t-m">
+        <li><a href="/saltline/rooms/" data-hover-line>The Rooms</a></li>
+        <li><a href="/saltline/pricing/" data-hover-line>Pricing</a></li>
+        <li><a href="/saltline/works/" data-hover-line>Works</a></li>
+        <li><a href="/saltline/faq/" data-hover-line>FAQ</a></li>
+        <li><a href="/saltline/booking/" data-hover-line>Booking</a></li>
+      </ul>
+    </div>
+    <a class="footer__big" href="mailto:sessions@saltline.studio">
+      <span class="footer__big-t" data-scramble>sessions@saltline.studio</span>
+    </a>
+    <div class="grid footer__bottom mono">
+      <span class="dim">Set in Hanken Grotesk &amp; Martian Mono</span>
+      <span>Oakland <span class="js-clock">--:--</span></span>
+      <span class="dim">© 2026 Saltline LLC</span>
+      <button class="footer__top-btn" data-scroll-top>Back to top ↑</button>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

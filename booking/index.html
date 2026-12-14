@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0c0c0b" />
+<meta property="og:site_name" content="Saltline" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://ltd-2005.github.io/saltline/og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/saltline/favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="/saltline/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/saltline/fonts/martian-mono-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');var h=document.documentElement;if(sessionStorage.getItem('fl-entered'))h.classList.add('is-returning');if(sessionStorage.getItem('fl-transition')){h.classList.add('is-arriving');sessionStorage.removeItem('fl-transition');}</script>
+
+  <title>Booking · Saltline</title>
+  <meta name="description" content="Book a session at Saltline in West Oakland. Recording, mixing, mastering, vocal tuning, editing and production enquiries." />
+  <script type="module" crossorigin src="/saltline/assets/main-CU9rmNDq.js"></script>
+  <link rel="stylesheet" crossorigin href="/saltline/assets/main-Dcq0TE4N.css">
+  <link rel="modulepreload" fetchpriority="low" crossorigin href="/saltline/assets/ascii-BSLM6wU1.js">
+</head>
+<body class="page-booking ">
+  <div class="grain" aria-hidden="true"></div>
+
+<!-- Custom scrollbar: always on screen, takes no layout space, so nothing shifts -->
+<div class="sbar" aria-hidden="true"><i class="sbar__thumb"></i></div>
+
+<!-- Loader: first visit of a session only -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__row">
+    <span class="loader__side">Saltline</span>
+    <span class="loader__meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="loader__side loader__side--r">West Oakland, CA</span>
+  </div>
+  <div class="loader__enter">
+    <button class="loader__btn" data-enter="sound"><span>Enter with sound</span></button>
+    <button class="loader__btn loader__btn--quiet" data-enter="quiet"><span>Enter quietly</span></button>
+  </div>
+  <p class="loader__hint mono">Headphones recommended. Type any letter to play the room.</p>
+</div>
+
+<!-- Page transition: a bank of faders -->
+<div class="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<!-- Cursor -->
+<div class="cursor" aria-hidden="true"><div class="cursor__b"><span class="cursor__label"></span></div></div>
+
+<!-- Instrument HUD (type to play) -->
+<div class="hud" aria-live="polite">
+  <span class="hud__key">A</span>
+  <span class="hud__meta mono"><b class="hud__inst">Rhodes</b><span class="hud__help">1-0 instrument, ↑↓ octave, ←→ echo</span></span>
+</div>
+
+<!-- Floating pill menu -->
+<nav class="pill" aria-label="Main">
+  <div class="pill__panel" id="menu-panel">
+    <ul class="menu rows rows--menu">
+      <li><a class="row menu__link" href="/saltline/" data-note="0"><span class="mono dim">00</span><span class="menu__t">Home</span></a></li>
+      <li><a class="row menu__link" href="/saltline/about/" data-note="1"><span class="mono dim">01</span><span class="menu__t">About</span></a></li>
+      <li><a class="row menu__link" href="/saltline/story/" data-note="2"><span class="mono dim">02</span><span class="menu__t">Story</span></a></li>
+      <li><a class="row menu__link" href="/saltline/team/" data-note="3"><span class="mono dim">03</span><span class="menu__t">Team</span></a></li>
+      <li><a class="row menu__link" href="/saltline/rooms/" data-note="4"><span class="mono dim">04</span><span class="menu__t">The Rooms</span></a></li>
+      <li><a class="row menu__link" href="/saltline/gear/" data-note="5"><span class="mono dim">05</span><span class="menu__t">Gear</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mixing/" data-note="6"><span class="mono dim">06</span><span class="menu__t">Mixing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mastering/" data-note="7"><span class="mono dim">07</span><span class="menu__t">Mastering</span></a></li>
+      <li><a class="row menu__link" href="/saltline/vocal-tuning/" data-note="8"><span class="mono dim">08</span><span class="menu__t">Vocal Tuning</span></a></li>
+      <li><a class="row menu__link" href="/saltline/editing/" data-note="9"><span class="mono dim">09</span><span class="menu__t">Editing &amp; Restoration</span></a></li>
+      <li><a class="row menu__link" href="/saltline/production/" data-note="10"><span class="mono dim">10</span><span class="menu__t">Production</span></a></li>
+      <li><a class="row menu__link" href="/saltline/pricing/" data-note="11"><span class="mono dim">11</span><span class="menu__t">Pricing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/" data-note="12"><span class="mono dim">12</span><span class="menu__t">Works</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/saltwater-hymns/" data-note="13"><span class="mono dim">13</span><span class="menu__t">Case: Saltwater Hymns</span></a></li>
+      <li><a class="row menu__link" href="/saltline/booking/" data-note="14"><span class="mono dim">14</span><span class="menu__t">Booking</span></a></li>
+      <li><a class="row menu__link" href="/saltline/faq/" data-note="15"><span class="mono dim">15</span><span class="menu__t">FAQ</span></a></li>
+    </ul>
+    <div class="pill__panel-foot mono"><span>1720 Wood St, Oakland CA 94607</span><span class="js-clock">--:--</span></div>
+  </div>
+  <div class="pill__bar">
+    <button class="pill__sq" aria-controls="menu-panel" aria-expanded="false" aria-label="Open menu"><i></i><i></i></button>
+    <a href="/saltline/" class="pill__name">Saltline</a>
+    <span class="pill__role dim">Recording, mixing and mastering</span>
+    <a href="/saltline/booking/" class="pill__cta">Book a session</a>
+    <button class="pill__sound" aria-pressed="false" aria-label="Toggle sound"><span class="eq"><i></i><i></i><i></i><i></i></span><span class="pill__sound-t">Off</span></button>
+  </div>
+</nav>
+
+
+  <main>
+    <section class="phero" data-intro data-cue>
+      <div class="phero__obj ascii" data-ascii="mic" data-glyphs="bars" data-tone="ink" data-interactive data-cursor="Drag"></div>
+      <h1 class="phero__title" data-intro-title>Book a session</h1>
+      <div class="phero__meta">
+        <p class="phero__lede pretty" data-intro-fade>Tell us about the project and Priya will reply within one working day with dates, a plan and a fixed quote.</p>
+        <dl class="phero__facts" data-intro-fade><div><dt>Reply</dt><dd>Within a day</dd></div><div><dt>Deposit</dt><dd>25%</dd></div><div><dt>Next opening</dt><dd>Feb 2027</dd></div></dl>
+      </div>
+    </section>
+    <section class="book" data-cue>
+      <form class="book__form" novalidate>
+        <div class="field-row">
+          <label class="field"><span>Your name</span><input name="name" required placeholder="Wren Calloway" autocomplete="name" /></label>
+          <label class="field"><span>Email</span><input name="email" type="email" required placeholder="you@example.com" autocomplete="email" /></label>
+        </div>
+        <label class="field"><span>Artist or project</span><input name="project" placeholder="Saltwater Hymns" /></label>
+        <fieldset class="field"><legend>What do you need?</legend><div class="toggles">
+          <button type="button" class="chip" data-toggle aria-pressed="true">Recording</button><button type="button" class="chip" data-toggle aria-pressed="false">Mixing</button><button type="button" class="chip" data-toggle aria-pressed="false">Mastering</button><button type="button" class="chip" data-toggle aria-pressed="false">Vocal tuning</button><button type="button" class="chip" data-toggle aria-pressed="false">Editing</button><button type="button" class="chip" data-toggle aria-pressed="false">Production</button><button type="button" class="chip" data-toggle aria-pressed="false">Atmos</button>
+        </div></fieldset>
+        <div class="field-row">
+          <label class="field"><span>Songs</span><input name="songs" type="number" min="1" max="40" placeholder="9" /></label>
+          <label class="field"><span>Preferred start</span><input name="date" placeholder="Pick on the calendar" readonly /></label>
+        </div>
+        <label class="field"><span>Tell us about it</span><textarea name="message" placeholder="References, deadlines, worries, the song you are proudest of."></textarea></label>
+        <div><button type="submit" class="btn">Send enquiry <span class="arrow">→</span></button></div>
+      </form>
+      <p class="book__sent">Thank you. Priya will be in touch within one working day. In the meantime, press a few letters on your keyboard.</p>
+      <aside class="book__aside">
+        <div><p class="mono dim" style="margin-bottom:1.2rem">February 2027, Room A</p><div class="cal"></div></div>
+        <div class="t-m"><p>Saltline<br />1720 Wood Street<br />Oakland, CA 94607</p><p class="dim"><strong>Parking in the yard.</strong> 12 minutes on foot from West Oakland BART.</p></div>
+        <div class="t-m"><p><a href="mailto:sessions@saltline.studio" data-hover-line>sessions@saltline.studio</a><br /><a href="tel:+15105550147" data-hover-line>(510) 555-0147</a></p></div>
+        <div class="ascii" style="aspect-ratio:1.4" data-ascii="headphones" data-glyphs="ascii" data-cell="9" data-interactive></div>
+      </aside>
+    </section>
+
+    <section class="bigobj bigobj--l" aria-label="Two-inch tape reel">
+      <div class="bigobj__obj ascii" data-zoom="1.4" data-ascii="tape" data-glyphs="bars" data-cell="9" data-interactive data-cursor="Drag"></div>
+      <p class="bigobj__cap mono">Two-inch tape reel. Drag to turn it.</p>
+    </section>
+
+    <section class="mq-sec dark" data-cue>
+      <div class="mqx" style="--ra:6deg;--rb:-5deg" aria-hidden="true"><figure class="mqx__img" data-depth="14"><picture><source type="image/avif" data-hold-srcset="/saltline/images/3-the-live-room-under-amber-haze-480.avif 480w, /saltline/images/3-the-live-room-under-amber-haze-800.avif 800w, /saltline/images/3-the-live-room-under-amber-haze-1200.avif 1200w, /saltline/images/3-the-live-room-under-amber-haze-1496.avif 1496w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/3-the-live-room-under-amber-haze-480.webp 480w, /saltline/images/3-the-live-room-under-amber-haze-800.webp 800w, /saltline/images/3-the-live-room-under-amber-haze-1200.webp 1200w, /saltline/images/3-the-live-room-under-amber-haze-1496.webp 1496w" data-src="/saltline/images/3-the-live-room-under-amber-haze-800.webp" width="1496" height="842" decoding="async" style="background-color:#423021" data-lqip="data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoUAAsAPt1apkyopSOiMAgBEBuJQBOmUABwb/Ee0GMKwzgA/vM1gEGfdiBA9PsoU9h2tv5wMtS4h9gyR34t9RK4Vp1gt7X/WjQ2tY0J71NLebK4bfLPyxu6MAA=" /></picture></figure><div class="mqx__band mqx__band--a"><div class="marquee mq" data-speed="50" data-dir="left" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Tell us the songs</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/3-the-live-room-under-amber-haze-480.avif 480w, /saltline/images/3-the-live-room-under-amber-haze-800.avif 800w, /saltline/images/3-the-live-room-under-amber-haze-1200.avif 1200w, /saltline/images/3-the-live-room-under-amber-haze-1496.avif 1496w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/3-the-live-room-under-amber-haze-480.webp 480w, /saltline/images/3-the-live-room-under-amber-haze-800.webp 800w, /saltline/images/3-the-live-room-under-amber-haze-1200.webp 1200w, /saltline/images/3-the-live-room-under-amber-haze-1496.webp 1496w" data-src="/saltline/images/3-the-live-room-under-amber-haze-800.webp" width="1496" height="842" decoding="async" style="background-color:#423021" data-lqip="data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAADQAwCdASoUAAsAPt1apkyopSOiMAgBEBuJQBOmUABwb/Ee0GMKwzgA/vM1gEGfdiBA9PsoU9h2tv5wMtS4h9gyR34t9RK4Vp1gt7X/WjQ2tY0J71NLebK4bfLPyxu6MAA=" /></picture></span><span class="mq__w">Pick a room</span><i class="mq__sep"></i><span class="mq__w">Hold a date</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/38-the-empty-spice-mill-floor-in-2011-480.avif 480w, /saltline/images/38-the-empty-spice-mill-floor-in-2011-800.avif 800w, /saltline/images/38-the-empty-spice-mill-floor-in-2011-1372.avif 1372w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/38-the-empty-spice-mill-floor-in-2011-480.webp 480w, /saltline/images/38-the-empty-spice-mill-floor-in-2011-800.webp 800w, /saltline/images/38-the-empty-spice-mill-floor-in-2011-1372.webp 1372w" data-src="/saltline/images/38-the-empty-spice-mill-floor-in-2011-800.webp" width="1372" height="915" decoding="async" style="background-color:#5c5146" data-lqip="data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACwAwCdASoUAA0APt1cpkyopSOiMAgBEBuJZwAAYf7i/GpW6g+lAAD+8ZGhp8dxPD3cWGzR0JNr2jn1Wr+lQ+mQwc1aqy/tp6Q82fJQlX565Me9XYjq9zy2XAZSOqesnx0I3o2zedsmDZvaylnf/4P+RRjZGAAA" /></picture></span><span class="mq__w">Come in</span><i class="mq__sep"></i><span class="mq__w">Make the record</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/23-the-vocal-booth-door-ajar-at-night-480.avif 480w, /saltline/images/23-the-vocal-booth-door-ajar-at-night-800.avif 800w, /saltline/images/23-the-vocal-booth-door-ajar-at-night-964.avif 964w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/23-the-vocal-booth-door-ajar-at-night-480.webp 480w, /saltline/images/23-the-vocal-booth-door-ajar-at-night-800.webp 800w, /saltline/images/23-the-vocal-booth-door-ajar-at-night-964.webp 964w" data-src="/saltline/images/23-the-vocal-booth-door-ajar-at-night-800.webp" width="964" height="1285" decoding="async" style="background-color:#3f2e1c" data-lqip="data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQBACdASoUABsAPt1cqU0opSQiKA1REBuJZACdABEcyQhTEH+zzrTplFynh4AA/vDTVJ4eyvwsWTcQNXMIGhKyxoh++YiK5CHaq2q8ZfmuaNlxigUaCrbu3t8Tg8XneCs5T5btn1n1NmlYUcxErLoy9xKVHe6n8GqtvAAA" /></picture></span></span></div></div></div><div class="mqx__band mqx__band--b"><div class="marquee mq" data-speed="38" data-dir="right" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Make the record</span><i class="mq__sep"></i><span class="mq__w">Come in</span><i class="mq__sep"></i><span class="mq__w">Hold a date</span><i class="mq__sep"></i><span class="mq__w">Pick a room</span><i class="mq__sep"></i><span class="mq__w">Tell us the songs</span><i class="mq__sep"></i></span></div></div></div></div>
+    </section>
+
+    <a class="next" href="/saltline/faq/" data-cursor="Next">
+      <span class="next__fill"></span>
+      <span class="next__t">FAQ <span class="arrow">→</span></span>
+      <span class="next__label">Next page</span>
+    </a>
+  </main>
+
+  <footer class="footer dark" data-cursor="Book">
+  <canvas class="footer__canvas" aria-hidden="true"></canvas>
+  <div class="footer__inner">
+    <div class="grid footer__top">
+      <div class="footer__col t-m">
+        <p>Saltline<br /><span class="dim">1720 Wood Street<br />Oakland, CA 94607</span></p>
+        <p class="footer__hours"><span class="dim">Sessions</span> 10:00 to 02:00, seven days<br /><span class="dim">Front desk</span> Mon to Fri, 10:00 to 18:00</p>
+      </div>
+      <ul class="footer__links t-m">
+        <li><a href="#" data-hover-line>Instagram</a></li>
+        <li><a href="#" data-hover-line>Bandcamp</a></li>
+        <li><a href="#" data-hover-line>Spotify playlist</a></li>
+        <li><a href="#" data-hover-line>YouTube sessions</a></li>
+        <li><a href="#" data-hover-line>Newsletter</a></li>
+      </ul>
+      <ul class="footer__links t-m">
+        <li><a href="/saltline/rooms/" data-hover-line>The Rooms</a></li>
+        <li><a href="/saltline/pricing/" data-hover-line>Pricing</a></li>
+        <li><a href="/saltline/works/" data-hover-line>Works</a></li>
+        <li><a href="/saltline/faq/" data-hover-line>FAQ</a></li>
+        <li><a href="/saltline/booking/" data-hover-line>Booking</a></li>
+      </ul>
+    </div>
+    <a class="footer__big" href="mailto:sessions@saltline.studio">
+      <span class="footer__big-t" data-scramble>sessions@saltline.studio</span>
+    </a>
+    <div class="grid footer__bottom mono">
+      <span class="dim">Set in Hanken Grotesk &amp; Martian Mono</span>
+      <span>Oakland <span class="js-clock">--:--</span></span>
+      <span class="dim">© 2026 Saltline LLC</span>
+      <button class="footer__top-btn" data-scroll-top>Back to top ↑</button>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

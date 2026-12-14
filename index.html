@@ -1,0 +1,419 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0c0c0b" />
+<meta property="og:site_name" content="Saltline" />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="https://ltd-2005.github.io/saltline/og.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/saltline/favicon.svg" type="image/svg+xml" />
+<link rel="preload" href="/saltline/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="/saltline/fonts/martian-mono-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin />
+<script>document.documentElement.classList.remove('no-js');document.documentElement.classList.add('js');var h=document.documentElement;if(sessionStorage.getItem('fl-entered'))h.classList.add('is-returning');if(sessionStorage.getItem('fl-transition')){h.classList.add('is-arriving');sessionStorage.removeItem('fl-transition');}</script>
+
+  <title>Saltline · Recording, mixing and mastering in West Oakland</title>
+  <meta name="description" content="Saltline is a recording, mixing and mastering studio in a 1924 spice mill in West Oakland, California. Vocal tuning, editing, restoration and production." />
+  <script type="module" crossorigin src="/saltline/assets/main-CU9rmNDq.js"></script>
+  <link rel="stylesheet" crossorigin href="/saltline/assets/main-Dcq0TE4N.css">
+  <link rel="modulepreload" fetchpriority="low" crossorigin href="/saltline/assets/ascii-BSLM6wU1.js">
+</head>
+<body class="page-home">
+  <div class="grain" aria-hidden="true"></div>
+
+<!-- Custom scrollbar: always on screen, takes no layout space, so nothing shifts -->
+<div class="sbar" aria-hidden="true"><i class="sbar__thumb"></i></div>
+
+<!-- Loader: first visit of a session only -->
+<div class="loader" aria-hidden="true">
+  <div class="loader__row">
+    <span class="loader__side">Saltline</span>
+    <span class="loader__meter"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    <span class="loader__side loader__side--r">West Oakland, CA</span>
+  </div>
+  <div class="loader__enter">
+    <button class="loader__btn" data-enter="sound"><span>Enter with sound</span></button>
+    <button class="loader__btn loader__btn--quiet" data-enter="quiet"><span>Enter quietly</span></button>
+  </div>
+  <p class="loader__hint mono">Headphones recommended. Type any letter to play the room.</p>
+</div>
+
+<!-- Page transition: a bank of faders -->
+<div class="wipe" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+<!-- Cursor -->
+<div class="cursor" aria-hidden="true"><div class="cursor__b"><span class="cursor__label"></span></div></div>
+
+<!-- Instrument HUD (type to play) -->
+<div class="hud" aria-live="polite">
+  <span class="hud__key">A</span>
+  <span class="hud__meta mono"><b class="hud__inst">Rhodes</b><span class="hud__help">1-0 instrument, ↑↓ octave, ←→ echo</span></span>
+</div>
+
+<!-- Floating pill menu -->
+<nav class="pill" aria-label="Main">
+  <div class="pill__panel" id="menu-panel">
+    <ul class="menu rows rows--menu">
+      <li><a class="row menu__link" href="/saltline/" data-note="0"><span class="mono dim">00</span><span class="menu__t">Home</span></a></li>
+      <li><a class="row menu__link" href="/saltline/about/" data-note="1"><span class="mono dim">01</span><span class="menu__t">About</span></a></li>
+      <li><a class="row menu__link" href="/saltline/story/" data-note="2"><span class="mono dim">02</span><span class="menu__t">Story</span></a></li>
+      <li><a class="row menu__link" href="/saltline/team/" data-note="3"><span class="mono dim">03</span><span class="menu__t">Team</span></a></li>
+      <li><a class="row menu__link" href="/saltline/rooms/" data-note="4"><span class="mono dim">04</span><span class="menu__t">The Rooms</span></a></li>
+      <li><a class="row menu__link" href="/saltline/gear/" data-note="5"><span class="mono dim">05</span><span class="menu__t">Gear</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mixing/" data-note="6"><span class="mono dim">06</span><span class="menu__t">Mixing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/mastering/" data-note="7"><span class="mono dim">07</span><span class="menu__t">Mastering</span></a></li>
+      <li><a class="row menu__link" href="/saltline/vocal-tuning/" data-note="8"><span class="mono dim">08</span><span class="menu__t">Vocal Tuning</span></a></li>
+      <li><a class="row menu__link" href="/saltline/editing/" data-note="9"><span class="mono dim">09</span><span class="menu__t">Editing &amp; Restoration</span></a></li>
+      <li><a class="row menu__link" href="/saltline/production/" data-note="10"><span class="mono dim">10</span><span class="menu__t">Production</span></a></li>
+      <li><a class="row menu__link" href="/saltline/pricing/" data-note="11"><span class="mono dim">11</span><span class="menu__t">Pricing</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/" data-note="12"><span class="mono dim">12</span><span class="menu__t">Works</span></a></li>
+      <li><a class="row menu__link" href="/saltline/works/saltwater-hymns/" data-note="13"><span class="mono dim">13</span><span class="menu__t">Case: Saltwater Hymns</span></a></li>
+      <li><a class="row menu__link" href="/saltline/booking/" data-note="14"><span class="mono dim">14</span><span class="menu__t">Booking</span></a></li>
+      <li><a class="row menu__link" href="/saltline/faq/" data-note="15"><span class="mono dim">15</span><span class="menu__t">FAQ</span></a></li>
+    </ul>
+    <div class="pill__panel-foot mono"><span>1720 Wood St, Oakland CA 94607</span><span class="js-clock">--:--</span></div>
+  </div>
+  <div class="pill__bar">
+    <button class="pill__sq" aria-controls="menu-panel" aria-expanded="false" aria-label="Open menu"><i></i><i></i></button>
+    <a href="/saltline/" class="pill__name">Saltline</a>
+    <span class="pill__role dim">Recording, mixing and mastering</span>
+    <a href="/saltline/booking/" class="pill__cta">Book a session</a>
+    <button class="pill__sound" aria-pressed="false" aria-label="Toggle sound"><span class="eq"><i></i><i></i><i></i><i></i></span><span class="pill__sound-t">Off</span></button>
+  </div>
+</nav>
+
+
+  <main>
+    <!-- 01 · Hero -->
+    <section class="hero dark" data-intro data-cue>
+      <div class="hero__bg" data-intro-bg>
+        <picture><source type="image/avif" media="(max-width: 600px)" srcset="/saltline/images/1-fog-rolling-past-the-old-brick-mill-at-blue-hour-1200.avif 1x, /saltline/images/1-fog-rolling-past-the-old-brick-mill-at-blue-hour-1496.avif 2x" /><source type="image/webp" media="(max-width: 600px)" srcset="/saltline/images/1-fog-rolling-past-the-old-brick-mill-at-blue-hour-1200.webp 1x, /saltline/images/1-fog-rolling-past-the-old-brick-mill-at-blue-hour-1496.webp 2x" /><source type="image/avif" srcset="/saltline/images/1-fog-rolling-past-the-old-brick-mill-at-blue-hour-480.avif 480w, /saltline/images/1-fog-rolling-past-the-old-brick-mill-at-blue-hour-800.avif 800w, /saltline/images/1-fog-rolling-past-the-old-brick-mill-at-blue-hour-1200.avif 1200w, /saltline/images/1-fog-rolling-past-the-old-brick-mill-at-blue-hour-1496.avif 1496w" sizes="(min-aspect-ratio: 1496/842) 100vw, 178vh" /><img alt="Fog rolling past the old brick mill at blue hour" fetchpriority="high" src="/saltline/images/1-fog-rolling-past-the-old-brick-mill-at-blue-hour-800.webp" srcset="/saltline/images/1-fog-rolling-past-the-old-brick-mill-at-blue-hour-480.webp 480w, /saltline/images/1-fog-rolling-past-the-old-brick-mill-at-blue-hour-800.webp 800w, /saltline/images/1-fog-rolling-past-the-old-brick-mill-at-blue-hour-1200.webp 1200w, /saltline/images/1-fog-rolling-past-the-old-brick-mill-at-blue-hour-1496.webp 1496w" sizes="(min-aspect-ratio: 1496/842) 100vw, 178vh" width="1496" height="842" decoding="async" style="background-color:#4c484a" data-lqip="data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAwCdASoUAAsAPt1cp0yopSOiMAgBEBuJZQCnFCLHV2pEw2K7kAAA/paoyLfc5EfUrRZPV84tseV6+u+ItLOdKPEE2nOM+PsGS4qHbTFDdG/iAGAAAA==" /></picture>
+      </div>
+      <div class="hero__top grid">
+        <p class="hero__lede t-m" data-intro-fade>Recording, mixing and mastering in a 1924 spice mill, ten minutes from the Bay Bridge.</p>
+        <div class="hero__open mono" data-intro-fade><p><span class="rec"></span> <span data-scramble>Room A is tracking now</span></p><p class="dim" data-scramble>Booking February 2027</p></div>
+      </div>
+      <h1 class="hero__title" data-intro-title data-skew>Saltline</h1>
+      <div class="hero__obj ascii" data-ascii="mic" data-glyphs="bars" data-tone="paper" data-cell="10" data-interactive data-cursor="Drag"></div>
+      <div class="hero__meta grid mono">
+        <span data-scramble>37.8126° N, 122.2949° W</span>
+        <span data-scramble>West Oakland, California</span>
+        <span>Oakland <span class="js-clock">--:--</span></span>
+        
+      </div>
+    </section>
+
+    <!-- 02 · Intro statement -->
+    <section class="story section" id="intro" data-cue>
+      <canvas class="story__field" aria-hidden="true"></canvas>
+      <div class="story__grid">
+        <div class="story__text">
+          <p class="story__lead t-l balance" data-reveal="read">
+            We make records sound like the room they were made in
+            <span class="inline-pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/8-a-reel-of-tape-on-an-old-machine-480.avif 480w, /saltline/images/8-a-reel-of-tape-on-an-old-machine-800.avif 800w, /saltline/images/8-a-reel-of-tape-on-an-old-machine-1372.avif 1372w" /><img alt="A reel of tape on an old machine" loading="lazy" data-hold-srcset="/saltline/images/8-a-reel-of-tape-on-an-old-machine-480.webp 480w, /saltline/images/8-a-reel-of-tape-on-an-old-machine-800.webp 800w, /saltline/images/8-a-reel-of-tape-on-an-old-machine-1372.webp 1372w" data-src="/saltline/images/8-a-reel-of-tape-on-an-old-machine-800.webp" width="1372" height="915" decoding="async" style="background-color:#4f392c" data-lqip="data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBOmUAS3wwA0RDz5yz+W+RAAAP7w1LpETy649w7yMQdwi9nhPXQ8uQuIDZrUdeepuACRRFjAERRkxgsznVQX739HBlwgJLTQjK8nqiGlnPNkMttNap1ARfZ+enYZThd6MAD7294LYos01Qti0AAA" /></picture></span>
+            <strong class="hl">warm, close and a little foggy.</strong>
+          </p>
+          <p class="t-m pretty" data-reveal="lines">Saltline started in 2009 in a rented Emeryville garage. <strong>Ines Albarrán</strong> and <strong>Callum Reyes-Whitford</strong> recorded friends there with a borrowed mixer and moving blankets stapled to the walls.</p>
+          <p class="t-m pretty" data-reveal="lines">In 2014 we moved into a 1924 spice mill on Wood Street, a block from the Amtrak line. Under the old plaster was a white <strong class="hl">tide line of salt</strong> running round every wall. We left it there and named the studio after it.</p>
+          <p class="t-m pretty" data-reveal="lines">The mill gave us four rooms, a live room with a seven metre ceiling, and brick thick enough that the evening freight only shows up below 40 Hz.</p>
+          <p class="t-m pretty" data-reveal="lines">Nine people work here now. <strong>We have tracked, mixed and mastered 1,400 records</strong> for songwriters, bands, labels and film. Some of them you know. Most of them you should.</p>
+          <a href="/saltline/about/" class="btn">About the studio <span class="arrow">→</span></a>
+        </div>
+        <div class="story__obj">
+          <div class="story__ascii ascii" data-ascii="deck" data-spin="0.32" data-zoom="1.25" data-cell="7" data-interactive data-cursor="Drag"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · Services -->
+    <section class="services" data-cue>
+      <div class="grid services__head">
+        <h2 class="t-xxl" data-reveal="3d">Services</h2>
+        <p class="services__note t-m dim" data-reveal="fade">Six ways in. Each row plays its own note.</p>
+      </div>
+      <ul class="rows" data-preview>
+        <li><a class="row" href="/saltline/mixing/" data-note="0">
+          <span class="row__grid"><span class="row__n" aria-label="Plays A">A</span><span class="row__t">Mixing</span>
+          <span class="row__tags"><span>Analogue and in the box</span><span>From $650 a song</span><span>5 days</span></span><span class="row__arrow">→</span></span>
+          <span class="row__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/10-fader-caps-in-a-row-one-pushed-up-480.avif 480w, /saltline/images/10-fader-caps-in-a-row-one-pushed-up-800.avif 800w, /saltline/images/10-fader-caps-in-a-row-one-pushed-up-999.avif 999w" /><img alt="Fader caps in a row, one pushed up" loading="lazy" data-hold-srcset="/saltline/images/10-fader-caps-in-a-row-one-pushed-up-480.webp 480w, /saltline/images/10-fader-caps-in-a-row-one-pushed-up-800.webp 800w, /saltline/images/10-fader-caps-in-a-row-one-pushed-up-999.webp 999w" data-src="/saltline/images/10-fader-caps-in-a-row-one-pushed-up-800.webp" width="999" height="1249" decoding="async" style="background-color:#77756f" data-lqip="data:image/webp;base64,UklGRvYAAABXRUJQVlA4IOoAAABQBQCdASoUABkAPt1mq1EopSOiqAgBEBuJZwDG9YsOd04g5jKZ/I8rkXuNTZKM58B3FAAA9oSr90KDxEJkiUrkx0eXEcTZAnqBAo5S/Y7R3d3Vt+r5xlOsoxt+26pmqUuwflwDZJ1e95+Gj6rgky/cjeBZpuuWKcpzqBGmFtD25zg3xC5I30sjSW/RtCLVra8nP5xerd/JX+eUaX7Tz8ieRja8XRyL+rHO1hptnPikPNtz2TOS0oNirCA8+jS/ZS4XGn9Lx4R8ml79z2HsU5GgTy9ziWn5iKAGsh7srd90GNMMJT+obnDkAAA=" /></picture></span></a></li>
+        <li><a class="row" href="/saltline/mastering/" data-note="1">
+          <span class="row__grid"><span class="row__n" aria-label="Plays C">C</span><span class="row__t">Mastering</span>
+          <span class="row__tags"><span>Streaming, vinyl, Atmos</span><span>From $120 a track</span><span>3 days</span></span><span class="row__arrow">→</span></span>
+          <span class="row__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/19-a-stepped-knob-on-a-mastering-eq-480.avif 480w, /saltline/images/19-a-stepped-knob-on-a-mastering-eq-800.avif 800w, /saltline/images/19-a-stepped-knob-on-a-mastering-eq-999.avif 999w" /><img alt="A stepped knob on a mastering EQ" loading="lazy" data-hold-srcset="/saltline/images/19-a-stepped-knob-on-a-mastering-eq-480.webp 480w, /saltline/images/19-a-stepped-knob-on-a-mastering-eq-800.webp 800w, /saltline/images/19-a-stepped-knob-on-a-mastering-eq-999.webp 999w" data-src="/saltline/images/19-a-stepped-knob-on-a-mastering-eq-800.webp" width="999" height="1249" decoding="async" style="background-color:#605a53" data-lqip="data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAADQBQCdASoUABkAPt1orFEopaQiqAgBEBuJZQC06dwLg2MzbZH8Z5BJ0QUPAkAmqt2XaSX08IoAAP3u3ia3oIuc74uM7gzwq/vUfkIoHf4yE0chi9LNPLa3DOpMV3NcBqFoigFb+bbafDU4WTlOLT390a4M0CPnlPh0ILY9eMuboi1UiWxVbF3wiIK4j4pYazIpIyR4B7B7HceYIozbPEfQ9rChYsDq3tR6ZYhYqAvHAd6b84zD5yjOqQor0uG8K0EqBznkMaDIfjnJ1QAAAA==" /></picture></span></a></li>
+        <li><a class="row" href="/saltline/vocal-tuning/" data-note="2">
+          <span class="row__grid"><span class="row__n" aria-label="Plays D">D</span><span class="row__t">Vocal tuning</span>
+          <span class="row__tags"><span>Natural or obvious</span><span>From $85 a song</span><span>48 hours</span></span><span class="row__arrow">→</span></span>
+          <span class="row__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/24-a-condenser-mic-in-the-booth-480.avif 480w, /saltline/images/24-a-condenser-mic-in-the-booth-800.avif 800w, /saltline/images/24-a-condenser-mic-in-the-booth-999.avif 999w" /><img alt="A condenser mic in the booth" loading="lazy" data-hold-srcset="/saltline/images/24-a-condenser-mic-in-the-booth-480.webp 480w, /saltline/images/24-a-condenser-mic-in-the-booth-800.webp 800w, /saltline/images/24-a-condenser-mic-in-the-booth-999.webp 999w" data-src="/saltline/images/24-a-condenser-mic-in-the-booth-800.webp" width="999" height="1249" decoding="async" style="background-color:#2b2b27" data-lqip="data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQBACdASoUABkAPt1iqE2opaOiMBgIARAbiWcAzNAQ721qguO7/KpGQT+IhQAA/tp1yej0+F3E4/XZ/ItD6U0QvmJJkfz1DDGKqi6PFNzrwcWSNrFIgRKWyuTyeAAA" /></picture></span></a></li>
+        <li><a class="row" href="/saltline/editing/" data-note="3">
+          <span class="row__grid"><span class="row__n" aria-label="Plays E">E</span><span class="row__t">Editing &amp; restoration</span>
+          <span class="row__tags"><span>Timing, comping, de-noise</span><span>$75 an hour</span><span>On quote</span></span><span class="row__arrow">→</span></span>
+          <span class="row__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-480.avif 480w, /saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-800.avif 800w, /saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-999.avif 999w" /><img alt="A waveform glowing on a screen in the dark" loading="lazy" data-hold-srcset="/saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-480.webp 480w, /saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-800.webp 800w, /saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-999.webp 999w" data-src="/saltline/images/25-a-waveform-glowing-on-a-screen-in-the-dark-800.webp" width="999" height="1249" decoding="async" style="background-color:#222d2b" data-lqip="data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAACwBACdASoUABkAPt1irU8opaSiKAqpEBuJQBbZAiObLjLtVvqwF4R56TeUnmWwAP71b7/iqfRc+hdMN49rzinrht7aWKS34Lh1NRna2l/+ci8CdG2kWZYzM6Z7BUldydyMinOlVJY+aw3BbZndqMaHOT1u9I08QAQgleTwZ0xio2GTtBkL07QZSIvTufLZO8Izw1UkBvOwk18Vr1ChbBVVJevclKTC/2z3HyQAAAA=" /></picture></span></a></li>
+        <li><a class="row" href="/saltline/production/" data-note="4">
+          <span class="row__grid"><span class="row__n" aria-label="Plays G">G</span><span class="row__t">Production</span>
+          <span class="row__tags"><span>Arranging, players, writing</span><span>$1,400 a day</span><span>Booked by the week</span></span><span class="row__arrow">→</span></span>
+          <span class="row__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-480.avif 480w, /saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-800.avif 800w, /saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-999.avif 999w" /><img alt="An upright piano and a tangle of patch cables" loading="lazy" data-hold-srcset="/saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-480.webp 480w, /saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-800.webp 800w, /saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-999.webp 999w" data-src="/saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-800.webp" width="999" height="1249" decoding="async" style="background-color:#4a3424" data-lqip="data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAwBQCdASoUABkAPt1iqU+opSOiKAqpEBuJQBdl+tmgAG/hReu0ycedBNVQgb5CUuCqAAD+7w9B/xYbQyMDDhJUjM5a+fxwOPVV2VE188rbmMO5DXXosh2JtvdzcbJBukxgjB8sYT5bh3ss4ygasQfC0xTBy08FDzSM2IMQnyr8+BrVGJQQ/oOXa1aLVsgyOYTJWZr34COoQpJHYBjWDXPNcSnUC3CjE4vXBwAAAAA=" /></picture></span></a></li>
+        <li><a class="row" href="/saltline/mixing/#immersive" data-note="5">
+          <span class="row__grid"><span class="row__n" aria-label="Plays A′">A′</span><span class="row__t">Immersive mixing</span>
+          <span class="row__tags"><span>Dolby Atmos 9.1.4</span><span>From $900 a song</span><span>7 days</span></span><span class="row__arrow">→</span></span>
+          <span class="row__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/11-speakers-hanging-from-the-mix-room-ceiling-480.avif 480w, /saltline/images/11-speakers-hanging-from-the-mix-room-ceiling-800.avif 800w, /saltline/images/11-speakers-hanging-from-the-mix-room-ceiling-999.avif 999w" /><img alt="Speakers hanging from the mix room ceiling" loading="lazy" data-hold-srcset="/saltline/images/11-speakers-hanging-from-the-mix-room-ceiling-480.webp 480w, /saltline/images/11-speakers-hanging-from-the-mix-room-ceiling-800.webp 800w, /saltline/images/11-speakers-hanging-from-the-mix-room-ceiling-999.webp 999w" data-src="/saltline/images/11-speakers-hanging-from-the-mix-room-ceiling-800.webp" width="999" height="1249" decoding="async" style="background-color:#2d2d2a" data-lqip="data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABQBACdASoUABkAPt1iqU+opSOiKAqpEBuJZwDH5A9dH9WFBm0hTxThkof0AP5PkNMJXP9XIS5rFj1jqvXUtgYg9oUFerXRXDr1gDKW2L0C7huSP8fTyJoJDsHmsSq1Cl10WISzayezaZMZuZrPitrdfH1Q08Im6fOblna1pjgm04gA" /></picture></span></a></li>
+      </ul>
+    </section>
+
+    <section class="bigobj bigobj--l" aria-label="Stepped EQ knob">
+      <div class="bigobj__obj ascii" data-zoom="1.4" data-ascii="knob" data-glyphs="bars" data-cell="9" data-interactive data-cursor="Drag"></div>
+      <p class="bigobj__cap mono">Stepped EQ knob. Drag to turn it.</p>
+    </section>
+
+    <div class="mqx" style="--ra:6deg;--rb:-5deg" aria-hidden="true"><figure class="mqx__img" data-depth="14"><picture><source type="image/avif" data-hold-srcset="/saltline/images/8-a-reel-of-tape-on-an-old-machine-480.avif 480w, /saltline/images/8-a-reel-of-tape-on-an-old-machine-800.avif 800w, /saltline/images/8-a-reel-of-tape-on-an-old-machine-1372.avif 1372w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/8-a-reel-of-tape-on-an-old-machine-480.webp 480w, /saltline/images/8-a-reel-of-tape-on-an-old-machine-800.webp 800w, /saltline/images/8-a-reel-of-tape-on-an-old-machine-1372.webp 1372w" data-src="/saltline/images/8-a-reel-of-tape-on-an-old-machine-800.webp" width="1372" height="915" decoding="async" style="background-color:#4f392c" data-lqip="data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBOmUAS3wwA0RDz5yz+W+RAAAP7w1LpETy649w7yMQdwi9nhPXQ8uQuIDZrUdeepuACRRFjAERRkxgsznVQX739HBlwgJLTQjK8nqiGlnPNkMttNap1ARfZ+enYZThd6MAD7294LYos01Qti0AAA" /></picture></figure><div class="mqx__band mqx__band--a"><div class="marquee mq" data-speed="60" data-dir="left" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Tracked live</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/8-a-reel-of-tape-on-an-old-machine-480.avif 480w, /saltline/images/8-a-reel-of-tape-on-an-old-machine-800.avif 800w, /saltline/images/8-a-reel-of-tape-on-an-old-machine-1372.avif 1372w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/8-a-reel-of-tape-on-an-old-machine-480.webp 480w, /saltline/images/8-a-reel-of-tape-on-an-old-machine-800.webp 800w, /saltline/images/8-a-reel-of-tape-on-an-old-machine-1372.webp 1372w" data-src="/saltline/images/8-a-reel-of-tape-on-an-old-machine-800.webp" width="1372" height="915" decoding="async" style="background-color:#4f392c" data-lqip="data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAABQBACdASoUAA0APt1apkyopSOiMAgBEBuJQBOmUAS3wwA0RDz5yz+W+RAAAP7w1LpETy649w7yMQdwi9nhPXQ8uQuIDZrUdeepuACRRFjAERRkxgsznVQX739HBlwgJLTQjK8nqiGlnPNkMttNap1ARfZ+enYZThd6MAD7294LYos01Qti0AAA" /></picture></span><span class="mq__w">Mixed on tape</span><i class="mq__sep"></i><span class="mq__w">Mastered for vinyl</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/19-a-stepped-knob-on-a-mastering-eq-480.avif 480w, /saltline/images/19-a-stepped-knob-on-a-mastering-eq-800.avif 800w, /saltline/images/19-a-stepped-knob-on-a-mastering-eq-999.avif 999w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/19-a-stepped-knob-on-a-mastering-eq-480.webp 480w, /saltline/images/19-a-stepped-knob-on-a-mastering-eq-800.webp 800w, /saltline/images/19-a-stepped-knob-on-a-mastering-eq-999.webp 999w" data-src="/saltline/images/19-a-stepped-knob-on-a-mastering-eq-800.webp" width="999" height="1249" decoding="async" style="background-color:#605a53" data-lqip="data:image/webp;base64,UklGRtoAAABXRUJQVlA4IM4AAADQBQCdASoUABkAPt1orFEopaQiqAgBEBuJZQC06dwLg2MzbZH8Z5BJ0QUPAkAmqt2XaSX08IoAAP3u3ia3oIuc74uM7gzwq/vUfkIoHf4yE0chi9LNPLa3DOpMV3NcBqFoigFb+bbafDU4WTlOLT390a4M0CPnlPh0ILY9eMuboi1UiWxVbF3wiIK4j4pYazIpIyR4B7B7HceYIozbPEfQ9rChYsDq3tR6ZYhYqAvHAd6b84zD5yjOqQor0uG8K0EqBznkMaDIfjnJ1QAAAA==" /></picture></span><span class="mq__w">Tuned by ear</span><i class="mq__sep"></i><span class="mq__w">Made in West Oakland</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/4-microphones-waiting-in-the-live-room-480.avif 480w, /saltline/images/4-microphones-waiting-in-the-live-room-800.avif 800w, /saltline/images/4-microphones-waiting-in-the-live-room-964.avif 964w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/4-microphones-waiting-in-the-live-room-480.webp 480w, /saltline/images/4-microphones-waiting-in-the-live-room-800.webp 800w, /saltline/images/4-microphones-waiting-in-the-live-room-964.webp 964w" data-src="/saltline/images/4-microphones-waiting-in-the-live-room-800.webp" width="964" height="1285" decoding="async" style="background-color:#5e4029" data-lqip="data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBQCdASoUABsAPt1cpkyopSOiMAgBEBuJQBYfv/wG0eotRzycb29IwNwvuQygqUVdCAD+8v2+dEDAl21jQ/USvQEQ3KZwGyJaXBl0xRpatUY8SacNt2Fyv4qUdBl0jmF3dkC2/90zxbCN+xK5vyRBQte3V7Wb2fnPSC8bwiCwpqj2GUO0PZrUm/utFhXXcPwDKaTp7Degi0EooDLgcWAA" /></picture></span></span></div></div></div><div class="mqx__band mqx__band--b"><div class="marquee mq" data-speed="38" data-dir="right" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Made in West Oakland</span><i class="mq__sep"></i><span class="mq__w">Tuned by ear</span><i class="mq__sep"></i><span class="mq__w">Mastered for vinyl</span><i class="mq__sep"></i><span class="mq__w">Mixed on tape</span><i class="mq__sep"></i><span class="mq__w">Tracked live</span><i class="mq__sep"></i></span></div></div></div></div>
+
+    <!-- 04 · Showcase: the object changes as you read -->
+    <section class="showcase" data-cue>
+      <div class="showcase__pin">
+        <div class="showcase__stage">
+          <div class="showcase__obj ascii is-on" data-ascii="speaker" data-glyphs="ascii" data-cell="11"></div>
+          <div class="showcase__obj ascii" data-ascii="tape" data-glyphs="ascii" data-cell="11"></div>
+          <div class="showcase__obj ascii" data-ascii="vinyl" data-glyphs="ascii" data-cell="11"></div>
+        </div>
+        <div class="showcase__steps">
+          <div class="showcase__step is-on">
+            <p class="showcase__num t-xxl"><span data-count="1412">1412</span></p>
+            <h3 class="t-l">Records since 2009</h3>
+            <p class="t-m dim pretty"><strong>Debut EPs, fourth albums, film scores and one surprisingly good polka record.</strong> Every one of them got the same care.</p>
+          </div>
+          <div class="showcase__step">
+            <p class="showcase__num t-xxl">2″</p>
+            <h3 class="t-l">Of tape, still running</h3>
+            <p class="t-m dim pretty"><strong>A 24-track Studer A827 sits next to the computers.</strong> We print to it when a song wants weight, and skip it when it doesn't.</p>
+          </div>
+          <div class="showcase__step">
+            <p class="showcase__num t-xxl">33⅓</p>
+            <h3 class="t-l">Cut on site</h3>
+            <p class="t-m dim pretty"><strong>Our Neumann lathe cuts lacquers and dubplates in Room C</strong>, so the person mastering your record is the person cutting it.</p>
+          </div>
+          <div class="showcase__dots"><i class="is-on"></i><i></i><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · Listen -->
+    <section class="listen dark section" data-cue>
+      <div class="grid">
+        <div class="listen__copy">
+          <h2 class="t-xxl" data-reveal="chars">Hear it</h2>
+          <p class="t-m pretty" data-reveal="lines"><strong>Press play, then flip between the two.</strong> Same song, same take. One is the mix as it left the room, the other went through our mastering chain. The band is synthesised live in your browser, so nothing is pre-baked.</p>
+          <a href="/saltline/mastering/" class="btn btn--line">How we master <span class="arrow">→</span></a>
+        </div>
+        <div class="listen__player" data-reveal="up">
+          <div class="player" data-player="master" data-title="“Low Light”, a session excerpt" data-sub="Saltline house band, 92 bpm, played live"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 · Rooms: panels that open on hover -->
+    <section class="rooms section" data-cue>
+      <div class="grid rooms__head">
+        <h2 class="t-xxl" data-reveal="chars">Four rooms</h2>
+        <p class="t-m pretty rooms__note" data-reveal="lines"><strong>One live room under a 38-foot roof</strong>, a mix room, a mastering suite and the Annex, where the booths and editing pods live.</p>
+      </div>
+      <div class="panels wrap" data-stagger="0.1">
+        <a class="panel is-active" href="/saltline/rooms/#room-a" data-note="0">
+          <span class="panel__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/4-microphones-waiting-in-the-live-room-480.avif 480w, /saltline/images/4-microphones-waiting-in-the-live-room-800.avif 800w, /saltline/images/4-microphones-waiting-in-the-live-room-964.avif 964w" /><img alt="Microphones waiting in the live room" loading="lazy" data-hold-srcset="/saltline/images/4-microphones-waiting-in-the-live-room-480.webp 480w, /saltline/images/4-microphones-waiting-in-the-live-room-800.webp 800w, /saltline/images/4-microphones-waiting-in-the-live-room-964.webp 964w" data-src="/saltline/images/4-microphones-waiting-in-the-live-room-800.webp" width="964" height="1285" decoding="async" style="background-color:#5e4029" data-lqip="data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAAAwBQCdASoUABsAPt1cpkyopSOiMAgBEBuJQBYfv/wG0eotRzycb29IwNwvuQygqUVdCAD+8v2+dEDAl21jQ/USvQEQ3KZwGyJaXBl0xRpatUY8SacNt2Fyv4qUdBl0jmF3dkC2/90zxbCN+xK5vyRBQte3V7Wb2fnPSC8bwiCwpqj2GUO0PZrUm/utFhXXcPwDKaTp7Degi0EooDLgcWAA" /></picture></span>
+          <span class="panel__label"><span class="mono">A</span><b class="t-l">The Mill</b></span>
+          <span class="panel__info mono"><span>Live room · 1,900 sq ft</span><span>Neve 8078 · 40 inputs</span><span>From $1,800 a day</span></span>
+        </a>
+        <a class="panel" href="/saltline/rooms/#room-b" data-note="1">
+          <span class="panel__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/9-the-long-console-in-the-mix-room-480.avif 480w, /saltline/images/9-the-long-console-in-the-mix-room-800.avif 800w, /saltline/images/9-the-long-console-in-the-mix-room-964.avif 964w" /><img alt="The long console in the mix room" loading="lazy" data-hold-srcset="/saltline/images/9-the-long-console-in-the-mix-room-480.webp 480w, /saltline/images/9-the-long-console-in-the-mix-room-800.webp 800w, /saltline/images/9-the-long-console-in-the-mix-room-964.webp 964w" data-src="/saltline/images/9-the-long-console-in-the-mix-room-800.webp" width="964" height="1285" decoding="async" style="background-color:#3c3933" data-lqip="data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACQBQCdASoUABsAPt1iqE2opaQiMBgIARAbiWcAwP0gAUEB2A0dcFHsyGNT00eyZRc8AnOBgADOObDZZbPjyW7EFm5xPMKGVqNQR53YCp2uVlHQ2rk/uovg2J6S7ZC9V4twbk/pthOAUmRLL1115+Op3IpxY1TGmoym6Yh75Rt9R0Re5KoSFR9TujLG0+jXnwydy04jXvzA6sUwSjBh0OhMycVg50SglMvwxG8N6gAAAA==" /></picture></span>
+          <span class="panel__label"><span class="mono">B</span><b class="t-l">Salt</b></span>
+          <span class="panel__info mono"><span>Mix room · Atmos 9.1.4</span><span>SSL 4048 E · 48 channels</span><span>From $1,100 a day</span></span>
+        </a>
+        <a class="panel" href="/saltline/rooms/#room-c" data-note="2">
+          <span class="panel__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/18-the-calm-of-the-mastering-suite-480.avif 480w, /saltline/images/18-the-calm-of-the-mastering-suite-800.avif 800w, /saltline/images/18-the-calm-of-the-mastering-suite-964.avif 964w" /><img alt="The calm of the mastering suite" loading="lazy" data-hold-srcset="/saltline/images/18-the-calm-of-the-mastering-suite-480.webp 480w, /saltline/images/18-the-calm-of-the-mastering-suite-800.webp 800w, /saltline/images/18-the-calm-of-the-mastering-suite-964.webp 964w" data-src="/saltline/images/18-the-calm-of-the-mastering-suite-800.webp" width="964" height="1285" decoding="async" style="background-color:#8f867b" data-lqip="data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAwBQCdASoUABsAPt1kqk8opaOiKAqpEBuJZQC9WDTfg0PnmigQX0Nkmq0xC+KJRIuYAAD+4SDJ+G+nV7vqSDf56pRC5sfnxbYYYBAZeSOee8T6C9HiPA5avZpqsUmIkgi+PAuHNy6EL2DKAzOgKIN3yTZ6sQJadwdFYZ5qhhMg9SSSiCzCeW5CIS7nu6cMerweSNPHqmZtc1AFlOjWIGJ8pWdpYQyRLzP6bPwA" /></picture></span>
+          <span class="panel__label"><span class="mono">C</span><b class="t-l">Lantern</b></span>
+          <span class="panel__info mono"><span>Mastering and cutting</span><span>Neumann VMS 70 lathe</span><span>Attended sessions</span></span>
+        </a>
+        <a class="panel" href="/saltline/rooms/#annex" data-note="3">
+          <span class="panel__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/23-the-vocal-booth-door-ajar-at-night-480.avif 480w, /saltline/images/23-the-vocal-booth-door-ajar-at-night-800.avif 800w, /saltline/images/23-the-vocal-booth-door-ajar-at-night-964.avif 964w" /><img alt="The vocal booth door ajar at night" loading="lazy" data-hold-srcset="/saltline/images/23-the-vocal-booth-door-ajar-at-night-480.webp 480w, /saltline/images/23-the-vocal-booth-door-ajar-at-night-800.webp 800w, /saltline/images/23-the-vocal-booth-door-ajar-at-night-964.webp 964w" data-src="/saltline/images/23-the-vocal-booth-door-ajar-at-night-800.webp" width="964" height="1285" decoding="async" style="background-color:#3f2e1c" data-lqip="data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAACQBACdASoUABsAPt1cqU0opSQiKA1REBuJZACdABEcyQhTEH+zzrTplFynh4AA/vDTVJ4eyvwsWTcQNXMIGhKyxoh++YiK5CHaq2q8ZfmuaNlxigUaCrbu3t8Tg8XneCs5T5btn1n1NmlYUcxErLoy9xKVHe6n8GqtvAAA" /></picture></span>
+          <span class="panel__label"><span class="mono">D</span><b class="t-l">The Annex</b></span>
+          <span class="panel__info mono"><span>Two booths, three pods</span><span>Vocals, VO, editing</span><span>From $65 an hour</span></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 07 · Recent work: an endless scattered gallery over a dithered window of light -->
+    <section class="wgal dark" data-wgal data-cue>
+      <div class="wgal__head grid">
+        <h2 class="t-xxl" data-reveal="chars" data-kinetic>Recent work</h2>
+        <div class="wgal__intro">
+          <p class="t-m pretty"><strong>A few records that left the building this year.</strong> Move toward any edge to wander the wall. It never runs out.</p>
+          <a href="/saltline/works/" class="btn">All works <span class="arrow">→</span></a>
+        </div>
+      </div>
+      <div class="wgal__pin">
+        <div class="wgal__stage">
+          <div class="wgal__bg" aria-hidden="true">
+            <picture><source type="image/avif" data-hold-srcset="/saltline/images/14-daylight-falling-down-the-tall-mix-room-window-480.avif 480w, /saltline/images/14-daylight-falling-down-the-tall-mix-room-window-842.avif 842w" /><img class="wgal__src" alt="Daylight falling down the tall mix room window" loading="lazy" data-hold-srcset="/saltline/images/14-daylight-falling-down-the-tall-mix-room-window-480.webp 480w, /saltline/images/14-daylight-falling-down-the-tall-mix-room-window-842.webp 842w" data-src="/saltline/images/14-daylight-falling-down-the-tall-mix-room-window-842.webp" width="842" height="1496" decoding="async" style="background-color:#393d3e" data-lqip="data:image/webp;base64,UklGRq4AAABXRUJQVlA4IKIAAADQBQCdASoUACQAPt1ip06opaMiKrgMARAbiWcAv7AKvSdWEbyzJWuoX+ja3tOdB+DzzuCaUVjAAP7y4NTqO0mHL/xC5XnmD/RzjNVGjZ4v+9ATqu+gx02GYvbALexeu4PmCF+nle62oW5bZ7BvM2zKXK2XrXQuL1tKWNmKr0bgxvYj1wImIyaAEdrgdjRRDsEGQP87eaisE8wDfBm0AAAAAAA=" /></picture>
+            <canvas class="wgal__dither"></canvas>
+          </div>
+          <div class="wgal__plane">
+            <div class="wgal__set">
+          <a class="wgal__tile" href="/saltline/works/saltwater-hymns/" style="--x:0.83%;--y:1.67%;--w:22vw;--r:3 / 4" data-cursor="Case study">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/41-bay-water-at-night-under-a-single-pier-light-480.avif 480w, /saltline/images/41-bay-water-at-night-under-a-single-pier-light-800.avif 800w, /saltline/images/41-bay-water-at-night-under-a-single-pier-light-1126.avif 1126w" /><img alt="Bay water at night under a single pier light" loading="lazy" data-hold-srcset="/saltline/images/41-bay-water-at-night-under-a-single-pier-light-480.webp 480w, /saltline/images/41-bay-water-at-night-under-a-single-pier-light-800.webp 800w, /saltline/images/41-bay-water-at-night-under-a-single-pier-light-1126.webp 1126w" data-src="/saltline/images/41-bay-water-at-night-under-a-single-pier-light-800.webp" width="1126" height="1126" decoding="async" style="background-color:#16120e" data-lqip="data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAwCdASoUABQAPt1epkyopSOiMAgBEBuJZQDKACG6tt8F/70KAAD+9omhBSSImbTUjIyFX94Y1sEFABQMisG9nrnTaP1djgAAAA==" /></picture></span>
+            <span class="wgal__meta mono"><b>Saltwater Hymns</b><span>Wren Calloway · 2026</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/" style="--x:20.83%;--y:5.00%;--w:17vw;--r:1 / 1" data-cursor="View">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/42-a-ferry-deck-rail-in-the-dark-480.avif 480w, /saltline/images/42-a-ferry-deck-rail-in-the-dark-800.avif 800w, /saltline/images/42-a-ferry-deck-rail-in-the-dark-1126.avif 1126w" /><img alt="A ferry deck rail in the dark" loading="lazy" data-hold-srcset="/saltline/images/42-a-ferry-deck-rail-in-the-dark-480.webp 480w, /saltline/images/42-a-ferry-deck-rail-in-the-dark-800.webp 800w, /saltline/images/42-a-ferry-deck-rail-in-the-dark-1126.webp 1126w" data-src="/saltline/images/42-a-ferry-deck-rail-in-the-dark-800.webp" width="1126" height="1126" decoding="async" style="background-color:#403a35" data-lqip="data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAQBQCdASoUABQAPt1orFEopaQiqAgBEBuJZQC4rAgOUyQqAwn3wP4xmo3nWnJ+TLugAP71bCOKv3wt1RZrrQvA9PEf/z919CuKi/z/LfRGUe2vrJ4pMQi2SJAqaTZXBaFeOOVMQk/fXVX1mglNei1+BPLPE41ZHnF3OH3ydRxWLG3EgBWfS+isEENfu8bITAJ05OsY+lvDIkU/0/ouqEyPLOmPQ62JGFfcqbW5jXVxL7TIAAA=" /></picture></span>
+            <span class="wgal__meta mono"><b>Night Ferry</b><span>Ada Sol · 2026</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/" style="--x:36.67%;--y:0.83%;--w:26vw;--r:4 / 3" data-cursor="View">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-480.avif 480w, /saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-800.avif 800w, /saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-1126.avif 1126w" /><img alt="Lake water and a stone wall in flat light" loading="lazy" data-hold-srcset="/saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-480.webp 480w, /saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-800.webp 800w, /saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-1126.webp 1126w" data-src="/saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-800.webp" width="1126" height="1126" decoding="async" style="background-color:#c5c3bb" data-lqip="data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABwBACdASoUABQAPs1SokynpKMiN/qoAPAZiWcAyFwhxGwOX309RIWPRtVPHAD+78lV1sGnWYBY4R+vzNlA6yXHDOUP9qiNGJPo9/ohOagbcrSCH5SoSgVAAAA=" /></picture></span>
+            <span class="wgal__meta mono"><b>Merritt</b><span>The Low Bridges · 2026</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/" style="--x:60.00%;--y:3.33%;--w:19vw;--r:4 / 5" data-cursor="View">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/43-a-neon-sign-blurred-through-a-wet-window-480.avif 480w, /saltline/images/43-a-neon-sign-blurred-through-a-wet-window-800.avif 800w, /saltline/images/43-a-neon-sign-blurred-through-a-wet-window-1126.avif 1126w" /><img alt="A neon sign blurred through a wet window" loading="lazy" data-hold-srcset="/saltline/images/43-a-neon-sign-blurred-through-a-wet-window-480.webp 480w, /saltline/images/43-a-neon-sign-blurred-through-a-wet-window-800.webp 800w, /saltline/images/43-a-neon-sign-blurred-through-a-wet-window-1126.webp 1126w" data-src="/saltline/images/43-a-neon-sign-blurred-through-a-wet-window-800.webp" width="1126" height="1126" decoding="async" style="background-color:#53291f" data-lqip="data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoUABQAPt1eqE2opSQiKA1REBuJaADI1Ay9TQh5NJu8tUmbAAD+741XNkX7oPvaVQrqFC0HGHnwCNo1qGiI57lZ6FSl0PV6B7aPSL5N0TiRQI/lvkNKuH+NnnnQ6X1hduc5l9WXkZ3iwUW+RlkQAA==" /></picture></span>
+            <span class="wgal__meta mono"><b>Telegraph</b><span>Nightjar Assembly · 2025</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/" style="--x:77.50%;--y:6.67%;--w:25vw;--r:1 / 1" data-cursor="View">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/49-a-headland-path-in-bright-sea-haze-480.avif 480w, /saltline/images/49-a-headland-path-in-bright-sea-haze-800.avif 800w, /saltline/images/49-a-headland-path-in-bright-sea-haze-1126.avif 1126w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/49-a-headland-path-in-bright-sea-haze-480.webp 480w, /saltline/images/49-a-headland-path-in-bright-sea-haze-800.webp 800w, /saltline/images/49-a-headland-path-in-bright-sea-haze-1126.webp 1126w" data-src="/saltline/images/49-a-headland-path-in-bright-sea-haze-800.webp" width="1126" height="1126" decoding="async" style="background-color:#b9b0a0" data-lqip="data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAADQBACdASoUABQAPt1UpUyopCOiN/VYARAbiWUAwzQQ73n+naT64FKuHuUXwWoYgAD+83y4kbAYG/d1EoU8Brc4lqNg/Dp0r+QodyihhegoaklvRdqNkTvcuu+5+7jIBJjkl4w79pcsV/yluit2XFr2EPPkAAAA" /></picture></span>
+            <span class="wgal__meta mono"><b>Point Bonita</b><span>Halyard · 2025</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/" style="--x:20.83%;--y:30.00%;--w:18vw;--r:1 / 1" data-cursor="View">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/47-a-bridge-tower-disappearing-into-fog-480.avif 480w, /saltline/images/47-a-bridge-tower-disappearing-into-fog-800.avif 800w, /saltline/images/47-a-bridge-tower-disappearing-into-fog-1126.avif 1126w" /><img alt="A bridge tower disappearing into fog" loading="lazy" data-hold-srcset="/saltline/images/47-a-bridge-tower-disappearing-into-fog-480.webp 480w, /saltline/images/47-a-bridge-tower-disappearing-into-fog-800.webp 800w, /saltline/images/47-a-bridge-tower-disappearing-into-fog-1126.webp 1126w" data-src="/saltline/images/47-a-bridge-tower-disappearing-into-fog-800.webp" width="1126" height="1126" decoding="async" style="background-color:#d3d2d1" data-lqip="data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABwBACdASoUABQAPt1kpU8opaMiKA1REBuJZwAALnVTZrZ9dDDJcfayNtQWAAD+78p0EVzRICw+5LronpW7SDSObYuXfobU7SZebu/Mok33zrQUYcW4zNJNct+55wNPVwkmqwfgDHvGFG15uA+iTUOvBEhQAA==" /></picture></span>
+            <span class="wgal__meta mono"><b>Fog Index</b><span>June &amp; The Overpass · 2025</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/" style="--x:37.50%;--y:29.17%;--w:21vw;--r:3 / 4" data-cursor="View">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/48-rusted-shipping-cranes-against-a-pale-sky-480.avif 480w, /saltline/images/48-rusted-shipping-cranes-against-a-pale-sky-800.avif 800w, /saltline/images/48-rusted-shipping-cranes-against-a-pale-sky-1126.avif 1126w" /><img alt="Rusted shipping cranes against a pale sky" loading="lazy" data-hold-srcset="/saltline/images/48-rusted-shipping-cranes-against-a-pale-sky-480.webp 480w, /saltline/images/48-rusted-shipping-cranes-against-a-pale-sky-800.webp 800w, /saltline/images/48-rusted-shipping-cranes-against-a-pale-sky-1126.webp 1126w" data-src="/saltline/images/48-rusted-shipping-cranes-against-a-pale-sky-800.webp" width="1126" height="1126" decoding="async" style="background-color:#b4b0ad" data-lqip="data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAADwBACdASoUABQAPt1orFCopaQiqAgBEBuJZwAEQq8gg2FwQiC8qxxfJQCqYK+QiAAA99C5PUhB6udGTq7sAvJWhm0r1OGPzPhMIw19/WlxxlHEgJHd6MUQHEEewbsnTMs82np5WhYbc1EecfmMMr25xqoZcWxcalF9UGA7XmpjR3/1f4aMsIxpxu6Sku7b/2Y/XdGQoProwB7o0sjO2mfqxDMo+YBDi76gXMXsABM+EAAA" /></picture></span>
+            <span class="wgal__meta mono"><b>Tender Machines</b><span>Marisol Blue · 2025</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/" style="--x:56.67%;--y:38.33%;--w:23vw;--r:5 / 4" data-cursor="View">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/44-freeway-light-trails-under-an-overpass-480.avif 480w, /saltline/images/44-freeway-light-trails-under-an-overpass-800.avif 800w, /saltline/images/44-freeway-light-trails-under-an-overpass-1126.avif 1126w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/44-freeway-light-trails-under-an-overpass-480.webp 480w, /saltline/images/44-freeway-light-trails-under-an-overpass-800.webp 800w, /saltline/images/44-freeway-light-trails-under-an-overpass-1126.webp 1126w" data-src="/saltline/images/44-freeway-light-trails-under-an-overpass-800.webp" width="1126" height="1126" decoding="async" style="background-color:#291a11" data-lqip="data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwBACdASoUABQAPtlWpEyoJKOiN/VYAQAbCUAW9wIeBatHwZ3lbXHqRKMH/JqctAAA/vaFZcsfHaAl8PRoN70zUNL3yo6yd30b97UH6CyS0v2+h51XH7VQ6Z3MxqaP2ozcuXUDETaZ+BqhA8YIKAAA" /></picture></span>
+            <span class="wgal__meta mono"><b>880 Southbound</b><span>Saint Juniper · 2025</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/" style="--x:77.50%;--y:43.33%;--w:16vw;--r:4 / 5" data-cursor="View">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/45-a-weed-growing-from-a-crack-in-a-lit-car-park-480.avif 480w, /saltline/images/45-a-weed-growing-from-a-crack-in-a-lit-car-park-800.avif 800w, /saltline/images/45-a-weed-growing-from-a-crack-in-a-lit-car-park-1126.avif 1126w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/45-a-weed-growing-from-a-crack-in-a-lit-car-park-480.webp 480w, /saltline/images/45-a-weed-growing-from-a-crack-in-a-lit-car-park-800.webp 800w, /saltline/images/45-a-weed-growing-from-a-crack-in-a-lit-car-park-1126.webp 1126w" data-src="/saltline/images/45-a-weed-growing-from-a-crack-in-a-lit-car-park-800.webp" width="1126" height="1126" decoding="async" style="background-color:#63533f" data-lqip="data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACwBACdASoUABQAPt1eqE2opSQiKA1REBuJZQC7ABETF6Daq+SquKHdYkDlVtAAAP7y1mACzjs1KDfawLFGMDSgQfv1Hs1kdHyQNB2yqo1ro49KGx9ROM2Z2aVOs+xozw+zBVxjxQMcjHRgK8EgL/bZfeAAAA==" /></picture></span>
+            <span class="wgal__meta mono"><b>Concrete Garden</b><span>Kilo Ortega · 2024</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/" style="--x:1.67%;--y:43.33%;--w:20vw;--r:16 / 10" data-cursor="View">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/50-salt-pond-colours-seen-from-above-480.avif 480w, /saltline/images/50-salt-pond-colours-seen-from-above-800.avif 800w, /saltline/images/50-salt-pond-colours-seen-from-above-1126.avif 1126w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/50-salt-pond-colours-seen-from-above-480.webp 480w, /saltline/images/50-salt-pond-colours-seen-from-above-800.webp 800w, /saltline/images/50-salt-pond-colours-seen-from-above-1126.webp 1126w" data-src="/saltline/images/50-salt-pond-colours-seen-from-above-800.webp" width="1126" height="1126" decoding="async" style="background-color:#bfa791" data-lqip="data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBACdASoUABQAPt1eqE2opSQjKA1REBuJQBWAAiSsFGjdRXwQt6d/Mn4AAP3NCGe/IGouBkRJ7jg/JsxNebN3SpvnLbsCY9FaPG6Fj+I6+w/7n8Nk3FDuUcSXJhirsy3UrYZnV7+Bu2QBF+8pZZorfsOscwAA" /></picture></span>
+            <span class="wgal__meta mono"><b>Mile 0</b><span>Theo Asante · 2024</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/" style="--x:3.33%;--y:63.33%;--w:17vw;--r:4 / 5" data-cursor="View">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/43-a-neon-sign-blurred-through-a-wet-window-480.avif 480w, /saltline/images/43-a-neon-sign-blurred-through-a-wet-window-800.avif 800w, /saltline/images/43-a-neon-sign-blurred-through-a-wet-window-1126.avif 1126w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/43-a-neon-sign-blurred-through-a-wet-window-480.webp 480w, /saltline/images/43-a-neon-sign-blurred-through-a-wet-window-800.webp 800w, /saltline/images/43-a-neon-sign-blurred-through-a-wet-window-1126.webp 1126w" data-src="/saltline/images/43-a-neon-sign-blurred-through-a-wet-window-800.webp" width="1126" height="1126" decoding="async" style="background-color:#53291f" data-lqip="data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAQBACdASoUABQAPt1eqE2opSQiKA1REBuJaADI1Ay9TQh5NJu8tUmbAAD+741XNkX7oPvaVQrqFC0HGHnwCNo1qGiI57lZ6FSl0PV6B7aPSL5N0TiRQI/lvkNKuH+NnnnQ6X1hduc5l9WXkZ3iwUW+RlkQAA==" /></picture></span>
+            <span class="wgal__meta mono"><b>Telegraph</b><span>Nightjar Assembly · 2025</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/saltwater-hymns/" style="--x:20.00%;--y:58.33%;--w:19vw;--r:1 / 1" data-cursor="Case study">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/41-bay-water-at-night-under-a-single-pier-light-480.avif 480w, /saltline/images/41-bay-water-at-night-under-a-single-pier-light-800.avif 800w, /saltline/images/41-bay-water-at-night-under-a-single-pier-light-1126.avif 1126w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/41-bay-water-at-night-under-a-single-pier-light-480.webp 480w, /saltline/images/41-bay-water-at-night-under-a-single-pier-light-800.webp 800w, /saltline/images/41-bay-water-at-night-under-a-single-pier-light-1126.webp 1126w" data-src="/saltline/images/41-bay-water-at-night-under-a-single-pier-light-800.webp" width="1126" height="1126" decoding="async" style="background-color:#16120e" data-lqip="data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAwCdASoUABQAPt1epkyopSOiMAgBEBuJZQDKACG6tt8F/70KAAD+9omhBSSImbTUjIyFX94Y1sEFABQMisG9nrnTaP1djgAAAA==" /></picture></span>
+            <span class="wgal__meta mono"><b>Saltwater Hymns</b><span>Wren Calloway · 2026</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/" style="--x:37.50%;--y:70.00%;--w:24vw;--r:4 / 3" data-cursor="View">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-480.avif 480w, /saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-800.avif 800w, /saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-1126.avif 1126w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-480.webp 480w, /saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-800.webp 800w, /saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-1126.webp 1126w" data-src="/saltline/images/46-lake-water-and-a-stone-wall-in-flat-light-800.webp" width="1126" height="1126" decoding="async" style="background-color:#c5c3bb" data-lqip="data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAABwBACdASoUABQAPs1SokynpKMiN/qoAPAZiWcAyFwhxGwOX309RIWPRtVPHAD+78lV1sGnWYBY4R+vzNlA6yXHDOUP9qiNGJPo9/ohOagbcrSCH5SoSgVAAAA=" /></picture></span>
+            <span class="wgal__meta mono"><b>Merritt</b><span>The Low Bridges · 2026</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/" style="--x:60.00%;--y:66.67%;--w:17vw;--r:3 / 4" data-cursor="View">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/42-a-ferry-deck-rail-in-the-dark-480.avif 480w, /saltline/images/42-a-ferry-deck-rail-in-the-dark-800.avif 800w, /saltline/images/42-a-ferry-deck-rail-in-the-dark-1126.avif 1126w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/42-a-ferry-deck-rail-in-the-dark-480.webp 480w, /saltline/images/42-a-ferry-deck-rail-in-the-dark-800.webp 800w, /saltline/images/42-a-ferry-deck-rail-in-the-dark-1126.webp 1126w" data-src="/saltline/images/42-a-ferry-deck-rail-in-the-dark-800.webp" width="1126" height="1126" decoding="async" style="background-color:#403a35" data-lqip="data:image/webp;base64,UklGRsAAAABXRUJQVlA4ILQAAAAQBQCdASoUABQAPt1orFEopaQiqAgBEBuJZQC4rAgOUyQqAwn3wP4xmo3nWnJ+TLugAP71bCOKv3wt1RZrrQvA9PEf/z919CuKi/z/LfRGUe2vrJ4pMQi2SJAqaTZXBaFeOOVMQk/fXVX1mglNei1+BPLPE41ZHnF3OH3ydRxWLG3EgBWfS+isEENfu8bITAJ05OsY+lvDIkU/0/ouqEyPLOmPQ62JGFfcqbW5jXVxL7TIAAA=" /></picture></span>
+            <span class="wgal__meta mono"><b>Night Ferry</b><span>Ada Sol · 2026</span></span>
+          </a>
+          <a class="wgal__tile" href="/saltline/works/" style="--x:77.50%;--y:73.33%;--w:18vw;--r:1 / 1" data-cursor="View">
+            <span class="wgal__img"><picture><source type="image/avif" data-hold-srcset="/saltline/images/47-a-bridge-tower-disappearing-into-fog-480.avif 480w, /saltline/images/47-a-bridge-tower-disappearing-into-fog-800.avif 800w, /saltline/images/47-a-bridge-tower-disappearing-into-fog-1126.avif 1126w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/47-a-bridge-tower-disappearing-into-fog-480.webp 480w, /saltline/images/47-a-bridge-tower-disappearing-into-fog-800.webp 800w, /saltline/images/47-a-bridge-tower-disappearing-into-fog-1126.webp 1126w" data-src="/saltline/images/47-a-bridge-tower-disappearing-into-fog-800.webp" width="1126" height="1126" decoding="async" style="background-color:#d3d2d1" data-lqip="data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABwBACdASoUABQAPt1kpU8opaMiKA1REBuJZwAALnVTZrZ9dDDJcfayNtQWAAD+78p0EVzRICw+5LronpW7SDSObYuXfobU7SZebu/Mok33zrQUYcW4zNJNct+55wNPVwkmqwfgDHvGFG15uA+iTUOvBEhQAA==" /></picture></span>
+            <span class="wgal__meta mono"><b>Fog Index</b><span>June &amp; The Overpass · 2025</span></span>
+          </a>
+            </div>
+          </div>
+          <div class="wgal__obj ascii" data-ascii="vinyl" data-glyphs="bars" data-cell="9" data-interactive data-cursor="Spin"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 · Voices -->
+    <section class="voices dark section" data-cue>
+      <div class="voices__quotes wrap">
+        <figure class="voice is-on">
+          <blockquote class="t-xl balance">“They heard the record we were trying to make before we did, <strong class="hl">and then got out of its way.</strong>”</blockquote>
+          <figcaption class="mono"><span>Wren Calloway</span><span class="dim">Saltwater Hymns, 2026</span></figcaption>
+        </figure>
+        <figure class="voice">
+          <blockquote class="t-xl balance">“Ines mastered our album in one afternoon and it finally sounded like <strong class="hl">the band in the rehearsal room.</strong>”</blockquote>
+          <figcaption class="mono"><span>Dev Okonkwo, The Low Bridges</span><span class="dim">Merritt, 2026</span></figcaption>
+        </figure>
+        <figure class="voice">
+          <blockquote class="t-xl balance">“<strong class="hl">The tuning is invisible.</strong> I only know it happened because I have the before files.”</blockquote>
+          <figcaption class="mono"><span>Marisol Blue</span><span class="dim">Tender Machines, 2025</span></figcaption>
+        </figure>
+        <div class="voices__nav">
+          <button class="voices__btn" data-dir="-1" aria-label="Previous quote">←</button>
+          <span class="mono voices__count"><b>01</b> / 03</span>
+          <button class="voices__btn" data-dir="1" aria-label="Next quote">→</button>
+        </div>
+      </div>
+      <div class="marquee voices__names" data-speed="45" data-dir="right" aria-hidden="true">
+        <div class="marquee__track"><span>Wren Calloway</span><span>The Low Bridges</span><span>Ada Sol</span><span>Kilo Ortega</span><span>Nightjar Assembly</span><span>Marisol Blue</span><span>Halyard</span><span>Saint Juniper</span><span>June &amp; The Overpass</span><span>Theo Asante</span><span>Glass Coyote</span></div>
+      </div>
+    </section>
+
+    <div class="mqx" style="--ra:-4deg;--rb:8deg" aria-hidden="true"><figure class="mqx__img" data-depth="14"><picture><source type="image/avif" data-hold-srcset="/saltline/images/18-the-calm-of-the-mastering-suite-480.avif 480w, /saltline/images/18-the-calm-of-the-mastering-suite-800.avif 800w, /saltline/images/18-the-calm-of-the-mastering-suite-964.avif 964w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/18-the-calm-of-the-mastering-suite-480.webp 480w, /saltline/images/18-the-calm-of-the-mastering-suite-800.webp 800w, /saltline/images/18-the-calm-of-the-mastering-suite-964.webp 964w" data-src="/saltline/images/18-the-calm-of-the-mastering-suite-800.webp" width="964" height="1285" decoding="async" style="background-color:#8f867b" data-lqip="data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAwBQCdASoUABsAPt1kqk8opaOiKAqpEBuJZQC9WDTfg0PnmigQX0Nkmq0xC+KJRIuYAAD+4SDJ+G+nV7vqSDf56pRC5sfnxbYYYBAZeSOee8T6C9HiPA5avZpqsUmIkgi+PAuHNy6EL2DKAzOgKIN3yTZ6sQJadwdFYZ5qhhMg9SSSiCzCeW5CIS7nu6cMerweSNPHqmZtc1AFlOjWIGJ8pWdpYQyRLzP6bPwA" /></picture></figure><div class="mqx__band mqx__band--a"><div class="marquee mq" data-speed="40" data-dir="right" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Songwriters</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/18-the-calm-of-the-mastering-suite-480.avif 480w, /saltline/images/18-the-calm-of-the-mastering-suite-800.avif 800w, /saltline/images/18-the-calm-of-the-mastering-suite-964.avif 964w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/18-the-calm-of-the-mastering-suite-480.webp 480w, /saltline/images/18-the-calm-of-the-mastering-suite-800.webp 800w, /saltline/images/18-the-calm-of-the-mastering-suite-964.webp 964w" data-src="/saltline/images/18-the-calm-of-the-mastering-suite-800.webp" width="964" height="1285" decoding="async" style="background-color:#8f867b" data-lqip="data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAAAwBQCdASoUABsAPt1kqk8opaOiKAqpEBuJZQC9WDTfg0PnmigQX0Nkmq0xC+KJRIuYAAD+4SDJ+G+nV7vqSDf56pRC5sfnxbYYYBAZeSOee8T6C9HiPA5avZpqsUmIkgi+PAuHNy6EL2DKAzOgKIN3yTZ6sQJadwdFYZ5qhhMg9SSSiCzCeW5CIS7nu6cMerweSNPHqmZtc1AFlOjWIGJ8pWdpYQyRLzP6bPwA" /></picture></span><span class="mq__w">Bands</span><i class="mq__sep"></i><span class="mq__w">Film</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/24-a-condenser-mic-in-the-booth-480.avif 480w, /saltline/images/24-a-condenser-mic-in-the-booth-800.avif 800w, /saltline/images/24-a-condenser-mic-in-the-booth-999.avif 999w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/24-a-condenser-mic-in-the-booth-480.webp 480w, /saltline/images/24-a-condenser-mic-in-the-booth-800.webp 800w, /saltline/images/24-a-condenser-mic-in-the-booth-999.webp 999w" data-src="/saltline/images/24-a-condenser-mic-in-the-booth-800.webp" width="999" height="1249" decoding="async" style="background-color:#2b2b27" data-lqip="data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAACQBACdASoUABkAPt1iqE2opaOiMBgIARAbiWcAzNAQ721qguO7/KpGQT+IhQAA/tp1yej0+F3E4/XZ/ItD6U0QvmJJkfz1DDGKqi6PFNzrwcWSNrFIgRKWyuTyeAAA" /></picture></span><span class="mq__w">Labels</span><i class="mq__sep"></i><span class="mq__w">Your record next</span><span class="mq__pill"><picture><source type="image/avif" data-hold-srcset="/saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-480.avif 480w, /saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-800.avif 800w, /saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-999.avif 999w" /><img alt="" loading="lazy" data-hold-srcset="/saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-480.webp 480w, /saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-800.webp 800w, /saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-999.webp 999w" data-src="/saltline/images/5-an-upright-piano-and-a-tangle-of-patch-cables-800.webp" width="999" height="1249" decoding="async" style="background-color:#4a3424" data-lqip="data:image/webp;base64,UklGRroAAABXRUJQVlA4IK4AAAAwBQCdASoUABkAPt1iqU+opSOiKAqpEBuJQBdl+tmgAG/hReu0ycedBNVQgb5CUuCqAAD+7w9B/xYbQyMDDhJUjM5a+fxwOPVV2VE188rbmMO5DXXosh2JtvdzcbJBukxgjB8sYT5bh3ss4ygasQfC0xTBy08FDzSM2IMQnyr8+BrVGJQQ/oOXa1aLVsgyOYTJWZr34COoQpJHYBjWDXPNcSnUC3CjE4vXBwAAAAA=" /></picture></span></span></div></div></div><div class="mqx__band mqx__band--b"><div class="marquee mq" data-speed="38" data-dir="left" aria-hidden="true"><div class="marquee__track"><span class="mq__unit"><span class="mq__w">Your record next</span><i class="mq__sep"></i><span class="mq__w">Labels</span><i class="mq__sep"></i><span class="mq__w">Film</span><i class="mq__sep"></i><span class="mq__w">Bands</span><i class="mq__sep"></i><span class="mq__w">Songwriters</span><i class="mq__sep"></i></span></div></div></div></div>
+
+    <!-- 10 · Credits -->
+    <section class="credits section" data-cue>
+      <div class="grid credits__head">
+        <h2 class="t-xxl" data-reveal="chars">Credits</h2>
+        <p class="t-m dim" data-reveal="fade">Year, artist, record, what we did.</p>
+      </div>
+      <ul class="rows">
+        <li><a class="row" href="/saltline/works/saltwater-hymns/" data-note="0"><span class="row__grid"><span class="row__n">2026</span><span class="row__t">Wren Calloway</span><span class="row__tags"><span>Saltwater Hymns</span><span>Record, mix, master</span></span><span class="row__arrow">→</span></span></a></li>
+        <li><a class="row" href="/saltline/works/" data-note="1"><span class="row__grid"><span class="row__n">2026</span><span class="row__t">Ada Sol</span><span class="row__tags"><span>Night Ferry</span><span>Mix</span></span><span class="row__arrow">→</span></span></a></li>
+        <li><a class="row" href="/saltline/works/" data-note="2"><span class="row__grid"><span class="row__n">2026</span><span class="row__t">The Low Bridges</span><span class="row__tags"><span>Merritt</span><span>Record, mix</span></span><span class="row__arrow">→</span></span></a></li>
+        <li><a class="row" href="/saltline/works/" data-note="3"><span class="row__grid"><span class="row__n">2025</span><span class="row__t">Nightjar Assembly</span><span class="row__tags"><span>Telegraph</span><span>Master, vinyl cut</span></span><span class="row__arrow">→</span></span></a></li>
+        <li><a class="row" href="/saltline/works/" data-note="4"><span class="row__grid"><span class="row__n">2025</span><span class="row__t">Kilo Ortega</span><span class="row__tags"><span>Concrete Garden</span><span>Production, mix</span></span><span class="row__arrow">→</span></span></a></li>
+        <li><a class="row" href="/saltline/works/" data-note="5"><span class="row__grid"><span class="row__n">2025</span><span class="row__t">Saint Juniper</span><span class="row__tags"><span>880 Southbound</span><span>Restoration, master</span></span><span class="row__arrow">→</span></span></a></li>
+        <li><a class="row" href="/saltline/works/" data-note="6"><span class="row__grid"><span class="row__n">2024</span><span class="row__t">Halyard</span><span class="row__tags"><span>Point Bonita</span><span>Record, Atmos mix</span></span><span class="row__arrow">→</span></span></a></li>
+        <li><a class="row" href="/saltline/works/" data-note="7"><span class="row__grid"><span class="row__n">2024</span><span class="row__t">Theo Asante</span><span class="row__tags"><span>Mile 0</span><span>Vocal tuning, master</span></span><span class="row__arrow">→</span></span></a></li>
+      </ul>
+    </section>
+
+    <!-- 11 · Book -->
+    <section class="cta section" data-cue>
+      <div class="cta__wave ascii" data-ascii="wave" data-glyphs="bars" data-cell="8" data-interactive data-cursor="Play"></div>
+      <a class="cta__link" href="/saltline/booking/">
+        <span class="cta__t" data-reveal="3d">Book a session</span>
+        <span class="cta__sub mono"><span>Replies within one working day</span><span class="arrow">→</span></span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer dark" data-cursor="Book">
+  <canvas class="footer__canvas" aria-hidden="true"></canvas>
+  <div class="footer__inner">
+    <div class="grid footer__top">
+      <div class="footer__col t-m">
+        <p>Saltline<br /><span class="dim">1720 Wood Street<br />Oakland, CA 94607</span></p>
+        <p class="footer__hours"><span class="dim">Sessions</span> 10:00 to 02:00, seven days<br /><span class="dim">Front desk</span> Mon to Fri, 10:00 to 18:00</p>
+      </div>
+      <ul class="footer__links t-m">
+        <li><a href="#" data-hover-line>Instagram</a></li>
+        <li><a href="#" data-hover-line>Bandcamp</a></li>
+        <li><a href="#" data-hover-line>Spotify playlist</a></li>
+        <li><a href="#" data-hover-line>YouTube sessions</a></li>
+        <li><a href="#" data-hover-line>Newsletter</a></li>
+      </ul>
+      <ul class="footer__links t-m">
+        <li><a href="/saltline/rooms/" data-hover-line>The Rooms</a></li>
+        <li><a href="/saltline/pricing/" data-hover-line>Pricing</a></li>
+        <li><a href="/saltline/works/" data-hover-line>Works</a></li>
+        <li><a href="/saltline/faq/" data-hover-line>FAQ</a></li>
+        <li><a href="/saltline/booking/" data-hover-line>Booking</a></li>
+      </ul>
+    </div>
+    <a class="footer__big" href="mailto:sessions@saltline.studio">
+      <span class="footer__big-t" data-scramble>sessions@saltline.studio</span>
+    </a>
+    <div class="grid footer__bottom mono">
+      <span class="dim">Set in Hanken Grotesk &amp; Martian Mono</span>
+      <span>Oakland <span class="js-clock">--:--</span></span>
+      <span class="dim">© 2026 Saltline LLC</span>
+      <button class="footer__top-btn" data-scroll-top>Back to top ↑</button>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
