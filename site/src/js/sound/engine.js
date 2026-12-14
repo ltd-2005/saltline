@@ -9,7 +9,7 @@ const SCALE = [0, 3, 5, 7, 10, 12, 15, 17, 19, 22, 24]; // A minor pentatonic, t
 const BASE = 220; // A3
 
 let ctx = null;
-let master, bus, sfx, comp, analyser, timeBuf, verb, verbSend, hissGain;
+let master, bus, sfx, comp, analyser, timeBuf, verb, verbSend;
 let enabled = false;
 let smoothed = 0;
 const listeners = new Set();
@@ -55,10 +55,6 @@ function ensure() {
   verbSend = ctx.createGain(); verbSend.gain.value = 0.22;
   sfx.connect(bus); sfx.connect(verbSend); verbSend.connect(verb); verb.connect(bus);
   bus.connect(comp); comp.connect(analyser); analyser.connect(master); master.connect(ctx.destination);
-  // a very quiet bed of tape hiss so the site feels "on" when sound is enabled
-  hissGain = ctx.createGain(); hissGain.gain.value = 0.0;
-  const n = noise(); const hp = ctx.createBiquadFilter(); hp.type = 'bandpass'; hp.frequency.value = 6000; hp.Q.value = 0.4;
-  n.connect(hp); hp.connect(hissGain); hissGain.connect(bus); n.start();
   return ctx;
 }
 
@@ -141,10 +137,8 @@ export const sound = {
       if (ctx.state !== 'running') await ctx.resume();
       master.gain.cancelScheduledValues(ctx.currentTime);
       master.gain.setTargetAtTime(0.9, ctx.currentTime, 0.08);
-      hissGain.gain.setTargetAtTime(0.012, ctx.currentTime, 1.2);
     } else if (ctx) {
       master.gain.setTargetAtTime(0, ctx.currentTime, 0.05);
-      hissGain.gain.setTargetAtTime(0, ctx.currentTime, 0.05);
     }
     listeners.forEach((fn) => fn(enabled));
   },
