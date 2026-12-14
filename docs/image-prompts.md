@@ -68,13 +68,13 @@ COMPOSITION: Low three-quarter angle from across the street, the building runnin
 
 PEOPLE: none, no people or body parts in the frame.
 
-CAMERA: Full-frame camera, 35mm lens at f/2, handheld at ISO 1600, 1/60 s, eye level or slightly low.
+CAMERA: Full-frame camera, 35mm lens at f/2 for views across the street or an 85mm lens at f/2 for long views down it, handheld at ISO 1600, 1/60 s, eye level or slightly low.
 
 LIGHT: Cold blue hour about 20 minutes after sunset, fog sitting in the street, sodium and tungsten street lamps glowing warm with soft halos, wet asphalt picking up reflections. Same 1924 brick spice mill, same wet street, same cold blue hour with fog. Shoot both as if on one evening.
 
 COLOUR AND GRADE: Colour negative film look like Kodak Portra 800 pushed one stop: cool blue-grey shadows, warm lamp highlights, fine visible grain, gentle highlight roll-off.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -83,9 +83,9 @@ EDGE TO EDGE: the photograph fills the whole 16:9 canvas to every edge, with no 
 Avoid: any sign of AI generation, CGI or 3D render look, plastic or waxy surfaces, over-smooth skin, extra or melted fingers, warped knobs, garbled or repeated patterns, impossible cables, HDR halos, oversharpening, oversaturated colour, glossy stock-photo styling, lens-flare sparkles, readable text, brand names or logos, mirrored halves, centred subjects, matching pairs, tidy rows, one-point straight-on views, catalogue-perfect arrangement, faces, people looking at the camera, blurred faces, portraits, headshots. No white or coloured border, frame, mat, rounded corners, drop shadow, letterbox bars, vignette box, watermark, signature, logo, sparkle or text in a corner, and never a photo of a printed or framed picture.
 ```
 
-## 2. Morning fog on Wood Street with someone carrying coffee
+## 2. Evening fog on Wood Street with someone walking home
 
-- **File:** `2-morning-fog-on-wood-street-with-someone-carrying-coffee.jpg`
+- **File:** `2-evening-fog-on-wood-street-with-someone-walking-home.jpg`
 - **Where:** About, wide header strip
 - **Shape and size:** 21:9, 5040 x 2160 px or larger. Crops: wide strip 21:9; phone 4:5 (keeps the middle 40% of the width).
 - **People:** yes, seen from behind or the side, no faces
@@ -93,19 +93,19 @@ Avoid: any sign of AI generation, CGI or 3D render look, plastic or waxy surface
 ```text
 Photorealistic editorial documentary photograph, 21:9 aspect ratio, 5040 x 2160 pixels or larger, high resolution, sharp, high quality.
 
-SCENE: The same brick mill at early blue-grey morning, fog lifting, one person in a dark jacket walking away along the pavement carrying a paper coffee cup, seen from behind at a distance.
+SCENE: The same brick mill on the same foggy blue-hour evening, one person in a dark jacket walking away along the wet pavement with a tote bag over one shoulder, seen from behind at a distance, a lit window above them.
 
 COMPOSITION: Long lens from down the street, the façade receding at an angle, the walker small and slightly right of centre, a parked van cutting into the left edge. Keep the main subject within the middle half of the frame, a little off centre, off-axis and asymmetric, with small real-life imperfections such as a slightly crooked object, a stray cable or uneven light. The picture is also cropped to: wide strip 21:9; phone 4:5 (keeps the middle 40% of the width), so nothing important sits near the edges.
 
 PEOPLE: one or more people doing something natural, seen from behind, from the side at a distance or cropped at the shoulders, never facing the camera, no visible faces, relaxed real posture, real clothes with creases.
 
-CAMERA: Full-frame camera, 35mm lens at f/2, handheld at ISO 1600, 1/60 s, eye level or slightly low.
+CAMERA: Full-frame camera, 35mm lens at f/2 for views across the street or an 85mm lens at f/2 for long views down it, handheld at ISO 1600, 1/60 s, eye level or slightly low.
 
 LIGHT: Cold blue hour about 20 minutes after sunset, fog sitting in the street, sodium and tungsten street lamps glowing warm with soft halos, wet asphalt picking up reflections. Same 1924 brick spice mill, same wet street, same cold blue hour with fog. Shoot both as if on one evening.
 
 COLOUR AND GRADE: Colour negative film look like Kodak Portra 800 pushed one stop: cool blue-grey shadows, warm lamp highlights, fine visible grain, gentle highlight roll-off.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -140,7 +140,7 @@ LIGHT: Tungsten practical lamps at about 3000K, a thin haze in the air catching 
 
 COLOUR AND GRADE: Motion-picture film look like Kodak Vision3 500T: amber midtones, deep but not crushed blacks, soft halation around bulbs, fine organic grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -171,7 +171,7 @@ LIGHT: Tungsten practical lamps at about 3000K, a thin haze in the air catching 
 
 COLOUR AND GRADE: Motion-picture film look like Kodak Vision3 500T: amber midtones, deep but not crushed blacks, soft halation around bulbs, fine organic grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -202,7 +202,7 @@ LIGHT: Tungsten practical lamps at about 3000K, a thin haze in the air catching 
 
 COLOUR AND GRADE: Motion-picture film look like Kodak Vision3 500T: amber midtones, deep but not crushed blacks, soft halation around bulbs, fine organic grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -233,7 +233,7 @@ LIGHT: Tungsten practical lamps at about 3000K, a thin haze in the air catching 
 
 COLOUR AND GRADE: Motion-picture film look like Kodak Vision3 500T: amber midtones, deep but not crushed blacks, soft halation around bulbs, fine organic grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -264,7 +264,7 @@ LIGHT: Tungsten practical lamps at about 3000K, a thin haze in the air catching 
 
 COLOUR AND GRADE: Motion-picture film look like Kodak Vision3 500T: amber midtones, deep but not crushed blacks, soft halation around bulbs, fine organic grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -295,7 +295,7 @@ LIGHT: Tungsten practical lamps at about 3000K, a thin haze in the air catching 
 
 COLOUR AND GRADE: Motion-picture film look like Kodak Vision3 500T: amber midtones, deep but not crushed blacks, soft halation around bulbs, fine organic grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -330,7 +330,7 @@ LIGHT: Mixed light: cool daylight from a high clerestory window around 5600K acr
 
 COLOUR AND GRADE: Muted film look like Fuji Pro 400H: soft greens and greys, low saturation, gentle contrast, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -361,7 +361,7 @@ LIGHT: Mixed light: cool daylight from a high clerestory window around 5600K acr
 
 COLOUR AND GRADE: Muted film look like Fuji Pro 400H: soft greens and greys, low saturation, gentle contrast, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -392,7 +392,7 @@ LIGHT: Mixed light: cool daylight from a high clerestory window around 5600K acr
 
 COLOUR AND GRADE: Muted film look like Fuji Pro 400H: soft greens and greys, low saturation, gentle contrast, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -423,7 +423,7 @@ LIGHT: Mixed light: cool daylight from a high clerestory window around 5600K acr
 
 COLOUR AND GRADE: Muted film look like Fuji Pro 400H: soft greens and greys, low saturation, gentle contrast, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -454,7 +454,7 @@ LIGHT: Mixed light: cool daylight from a high clerestory window around 5600K acr
 
 COLOUR AND GRADE: Muted film look like Fuji Pro 400H: soft greens and greys, low saturation, gentle contrast, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -485,7 +485,7 @@ LIGHT: Mixed light: cool daylight from a high clerestory window around 5600K acr
 
 COLOUR AND GRADE: Muted film look like Fuji Pro 400H: soft greens and greys, low saturation, gentle contrast, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -516,7 +516,7 @@ LIGHT: Mixed light: cool daylight from a high clerestory window around 5600K acr
 
 COLOUR AND GRADE: Muted film look like Fuji Pro 400H: soft greens and greys, low saturation, gentle contrast, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -547,7 +547,7 @@ LIGHT: Mixed light: cool daylight from a high clerestory window around 5600K acr
 
 COLOUR AND GRADE: Muted film look like Fuji Pro 400H: soft greens and greys, low saturation, gentle contrast, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -578,7 +578,7 @@ LIGHT: Mixed light: cool daylight from a high clerestory window around 5600K acr
 
 COLOUR AND GRADE: Muted film look like Fuji Pro 400H: soft greens and greys, low saturation, gentle contrast, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -609,11 +609,11 @@ PEOPLE: none, no people or body parts in the frame.
 
 CAMERA: Full-frame camera, 50mm lens at f/2.8, ISO 400, on a tripod, level horizon, slightly off-axis viewpoint.
 
-LIGHT: Soft north window light, bright and even, with one deep shadow somewhere in the frame for depth. Pale oak, white plaster, soft north light, very few objects. Calm and bright, with one deep shadow somewhere in each frame.
+LIGHT: Soft north window light, bright and even (dimmer and bluer in a dusk frame), with one deep shadow somewhere in the frame for depth. Pale oak, white plaster, soft north light, very few objects. Calm and bright, with one deep shadow somewhere in each frame.
 
 COLOUR AND GRADE: Kodak Portra 160 look: clean whites with a hint of warmth, pale oak tones, low contrast, very fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -640,11 +640,11 @@ PEOPLE: none, no people or body parts in the frame.
 
 CAMERA: Full-frame camera, 50mm lens at f/2.8, ISO 400, on a tripod, level horizon, slightly off-axis viewpoint.
 
-LIGHT: Soft north window light, bright and even, with one deep shadow somewhere in the frame for depth. Pale oak, white plaster, soft north light, very few objects. Calm and bright, with one deep shadow somewhere in each frame.
+LIGHT: Soft north window light, bright and even (dimmer and bluer in a dusk frame), with one deep shadow somewhere in the frame for depth. Pale oak, white plaster, soft north light, very few objects. Calm and bright, with one deep shadow somewhere in each frame.
 
 COLOUR AND GRADE: Kodak Portra 160 look: clean whites with a hint of warmth, pale oak tones, low contrast, very fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -671,11 +671,11 @@ PEOPLE: none, no people or body parts in the frame.
 
 CAMERA: Full-frame camera, 50mm lens at f/2.8, ISO 400, on a tripod, level horizon, slightly off-axis viewpoint.
 
-LIGHT: Soft north window light, bright and even, with one deep shadow somewhere in the frame for depth. Pale oak, white plaster, soft north light, very few objects. Calm and bright, with one deep shadow somewhere in each frame.
+LIGHT: Soft north window light, bright and even (dimmer and bluer in a dusk frame), with one deep shadow somewhere in the frame for depth. Pale oak, white plaster, soft north light, very few objects. Calm and bright, with one deep shadow somewhere in each frame.
 
 COLOUR AND GRADE: Kodak Portra 160 look: clean whites with a hint of warmth, pale oak tones, low contrast, very fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -702,11 +702,11 @@ PEOPLE: none, no people or body parts in the frame.
 
 CAMERA: Full-frame camera, 50mm lens at f/2.8, ISO 400, on a tripod, level horizon, slightly off-axis viewpoint.
 
-LIGHT: Soft north window light, bright and even, with one deep shadow somewhere in the frame for depth. Pale oak, white plaster, soft north light, very few objects. Calm and bright, with one deep shadow somewhere in each frame.
+LIGHT: Soft north window light, bright and even (dimmer and bluer in a dusk frame), with one deep shadow somewhere in the frame for depth. Pale oak, white plaster, soft north light, very few objects. Calm and bright, with one deep shadow somewhere in each frame.
 
 COLOUR AND GRADE: Kodak Portra 160 look: clean whites with a hint of warmth, pale oak tones, low contrast, very fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -733,11 +733,11 @@ PEOPLE: none, no people or body parts in the frame.
 
 CAMERA: Full-frame camera, 50mm lens at f/2.8, ISO 400, on a tripod, level horizon, slightly off-axis viewpoint.
 
-LIGHT: Soft north window light, bright and even, with one deep shadow somewhere in the frame for depth. Pale oak, white plaster, soft north light, very few objects. Calm and bright, with one deep shadow somewhere in each frame.
+LIGHT: Soft north window light, bright and even (dimmer and bluer in a dusk frame), with one deep shadow somewhere in the frame for depth. Pale oak, white plaster, soft north light, very few objects. Calm and bright, with one deep shadow somewhere in each frame.
 
 COLOUR AND GRADE: Kodak Portra 160 look: clean whites with a hint of warmth, pale oak tones, low contrast, very fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -772,7 +772,7 @@ LIGHT: After dark, lit only by desk lamps, a single bare orange bulb and screen 
 
 COLOUR AND GRADE: Tungsten film look like Cinestill 800T, used with restraint: teal-grey shadows, warm practicals, small natural halation, visible grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -803,7 +803,7 @@ LIGHT: After dark, lit only by desk lamps, a single bare orange bulb and screen 
 
 COLOUR AND GRADE: Tungsten film look like Cinestill 800T, used with restraint: teal-grey shadows, warm practicals, small natural halation, visible grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -834,7 +834,7 @@ LIGHT: After dark, lit only by desk lamps, a single bare orange bulb and screen 
 
 COLOUR AND GRADE: Tungsten film look like Cinestill 800T, used with restraint: teal-grey shadows, warm practicals, small natural halation, visible grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -865,7 +865,7 @@ LIGHT: After dark, lit only by desk lamps, a single bare orange bulb and screen 
 
 COLOUR AND GRADE: Tungsten film look like Cinestill 800T, used with restraint: teal-grey shadows, warm practicals, small natural halation, visible grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -896,7 +896,7 @@ LIGHT: After dark, lit only by desk lamps, a single bare orange bulb and screen 
 
 COLOUR AND GRADE: Tungsten film look like Cinestill 800T, used with restraint: teal-grey shadows, warm practicals, small natural halation, visible grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -927,7 +927,7 @@ LIGHT: After dark, lit only by desk lamps, a single bare orange bulb and screen 
 
 COLOUR AND GRADE: Tungsten film look like Cinestill 800T, used with restraint: teal-grey shadows, warm practicals, small natural halation, visible grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -958,7 +958,7 @@ LIGHT: After dark, lit only by desk lamps, a single bare orange bulb and screen 
 
 COLOUR AND GRADE: Tungsten film look like Cinestill 800T, used with restraint: teal-grey shadows, warm practicals, small natural halation, visible grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -989,7 +989,7 @@ LIGHT: After dark, lit only by desk lamps, a single bare orange bulb and screen 
 
 COLOUR AND GRADE: Tungsten film look like Cinestill 800T, used with restraint: teal-grey shadows, warm practicals, small natural halation, visible grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1018,13 +1018,13 @@ COMPOSITION: Angled view into the cabinet, shelves on a slant, the open box slig
 
 PEOPLE: none, no people or body parts in the frame.
 
-CAMERA: 100mm macro lens at f/5.6, ISO 200, on a tripod, close focus with a shallow but believable depth of field.
+CAMERA: 100mm macro lens at f/5.6 for close details, or a 50mm lens at f/4 for wider views of the bench and cabinets, ISO 200, on a tripod, shallow but believable depth of field.
 
 LIGHT: One hard bench lamp raking across from the left at a low angle, showing every scratch, screw head and fingerprint, dark falloff on the right. Close, tactile macro shots with hard raking light from one side and dark falloff. Same bench lamp colour throughout.
 
 COLOUR AND GRADE: Kodak Portra 400 look: true metal colours, warm lamp, rich blacks, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1049,13 +1049,13 @@ COMPOSITION: Close and angled from the right, cables drooping unevenly across th
 
 PEOPLE: none, no people or body parts in the frame.
 
-CAMERA: 100mm macro lens at f/5.6, ISO 200, on a tripod, close focus with a shallow but believable depth of field.
+CAMERA: 100mm macro lens at f/5.6 for close details, or a 50mm lens at f/4 for wider views of the bench and cabinets, ISO 200, on a tripod, shallow but believable depth of field.
 
 LIGHT: One hard bench lamp raking across from the left at a low angle, showing every scratch, screw head and fingerprint, dark falloff on the right. Close, tactile macro shots with hard raking light from one side and dark falloff. Same bench lamp colour throughout.
 
 COLOUR AND GRADE: Kodak Portra 400 look: true metal colours, warm lamp, rich blacks, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1080,13 +1080,13 @@ COMPOSITION: Top-down skewed view, the open unit slightly left, tools scattered 
 
 PEOPLE: none, no people or body parts in the frame.
 
-CAMERA: 100mm macro lens at f/5.6, ISO 200, on a tripod, close focus with a shallow but believable depth of field.
+CAMERA: 100mm macro lens at f/5.6 for close details, or a 50mm lens at f/4 for wider views of the bench and cabinets, ISO 200, on a tripod, shallow but believable depth of field.
 
 LIGHT: One hard bench lamp raking across from the left at a low angle, showing every scratch, screw head and fingerprint, dark falloff on the right. Close, tactile macro shots with hard raking light from one side and dark falloff. Same bench lamp colour throughout.
 
 COLOUR AND GRADE: Kodak Portra 400 look: true metal colours, warm lamp, rich blacks, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1121,7 +1121,7 @@ LIGHT: Low gold late-afternoon sun through tall multi-pane factory windows, long
 
 COLOUR AND GRADE: Kodak Portra 400 look: warm golden highlights, soft shadows, natural skin and wood tones, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1152,7 +1152,7 @@ LIGHT: Low gold late-afternoon sun through tall multi-pane factory windows, long
 
 COLOUR AND GRADE: Kodak Portra 400 look: warm golden highlights, soft shadows, natural skin and wood tones, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1183,7 +1183,7 @@ LIGHT: Low gold late-afternoon sun through tall multi-pane factory windows, long
 
 COLOUR AND GRADE: Kodak Portra 400 look: warm golden highlights, soft shadows, natural skin and wood tones, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1214,7 +1214,7 @@ LIGHT: Low gold late-afternoon sun through tall multi-pane factory windows, long
 
 COLOUR AND GRADE: Kodak Portra 400 look: warm golden highlights, soft shadows, natural skin and wood tones, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1249,7 +1249,7 @@ LIGHT: Plain daylight or a weak on-camera flash, nothing styled. Faded, slightly
 
 COLOUR AND GRADE: A scanned colour print from around 2010: faded, slightly warm colour, lifted blacks, soft contrast, faint print texture and dust specks.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1280,7 +1280,7 @@ LIGHT: Plain daylight or a weak on-camera flash, nothing styled. Faded, slightly
 
 COLOUR AND GRADE: A scanned colour print from around 2010: faded, slightly warm colour, lifted blacks, soft contrast, faint print texture and dust specks.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1311,7 +1311,7 @@ LIGHT: Plain daylight or a weak on-camera flash, nothing styled. Faded, slightly
 
 COLOUR AND GRADE: A scanned colour print from around 2010: faded, slightly warm colour, lifted blacks, soft contrast, faint print texture and dust specks.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1346,7 +1346,7 @@ LIGHT: Night, one strong light source per frame (a sodium lamp, a window, a sign
 
 COLOUR AND GRADE: Kodak Portra 800 look printed dark: deep blacks, rich but limited colour, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: This is a square record-cover photograph for an album made at Saltline, a recording studio in West Oakland, California. It shows a Bay Area place or texture, not a studio interior, as a quiet abstract image with one clear idea. It sits in a set with the other covers of its series, so keep the same light, grade and restraint. Colours stay restrained; any orange comes only from real lamps, rust or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1377,7 +1377,7 @@ LIGHT: Night, one strong light source per frame (a sodium lamp, a window, a sign
 
 COLOUR AND GRADE: Kodak Portra 800 look printed dark: deep blacks, rich but limited colour, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: This is a square record-cover photograph for an album made at Saltline, a recording studio in West Oakland, California. It shows a Bay Area place or texture, not a studio interior, as a quiet abstract image with one clear idea. It sits in a set with the other covers of its series, so keep the same light, grade and restraint. Colours stay restrained; any orange comes only from real lamps, rust or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1408,7 +1408,7 @@ LIGHT: Night, one strong light source per frame (a sodium lamp, a window, a sign
 
 COLOUR AND GRADE: Kodak Portra 800 look printed dark: deep blacks, rich but limited colour, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: This is a square record-cover photograph for an album made at Saltline, a recording studio in West Oakland, California. It shows a Bay Area place or texture, not a studio interior, as a quiet abstract image with one clear idea. It sits in a set with the other covers of its series, so keep the same light, grade and restraint. Colours stay restrained; any orange comes only from real lamps, rust or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1439,7 +1439,7 @@ LIGHT: Night, one strong light source per frame (a sodium lamp, a window, a sign
 
 COLOUR AND GRADE: Kodak Portra 800 look printed dark: deep blacks, rich but limited colour, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: This is a square record-cover photograph for an album made at Saltline, a recording studio in West Oakland, California. It shows a Bay Area place or texture, not a studio interior, as a quiet abstract image with one clear idea. It sits in a set with the other covers of its series, so keep the same light, grade and restraint. Colours stay restrained; any orange comes only from real lamps, rust or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1470,7 +1470,7 @@ LIGHT: Night, one strong light source per frame (a sodium lamp, a window, a sign
 
 COLOUR AND GRADE: Kodak Portra 800 look printed dark: deep blacks, rich but limited colour, fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: This is a square record-cover photograph for an album made at Saltline, a recording studio in West Oakland, California. It shows a Bay Area place or texture, not a studio interior, as a quiet abstract image with one clear idea. It sits in a set with the other covers of its series, so keep the same light, grade and restraint. Colours stay restrained; any orange comes only from real lamps, rust or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1499,13 +1499,13 @@ COMPOSITION: Embankment edge running diagonally from bottom left, water filling 
 
 PEOPLE: none, no people or body parts in the frame.
 
-CAMERA: Medium format camera, 80mm lens at f/8, ISO 160, handheld or on a tripod.
+CAMERA: Medium format camera, 80mm lens at f/8, ISO 160, on a tripod, or handheld from a small plane window for an aerial frame.
 
 LIGHT: Flat overcast or bright marine haze, almost no shadows. Square abstract photographs of Bay Area textures by day: fog, salt, concrete, water. Bright, airy, a little washed out. One set.
 
 COLOUR AND GRADE: Kodak Portra 160 overexposed by one stop: airy, a little washed out, pale pastel colour, very fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: This is a square record-cover photograph for an album made at Saltline, a recording studio in West Oakland, California. It shows a Bay Area place or texture, not a studio interior, as a quiet abstract image with one clear idea. It sits in a set with the other covers of its series, so keep the same light, grade and restraint. Colours stay restrained; any orange comes only from real lamps, rust or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1530,13 +1530,13 @@ COMPOSITION: The tower right of centre and leaning slightly from a low angle, em
 
 PEOPLE: none, no people or body parts in the frame.
 
-CAMERA: Medium format camera, 80mm lens at f/8, ISO 160, handheld or on a tripod.
+CAMERA: Medium format camera, 80mm lens at f/8, ISO 160, on a tripod, or handheld from a small plane window for an aerial frame.
 
 LIGHT: Flat overcast or bright marine haze, almost no shadows. Square abstract photographs of Bay Area textures by day: fog, salt, concrete, water. Bright, airy, a little washed out. One set.
 
 COLOUR AND GRADE: Kodak Portra 160 overexposed by one stop: airy, a little washed out, pale pastel colour, very fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: This is a square record-cover photograph for an album made at Saltline, a recording studio in West Oakland, California. It shows a Bay Area place or texture, not a studio interior, as a quiet abstract image with one clear idea. It sits in a set with the other covers of its series, so keep the same light, grade and restraint. Colours stay restrained; any orange comes only from real lamps, rust or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1561,13 +1561,13 @@ COMPOSITION: Crane arms crossing the frame at two different angles, the joint of
 
 PEOPLE: none, no people or body parts in the frame.
 
-CAMERA: Medium format camera, 80mm lens at f/8, ISO 160, handheld or on a tripod.
+CAMERA: Medium format camera, 80mm lens at f/8, ISO 160, on a tripod, or handheld from a small plane window for an aerial frame.
 
 LIGHT: Flat overcast or bright marine haze, almost no shadows. Square abstract photographs of Bay Area textures by day: fog, salt, concrete, water. Bright, airy, a little washed out. One set.
 
 COLOUR AND GRADE: Kodak Portra 160 overexposed by one stop: airy, a little washed out, pale pastel colour, very fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: This is a square record-cover photograph for an album made at Saltline, a recording studio in West Oakland, California. It shows a Bay Area place or texture, not a studio interior, as a quiet abstract image with one clear idea. It sits in a set with the other covers of its series, so keep the same light, grade and restraint. Colours stay restrained; any orange comes only from real lamps, rust or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1592,13 +1592,13 @@ COMPOSITION: Path curving away from the bottom right, the fence post slightly le
 
 PEOPLE: none, no people or body parts in the frame.
 
-CAMERA: Medium format camera, 80mm lens at f/8, ISO 160, handheld or on a tripod.
+CAMERA: Medium format camera, 80mm lens at f/8, ISO 160, on a tripod, or handheld from a small plane window for an aerial frame.
 
 LIGHT: Flat overcast or bright marine haze, almost no shadows. Square abstract photographs of Bay Area textures by day: fog, salt, concrete, water. Bright, airy, a little washed out. One set.
 
 COLOUR AND GRADE: Kodak Portra 160 overexposed by one stop: airy, a little washed out, pale pastel colour, very fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: This is a square record-cover photograph for an album made at Saltline, a recording studio in West Oakland, California. It shows a Bay Area place or texture, not a studio interior, as a quiet abstract image with one clear idea. It sits in a set with the other covers of its series, so keep the same light, grade and restraint. Colours stay restrained; any orange comes only from real lamps, rust or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 
@@ -1623,13 +1623,13 @@ COMPOSITION: Levees crossing at irregular angles, no line level with the frame. 
 
 PEOPLE: none, no people or body parts in the frame.
 
-CAMERA: Medium format camera, 80mm lens at f/8, ISO 160, handheld or on a tripod.
+CAMERA: Medium format camera, 80mm lens at f/8, ISO 160, on a tripod, or handheld from a small plane window for an aerial frame.
 
 LIGHT: Flat overcast or bright marine haze, almost no shadows. Square abstract photographs of Bay Area textures by day: fog, salt, concrete, water. Bright, airy, a little washed out. One set.
 
 COLOUR AND GRADE: Kodak Portra 160 overexposed by one stop: airy, a little washed out, pale pastel colour, very fine grain.
 
-PLACE AND MOOD: Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.
+PLACE AND MOOD: This is a square record-cover photograph for an album made at Saltline, a recording studio in West Oakland, California. It shows a Bay Area place or texture, not a studio interior, as a quiet abstract image with one clear idea. It sits in a set with the other covers of its series, so keep the same light, grade and restraint. Colours stay restrained; any orange comes only from real lamps, rust or signage.
 
 REALISM: Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.
 

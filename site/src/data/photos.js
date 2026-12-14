@@ -66,8 +66,8 @@ export const PHOTOS = [
     subject: 'The exterior of a three-storey 1924 brick spice mill in West Oakland at blue hour, thick fog drifting through the street, one tall factory window glowing amber from inside, wet asphalt reflecting it, a rusted loading dock and a single sodium street lamp.',
     composition: 'Low three-quarter angle from across the street, the building running off the right edge, the glowing window just left of centre, fog heavier on the left.' },
   { key: 'about-street', batch: 'outside', page: 'About, wide header strip', ratio: '21:9', crops: ['wide strip 21:9', 'phone 4:5 (keeps the middle 40% of the width)'], people: true,
-    caption: 'Morning fog on Wood Street with someone carrying coffee',
-    subject: 'The same brick mill at early blue-grey morning, fog lifting, one person in a dark jacket walking away along the pavement carrying a paper coffee cup, seen from behind at a distance.',
+    caption: 'Evening fog on Wood Street with someone walking home',
+    subject: 'The same brick mill on the same foggy blue-hour evening, one person in a dark jacket walking away along the wet pavement with a tote bag over one shoulder, seen from behind at a distance, a lit window above them.',
     composition: 'Long lens from down the street, the façade receding at an angle, the walker small and slightly right of centre, a parked van cutting into the left edge.' },
 
   // ── Batch: room-a

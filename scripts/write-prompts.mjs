@@ -43,7 +43,7 @@ const RES = { '16:9': '3840 x 2160', '21:9': '5040 x 2160', '3:2': '3600 x 2400'
 // Camera, light and grade for each batch, written into every prompt of that batch.
 const LOOK = {
   outside: {
-    camera: 'Full-frame camera, 35mm lens at f/2, handheld at ISO 1600, 1/60 s, eye level or slightly low.',
+    camera: 'Full-frame camera, 35mm lens at f/2 for views across the street or an 85mm lens at f/2 for long views down it, handheld at ISO 1600, 1/60 s, eye level or slightly low.',
     light: 'Cold blue hour about 20 minutes after sunset, fog sitting in the street, sodium and tungsten street lamps glowing warm with soft halos, wet asphalt picking up reflections.',
     grade: 'Colour negative film look like Kodak Portra 800 pushed one stop: cool blue-grey shadows, warm lamp highlights, fine visible grain, gentle highlight roll-off.',
   },
@@ -59,7 +59,7 @@ const LOOK = {
   },
   'room-c': {
     camera: 'Full-frame camera, 50mm lens at f/2.8, ISO 400, on a tripod, level horizon, slightly off-axis viewpoint.',
-    light: 'Soft north window light, bright and even, with one deep shadow somewhere in the frame for depth.',
+    light: 'Soft north window light, bright and even (dimmer and bluer in a dusk frame), with one deep shadow somewhere in the frame for depth.',
     grade: 'Kodak Portra 160 look: clean whites with a hint of warmth, pale oak tones, low contrast, very fine grain.',
   },
   booth: {
@@ -68,7 +68,7 @@ const LOOK = {
     grade: 'Tungsten film look like Cinestill 800T, used with restraint: teal-grey shadows, warm practicals, small natural halation, visible grain.',
   },
   bench: {
-    camera: '100mm macro lens at f/5.6, ISO 200, on a tripod, close focus with a shallow but believable depth of field.',
+    camera: '100mm macro lens at f/5.6 for close details, or a 50mm lens at f/4 for wider views of the bench and cabinets, ISO 200, on a tripod, shallow but believable depth of field.',
     light: 'One hard bench lamp raking across from the left at a low angle, showing every scratch, screw head and fingerprint, dark falloff on the right.',
     grade: 'Kodak Portra 400 look: true metal colours, warm lamp, rich blacks, fine grain.',
   },
@@ -88,13 +88,14 @@ const LOOK = {
     grade: 'Kodak Portra 800 look printed dark: deep blacks, rich but limited colour, fine grain.',
   },
   'covers-day': {
-    camera: 'Medium format camera, 80mm lens at f/8, ISO 160, handheld or on a tripod.',
+    camera: 'Medium format camera, 80mm lens at f/8, ISO 160, on a tripod, or handheld from a small plane window for an aerial frame.',
     light: 'Flat overcast or bright marine haze, almost no shadows.',
     grade: 'Kodak Portra 160 overexposed by one stop: airy, a little washed out, pale pastel colour, very fine grain.',
   },
 };
 
-const PLACE = 'Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. The site around the picture is black, off-white and one International-orange accent, so keep colours restrained; any orange in the frame comes only from real lamps, tape or signage.';
+const PLACE = 'Saltline is a recording studio in a 1924 brick spice mill on Wood Street in West Oakland, California: exposed brick, old timber, steel-framed factory windows, a white tide line of salt on the walls, real analogue gear and well-used furniture. The mood is warm, quiet and a little foggy. Keep colours restrained so the photo sits well next to black, off-white and one orange accent; any orange in the frame comes only from real lamps, tape or signage.';
+const PLACE_COVER = 'This is a square record-cover photograph for an album made at Saltline, a recording studio in West Oakland, California. It shows a Bay Area place or texture, not a studio interior, as a quiet abstract image with one clear idea. It sits in a set with the other covers of its series, so keep the same light, grade and restraint. Colours stay restrained; any orange comes only from real lamps, rust or signage.';
 const REAL = 'Make it look like a real unretouched photograph by a working documentary photographer: true optical depth of field, natural lens vignetting and slight softness at the corners, real film grain, believable dust, scuffs, cables and wear, physically plausible light and shadows, correct reflections and perspective, sharp at the focus point and nowhere too perfect. High detail, high dynamic range, no upscaling artefacts.';
 const AVOID = 'Avoid: any sign of AI generation, CGI or 3D render look, plastic or waxy surfaces, over-smooth skin, extra or melted fingers, warped knobs, garbled or repeated patterns, impossible cables, HDR halos, oversharpening, oversaturated colour, glossy stock-photo styling, lens-flare sparkles, readable text, brand names or logos, mirrored halves, centred subjects, matching pairs, tidy rows, one-point straight-on views, catalogue-perfect arrangement, faces, people looking at the camera, blurred faces, portraits, headshots. No white or coloured border, frame, mat, rounded corners, drop shadow, letterbox bars, vignette box, watermark, signature, logo, sparkle or text in a corner, and never a photo of a printed or framed picture.';
 
@@ -153,7 +154,7 @@ for (const b of batches) {
       `CAMERA: ${L.camera}`,
       `LIGHT: ${L.light} ${b.note}`,
       `COLOUR AND GRADE: ${L.grade}`,
-      `PLACE AND MOOD: ${PLACE}`,
+      `PLACE AND MOOD: ${b.id.startsWith('covers') ? PLACE_COVER : PLACE}`,
       `REALISM: ${REAL}`,
       `EDGE TO EDGE: the photograph fills the whole ${p.ratio} canvas to every edge, with no border, frame, watermark or text.`,
       AVOID,
