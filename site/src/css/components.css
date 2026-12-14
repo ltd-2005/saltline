@@ -70,7 +70,7 @@ html.is-arriving .wipe i { transform: scaleY(1); }
 .pill__bar {
   position: relative; display: flex; align-items: center; gap: 1.4rem; height: 3.4rem;
   padding: 0 0.6rem 0 0.8rem; border-radius: var(--radius); background: var(--ink);
-  box-shadow: 0.4rem 0.4rem 0 0 rgba(12, 12, 11, 0.9), 0 0 0 1px rgba(243, 242, 238, 0.14);
+  box-shadow: 0 0 0 1px rgba(243, 242, 238, 0.14); /* hairline edge only, no shadow */
 }
 .pill__sq { position: relative; width: 1.8rem; height: 1.8rem; display: grid; place-items: center; }
 .pill__sq i { position: absolute; width: 0.9rem; height: 0.9rem; background: currentColor; transition: transform 0.5s var(--ease-out), background-color 0.3s; }
