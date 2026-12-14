@@ -149,20 +149,6 @@ function initExpand() {
   });
 }
 
-/* ───────────────────────── Stacking cards ───────────────────────── */
-function initStack() {
-  q('.stack').forEach((stack) => {
-    const cards = q('.stack__card', stack);
-    cards.forEach((card, i) => {
-      if (i === cards.length - 1) return;
-      gsap.to(card, {
-        scale: 0.9 + i * 0.015, filter: 'brightness(0.55) blur(1px)', ease: 'none',
-        scrollTrigger: { trigger: cards[i + 1], start: 'top bottom', end: 'top 12%', scrub: true },
-      });
-    });
-  });
-}
-
 /* ───────────────────────── Horizontal pinned galleries ───────────────────────── */
 function initHScroll() {
   q('[data-hscroll]').forEach((sec) => {
@@ -227,37 +213,20 @@ function initCounters() {
   });
 }
 
-/* ───────────────────────── Tilt and magnetic ───────────────────────── */
+/* ───────────────────────── Hover: expand only, never sway ───────────────────────── */
+// Cards and buttons grow a little on hover. Nothing tilts or drifts toward the pointer.
+function grow(sel, amt) {
+  if (touch) return;
+  q(sel).forEach((el) => {
+    el.addEventListener('pointerenter', () => gsap.to(el, { scale: amt, duration: 0.6, ease: 'expo.out', overwrite: 'auto' }));
+    el.addEventListener('pointerleave', () => gsap.to(el, { scale: 1, duration: 0.6, ease: 'expo.out', overwrite: 'auto' }));
+  });
+}
 function initTilt() {
-  if (touch) return;
-  q('[data-tilt]').forEach((el) => {
-    const amt = +(el.dataset.tilt || 8);
-    const rx = gsap.quickTo(el, 'rotationX', { duration: 0.8, ease: 'power3.out' });
-    const ry = gsap.quickTo(el, 'rotationY', { duration: 0.8, ease: 'power3.out' });
-    gsap.set(el, { transformPerspective: 900 });
-    if (!el.querySelector('.card__glare')) { const g = document.createElement('span'); g.className = 'card__glare'; el.appendChild(g); }
-    el.addEventListener('pointermove', (e) => {
-      const r = el.getBoundingClientRect();
-      const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
-      ry((x - 0.5) * amt * 2); rx(-(y - 0.5) * amt * 2);
-      el.style.setProperty('--gx', x * 100 + '%'); el.style.setProperty('--gy', y * 100 + '%');
-    });
-    el.addEventListener('pointerleave', () => { rx(0); ry(0); });
-  });
+  q('[data-tilt]').forEach((el) => { if (!el.querySelector('.card__glare')) { const g = document.createElement('span'); g.className = 'card__glare'; el.appendChild(g); } });
+  grow('[data-tilt]', 1.025);
 }
-function initMagnetic() {
-  if (touch) return;
-  q('[data-magnetic]').forEach((el) => {
-    const s = +(el.dataset.magnetic || 0.3);
-    const xTo = gsap.quickTo(el, 'x', { duration: 0.9, ease: 'elastic.out(1, 0.4)' });
-    const yTo = gsap.quickTo(el, 'y', { duration: 0.9, ease: 'elastic.out(1, 0.4)' });
-    el.addEventListener('pointermove', (e) => {
-      const r = el.getBoundingClientRect();
-      xTo((e.clientX - (r.left + r.width / 2)) * s); yTo((e.clientY - (r.top + r.height / 2)) * s);
-    });
-    el.addEventListener('pointerleave', () => { xTo(0); yTo(0); });
-  });
-}
+function initMagnetic() { grow('[data-magnetic]', 1.06); }
 
 /* ───────────────────────── Rows: hover becomes a scrolling band ───────────────────────── */
 function initRows() {
@@ -266,7 +235,7 @@ function initRows() {
     const extra = row.dataset.marquee || [...row.querySelectorAll('.row__tags span')].map((s) => s.textContent.trim()).join(' · ');
     const band = document.createElement('span');
     band.className = 'row__band'; band.setAttribute('aria-hidden', 'true');
-    const piece = `<span>${title}<b>●</b>${extra ? extra + '<b>●</b>' : ''}</span>`;
+    const piece = `<span>${title}<b class="dot"></b>${extra ? extra + '<b class="dot"></b>' : ''}</span>`;
     band.innerHTML = `<span class="marquee" data-speed="${row.closest('.rows--menu') ? 70 : 110}"><span class="marquee__track">${piece.repeat(3)}</span></span>`;
     row.appendChild(band);
     let started = false;
@@ -293,14 +262,13 @@ function initRows() {
     document.body.appendChild(box);
     const rows = q('.row', list);
     const imgs = rows.map((r) => { const im = r.querySelector('.row__img img'); if (im) { box.appendChild(im); im.loading = 'eager'; } return im; });
-    let x = 0, y = 0, on = false, rot = 0;
+    let x = 0, y = 0, on = false;
     const tick = () => {
       if (!on && !box.classList.contains('is-on')) return;
       const tx = pointer.x + 30, ty = pointer.y - box.offsetHeight / 2;
       const dx = tx - x;
       x += dx * 0.14; y += (ty - y) * 0.14;
-      rot += (gsap.utils.clamp(-12, 12, dx * 0.08) - rot) * 0.1;
-      box.style.transform = `translate3d(${x}px, ${y}px, 0) rotate(${rot}deg)`;
+      box.style.transform = `translate3d(${x}px, ${y}px, 0)`;
     };
     gsap.ticker.add(tick);
     rows.forEach((r, i) => {
@@ -360,15 +328,7 @@ function initSkew() {
 }
 
 /* ───────────────────────── Images that follow the pointer slightly ───────────────────────── */
-function initFollow() {
-  if (touch) return;
-  q('[data-follow]').forEach((el) => {
-    const s = +(el.dataset.follow || 20);
-    const xTo = gsap.quickTo(el, 'x', { duration: 1.4, ease: 'power3.out' });
-    const yTo = gsap.quickTo(el, 'y', { duration: 1.4, ease: 'power3.out' });
-    window.addEventListener('pointermove', () => { xTo(pointer.nx * s); yTo(pointer.ny * s); }, { passive: true });
-  });
-}
+function initFollow() { /* removed: no pointer drift */ }
 
 /* ───────────────────────── Section sound cues ───────────────────────── */
 function initSectionCues() {
@@ -382,7 +342,6 @@ export function initEffects() {
   initText();
   initMedia();
   initExpand();
-  initStack();
   initHScroll();
   initMarquees();
   initCounters();

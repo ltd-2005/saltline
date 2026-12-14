@@ -121,9 +121,10 @@ html.is-arriving .wipe i { transform: scaleY(1); }
   background: var(--ink); color: var(--paper); clip-path: inset(50% 0 50% 0);
 }
 .dark .row__band, .rows--menu .row__band { background: var(--paper); color: var(--ink); }
-.row__band .marquee__track { height: 100%; align-items: center; font-size: var(--t-l); letter-spacing: -0.03em; }
+.row__band .marquee { position: absolute; inset: 0; align-items: center; }
+.row__band .marquee__track { align-items: center; line-height: 1; text-box: trim-both cap alphabetic; font-size: var(--t-l); letter-spacing: -0.03em; }
 .row__band .marquee__track span { display: inline-flex; align-items: center; gap: 2.4rem; padding-right: 2.4rem; }
-.row__band .marquee__track b { font-weight: inherit; color: var(--accent); }
+.row__band .marquee__track .dot { display: inline-block; flex: none; width: 0.26em; height: 0.26em; border-radius: 50%; background: var(--accent); }
 .rows--menu .row__band .marquee__track { font-size: var(--t-m); }
 .row__img { display: none; }
 .dark .rows, .dark .row { border-color: var(--paper-20); }
