@@ -20,7 +20,7 @@
 @keyframes rec { 50% { opacity: 0.2; } }
 .hero__title {
   position: absolute; z-index: 2; left: 0; right: 0; bottom: 10.5rem; text-align: center;
-  font-size: 30.5vw; line-height: 0.78; letter-spacing: -0.075em; font-weight: 600; white-space: nowrap;
+  font-size: 23vw; line-height: 0.78; letter-spacing: -0.075em; font-weight: 600; white-space: nowrap;
   transform-origin: center bottom;
 }
 .hero__obj { position: absolute; z-index: 3; left: 50%; bottom: 0; width: min(84vh, 60vw); aspect-ratio: 0.8; translate: -24% 0; }
@@ -34,7 +34,7 @@
 @media (max-width: 760px) {
   .hero__lede { grid-column: 1 / span 3; }
   .hero__open { grid-column: 1 / -1; justify-self: start; margin-top: 1.2rem; }
-  .hero__title { font-size: 27vw; bottom: 30vh; }
+  .hero__title { font-size: 20.5vw; bottom: 30vh; }
   .hero__obj { width: 86vw; bottom: 12vh; translate: -50% 0; }
   .hero__meta > * { grid-column: span 2 !important; justify-self: start !important; margin-top: 0.6rem; }
   .hero__meta { bottom: 7rem; }
@@ -351,7 +351,7 @@ fieldset.field { border: 0; }
 .room__specs dl { display: grid; gap: 1.2rem; }
 .room__specs dt { font-family: var(--f-mono); font-size: var(--t-xs); opacity: 0.5; }
 .room__specs dd { font-size: var(--t-m); }
-@media (max-width: 760px) { .room__head, .room__body { grid-template-columns: 1fr; } .room__letter, .room__name, .room__rate, .room__media, .room__specs { grid-column: 1; text-align: left; } }
+@media (max-width: 760px) { .room__head, .room__body { grid-template-columns: minmax(0, 1fr); } .room__letter, .room__name, .room__rate, .room__media, .room__specs { grid-column: 1; text-align: left; } }
 
 /* FAQ search */
 .faq-search { padding: 0 var(--pad); margin-bottom: 4rem; }

@@ -426,7 +426,7 @@ export function initStoryField() {
     const gw = Math.ceil(cell * dpr), gh = Math.ceil(rowH * dpr);
     sheet.width = gw * CH.length; sheet.height = gh;
     const x = sheet.getContext('2d');
-    x.font = `400 ${cell * dpr}px "DM Mono", monospace`;
+    x.font = `400 ${cell * dpr}px "Martian Mono Variable", monospace`;
     x.textBaseline = 'top'; x.fillStyle = col;
     [...CH].forEach((c, i) => x.fillText(c, i * gw, 0));
     sheetKey = col + gw;

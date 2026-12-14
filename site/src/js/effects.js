@@ -4,7 +4,7 @@ import { gsap, ScrollTrigger, SplitText, reduced, touch, scroll } from './core.j
 import { pointer } from './pointer.js';
 import { sound } from './sound/engine.js';
 
-const GLYPHS = '.:-=+*#%';  // scramble steps, all in DM Mono
+const GLYPHS = '.:-=+*#%';  // scramble steps, all in Martian Mono
 const q = (s, r = document) => [...r.querySelectorAll(s)];
 
 /* ───────────────────────── Scramble: text resolves out of meter bars ───────────────────────── */

@@ -88,7 +88,7 @@ To use real recordings in the mastering or restoration demo later, the player co
 
 ## Fonts and colour
 
-Two fonts only, both self-hosted under the SIL Open Font License: Hanken Grotesk (text) and DM Mono (labels, glyph effects). Colours are ink `#0c0c0b`, paper `#f3f2ee` and one accent, International orange `#ff4a14`.
+Two fonts only, both self-hosted under the SIL Open Font License: Hanken Grotesk (body text) and Martian Mono (titles, labels, glyph effects). Colours are ink `#0c0c0b`, paper `#f3f2ee` and one accent, International orange `#ff4a14`.
 
 ## Before going live
 

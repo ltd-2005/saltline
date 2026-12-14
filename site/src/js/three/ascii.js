@@ -21,14 +21,14 @@ let atlasTex = null;
 
 async function glyphAtlas() {
   if (atlasTex) return atlasTex;
-  try { await document.fonts.load('500 64px "DM Mono"', RAMP); } catch (e) { /* fallback font is fine */ }
+  try { await document.fonts.load('500 64px "Martian Mono Variable"', RAMP); } catch (e) { /* fallback font is fine */ }
   const n = RAMP.length;
   const size = 64;
   const c = document.createElement('canvas');
   c.width = size * n; c.height = size;
   const x = c.getContext('2d');
   x.fillStyle = '#fff';
-  x.font = '500 62px "DM Mono", monospace';
+  x.font = '500 62px "Martian Mono Variable", monospace';
   x.textAlign = 'center'; x.textBaseline = 'middle';
   [...RAMP].forEach((ch, i) => {
     if (ch === '█' || ch === '▒') {
@@ -37,7 +37,7 @@ async function glyphAtlas() {
       x.globalAlpha = 1;
     } else {
       x.fillText(ch, i * size + size / 2, size / 2 + 3);
-      // a little extra weight: DM Mono tops out at 500, so stroke the glyph too
+      // a little extra weight: stroke the glyph too
       x.lineWidth = 2; x.strokeStyle = '#fff'; x.strokeText(ch, i * size + size / 2, size / 2 + 3);
     }
   });

@@ -68,8 +68,8 @@ html.is-arriving .wipe i { transform: scaleY(1); }
   color: var(--paper); font-size: var(--t-s); width: max-content; max-width: calc(100vw - 2rem);
 }
 .pill__bar {
-  position: relative; display: flex; align-items: center; gap: 1.4rem; height: 3.4rem;
-  padding: 0 0.6rem 0 0.8rem; border-radius: var(--radius); background: var(--ink);
+  position: relative; display: flex; align-items: center; gap: 1.4rem; height: 4.8rem;
+  padding: 0 0.8rem 0 1rem; border-radius: var(--radius); background: var(--ink);
   box-shadow: 0 0 0 1px rgba(243, 242, 238, 0.14); /* hairline edge only, no shadow */
 }
 .pill__sq { position: relative; width: 1.8rem; height: 1.8rem; display: grid; place-items: center; }
@@ -79,9 +79,9 @@ html.is-arriving .wipe i { transform: scaleY(1); }
 .pill.is-open .pill__sq i:last-child { transform: rotate(-45deg) scale(0.9); background: var(--accent); }
 .pill__name { font-weight: 600; white-space: nowrap; }
 .pill__role { white-space: nowrap; }
-.pill__cta { margin-left: 1rem; padding: 0.5rem 1rem !important; background: var(--paper) !important; color: var(--ink) !important; --shadow: var(--accent); }
+.pill__cta { margin-left: 1rem; padding: 0.7rem 1.2rem !important; background: var(--paper) !important; color: var(--ink) !important; --shadow: var(--accent); }
 .pill__cta:hover { background: var(--accent) !important; color: var(--white) !important; --shadow: #2b0c02; }
-.pill__sound { display: flex; align-items: center; gap: 0.6rem; padding: 0.4rem 0.8rem; border-radius: 0.3rem; background: var(--paper-20); white-space: nowrap; }
+.pill__sound { display: flex; align-items: center; gap: 0.6rem; padding: 0.7rem 0.9rem; border-radius: 0.3rem; background: var(--paper-20); white-space: nowrap; }
 .pill__sound-t { font-family: var(--f-mono); font-size: 1.05rem; width: 2.2rem; text-align: left; }
 .eq { display: flex; gap: 2px; align-items: flex-end; height: 1.1rem; }
 .eq i { width: 2px; height: 100%; background: currentColor; transform-origin: bottom; transform: scaleY(0.2); }

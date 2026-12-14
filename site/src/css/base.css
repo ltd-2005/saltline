@@ -14,7 +14,8 @@
   --paper-20: rgba(243, 242, 238, 0.18);
 
   --f-sans: 'Hanken Grotesk Variable', 'Helvetica Neue', Arial, sans-serif;
-  --f-mono: 'DM Mono', ui-monospace, Menlo, monospace;
+  /* Martian Mono for titles and labels; Hanken fills in the few arrows Martian lacks */
+  --f-mono: 'Martian Mono Variable', 'Hanken Grotesk Variable', ui-monospace, Menlo, monospace;
 
   --gutter: 2rem;
   --pad: 2rem;
@@ -98,7 +99,7 @@ em, i { font-style: normal; }  /* no italics anywhere on this site */
 .t-l { font-size: var(--t-l); line-height: 1.08; letter-spacing: -0.025em; font-weight: 400; }
 .t-xl { font-size: var(--t-xl); line-height: 1; letter-spacing: -0.035em; font-weight: 500; }
 .t-xxl { font-size: var(--t-xxl); line-height: 0.92; letter-spacing: -0.05em; font-weight: 500; }
-.mono { font-family: var(--f-mono); font-size: var(--t-xs); letter-spacing: 0; text-transform: none; }
+.mono { font-family: var(--f-mono); font-size: var(--t-xs); letter-spacing: -0.01em; font-stretch: 87.5%; text-transform: none; }
 .dim { opacity: 0.5; }
 p.dim { opacity: 1; color: color-mix(in srgb, currentColor 52%, transparent); }
 /* emphasis in running copy: bold, and the accent for the line that matters most */
@@ -140,4 +141,12 @@ picture > img[loading].is-in { animation: img-in 0.45s ease-out backwards; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
+}
+
+/* ───────────────────────── Titles ─────────────────────────
+   Every title is set in Martian Mono, condensed, so long headings keep their old width. */
+h1, h2, h3, .t-xl, .t-xxl,
+.hero__title, .cta__t, .footer__big, .marquee--big, .mq__w, .row__t, .row__n,
+.tl-item__year, .case-stats b, .room__name, .gen-cover__t, .person__name, .facts dd, .book__sent, .voices__names, .story__lead {
+  font-family: var(--f-mono); font-stretch: 75%;
 }
