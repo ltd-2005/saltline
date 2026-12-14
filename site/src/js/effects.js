@@ -46,9 +46,11 @@ function initScramble() {
 function initText() {
   q('[data-reveal="lines"]').forEach((el) => {
     const split = SplitText.create(el, { type: 'lines', mask: 'lines', linesClass: 'ln' });
+    // masks are removed once the lines are in, so nothing stays clipped afterwards
     gsap.from(split.lines, {
       yPercent: 110, duration: 1.2, ease: 'expo.out', stagger: 0.08,
       scrollTrigger: { trigger: el, start: 'top 88%', once: true },
+      onComplete: () => split.revert(),
     });
   });
   q('[data-reveal="words"]').forEach((el) => {
@@ -56,6 +58,7 @@ function initText() {
     gsap.from(split.words, {
       yPercent: 120, rotate: 6, duration: 1.1, ease: 'expo.out', stagger: 0.035,
       scrollTrigger: { trigger: el, start: 'top 88%', once: true },
+      onComplete: () => split.revert(),
     });
   });
   q('[data-reveal="chars"]').forEach((el) => {
@@ -64,6 +67,7 @@ function initText() {
     gsap.from(split.chars, {
       yPercent: 105, duration: 1.3, ease: 'expo.out', stagger: { each: 0.025, from: 'start' },
       scrollTrigger: { trigger: el, start: 'top 90%', once: true },
+      onComplete: () => { split.revert(); el.dispatchEvent(new Event('revealed')); },
     });
   });
   // dim → ink as you read: paragraph lights up word by word with scroll
@@ -226,7 +230,7 @@ function initTilt() {
   q('[data-tilt]').forEach((el) => { if (!el.querySelector('.card__glare')) { const g = document.createElement('span'); g.className = 'card__glare'; el.appendChild(g); } });
   grow('[data-tilt]', 1.025);
 }
-function initMagnetic() { grow('[data-magnetic]', 1.06); }
+function initMagnetic() {}
 
 /* ───────────────────────── Rows: hover becomes a scrolling band ───────────────────────── */
 function initRows() {

@@ -11,7 +11,7 @@ export function prepareIntro() {
     const title = hero.querySelector('[data-intro-title]');
     if (title) {
       const split = SplitText.create(title, { type: 'chars,words', mask: 'chars' });
-      hero._chars = split.chars;
+      hero._chars = split.chars; hero._split = split;
       gsap.set(split.chars, { yPercent: 110 });
     }
     gsap.set(hero.querySelectorAll('[data-intro-fade]'), { opacity: 0, y: 24 });
@@ -32,5 +32,7 @@ export function playIntro(first) {
       tl.add(() => { s.style.visibility = ''; scramble(s, { duration: 1 }); }, 0.45 + i * 0.08);
     });
     tl.add(() => ScrollTrigger.refresh(), 1.6);
+    // drop the character masks once the title has landed, so no glyph stays clipped
+    if (hero._split) tl.add(() => hero._split.revert(), 2.2);
   });
 }

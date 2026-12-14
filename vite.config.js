@@ -27,7 +27,8 @@ async function loadPhotos() {
   return map;
 }
 
-// {{photo:key}} → /images/N-slug.jpg · {{alt:key}} → caption · {{num:key}} → N (zero padded)
+// {{photo:key}} → /images/N-slug.jpg (the photo's one slot) · {{reuse:key}} → same file shown again (marquee pills, gallery repeats)
+// · {{alt:key}} → caption · {{num:key}} → N (zero padded)
 // <!--@include name--> → site/_partials/name.html
 function saltlineHtml() {
   return {
@@ -47,7 +48,7 @@ function saltlineHtml() {
         return p;
       };
       out = out
-        .replace(/\{\{photo:([\w-]+)\}\}/g, (_, k) => `/images/${get(k).file}`)
+        .replace(/\{\{(?:photo|reuse):([\w-]+)\}\}/g, (_, k) => `/images/${get(k).file}`)
         .replace(/\{\{alt:([\w-]+)\}\}/g, (_, k) => get(k).caption.replace(/"/g, '&quot;'))
         .replace(/\{\{ratio:([\w-]+)\}\}/g, (_, k) => get(k).ratio.replace(':', ' / '))
         .replace(/\{\{num:([\w-]+)\}\}/g, (_, k) => String(get(k).n).padStart(2, '0'));

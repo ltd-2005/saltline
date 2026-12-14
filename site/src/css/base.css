@@ -15,7 +15,7 @@
 
   --gutter: 2rem;
   --pad: 2rem;
-  --radius: 0.4rem;
+  --radius: 0.5rem;          /* one corner for everything square; photo pills are the only round shapes */
 
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-io: cubic-bezier(0.65, 0, 0.35, 1);
@@ -28,6 +28,11 @@
   --t-xl: 5rem;
   --t-xxl: 9rem;
   --t-mega: 22vw;
+
+  /* page colours: --mix runs 0 (paper) → 1 (ink) as a dark section scrolls into view */
+  --mix: 0;
+  --bg: color-mix(in srgb, var(--ink) calc(var(--mix) * 100%), var(--paper));
+  --fg: color-mix(in srgb, var(--paper) calc(var(--mix) * 100%), var(--ink));
 }
 
 /* 1rem = 10px at 1440px wide, scales with the viewport */
@@ -42,12 +47,21 @@ html { font-size: clamp(8px, calc(100vw / 144), 13.5px); }
 html.lenis, html.lenis body { height: auto; }
 .lenis.lenis-smooth { scroll-behavior: auto !important; }
 .lenis.lenis-stopped { overflow: clip; }
+/* The native scrollbar never shows, so the page width never changes when scrolling
+   is paused (menu, loader, transitions). A drawn scrollbar takes its place. */
+html { scrollbar-width: none; }
+html::-webkit-scrollbar, body::-webkit-scrollbar { display: none; width: 0; height: 0; }
 body {
   font-family: var(--f-sans);
   font-size: var(--t-s);
   line-height: 1.35;
-  color: var(--ink);
-  background: var(--paper);
+  color: var(--fg);
+  background-color: var(--bg);
+  /* soft paper texture: slow mottling plus fine fibres, under the moving grain */
+  background-image:
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='700' height='700'><filter id='m'><feTurbulence type='fractalNoise' baseFrequency='0.006' numOctaves='3' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.05  0 0 0 0 0.05  0 0 0 0 0.04  0 0 0 0.065 0'/></filter><rect width='100%' height='100%' filter='url(%23m)'/></svg>"),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='0.75 0.18' numOctaves='2' seed='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.05  0 0 0 0 0.05  0 0 0 0 0.04  0 0 0 0.07 0'/></filter><rect width='100%' height='100%' filter='url(%23f)'/></svg>");
+  background-attachment: fixed;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-synthesis: none;
@@ -85,6 +99,12 @@ em, i { font-style: normal; }  /* no italics anywhere on this site */
 .t-xxl { font-size: var(--t-xxl); line-height: 0.92; letter-spacing: -0.05em; font-weight: 550; }
 .mono { font-family: var(--f-mono); font-size: var(--t-xs); letter-spacing: 0; text-transform: none; }
 .dim { opacity: 0.5; }
+p.dim { opacity: 1; color: color-mix(in srgb, currentColor 52%, transparent); }
+/* emphasis in running copy: bold, and the accent for the line that matters most */
+strong { font-weight: 640; }
+p.dim strong { color: var(--fg); }
+.dark p.dim strong { color: var(--paper); }
+strong.hl, .hl { color: var(--accent); }
 .accent { color: var(--accent); }
 .tabular { font-variant-numeric: tabular-nums; }
 .balance { text-wrap: balance; }
@@ -94,6 +114,8 @@ p + p { margin-top: 1em; }
 /* ───────────────────────── Utilities ───────────────────────── */
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .dark { background: var(--ink); color: var(--paper); }
+/* with JS, dark sections let the page colour show through: the whole page shifts to ink as one */
+html.js section.dark, html.js div.dark.section { background: transparent; }
 .dark ::selection { background: var(--accent); color: var(--ink); }
 .section { position: relative; padding-block: 18rem; }
 .section--tight { padding-block: 10rem; }
@@ -106,7 +128,7 @@ p + p { margin-top: 1em; }
 /* Film grain over everything: a soft filter used once, globally */
 .grain {
   position: fixed; inset: -50%; z-index: 90; pointer-events: none;
-  opacity: 0.05; mix-blend-mode: multiply;
+  opacity: 0.085; mix-blend-mode: multiply;
   background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
   animation: grain 0.9s steps(4) infinite;
 }

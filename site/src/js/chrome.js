@@ -235,3 +235,47 @@ export function initUiSounds() {
   document.addEventListener('pointerout', (e) => { if (last && !last.contains(e.relatedTarget)) last = null; });
   document.addEventListener('click', (e) => { if (e.target.closest('a, button')) sound.ui.click(); });
 }
+
+/* ───────────────────────── Drawn scrollbar ───────────────────────── */
+export function initScrollbar() {
+  const bar = document.querySelector('.sbar');
+  if (!bar) return;
+  const thumb = bar.querySelector('.sbar__thumb');
+  const de = document.documentElement;
+  let max = 1, h = 0, th = 0;
+  const measure = () => {
+    h = window.innerHeight;
+    max = Math.max(1, de.scrollHeight - h);
+    th = Math.max(40, (h / (max + h)) * h);
+    thumb.style.height = th + 'px';
+    bar.style.visibility = max <= 2 ? 'hidden' : '';
+  };
+  const place = () => {
+    const y = lenis ? lenis.animatedScroll : window.scrollY;
+    const p = Math.min(1, Math.max(0, y / max));
+    thumb.style.transform = `translate3d(0, ${p * (h - th)}px, 0)`;
+  };
+  measure(); place();
+  new ResizeObserver(() => { measure(); place(); }).observe(document.body);
+  window.addEventListener('resize', () => { measure(); place(); });
+  gsap.ticker.add(place);
+  // drag the thumb, or click the track to jump
+  let drag = null;
+  thumb.addEventListener('pointerdown', (e) => {
+    e.preventDefault(); e.stopPropagation();
+    drag = { y: e.clientY, s: lenis ? lenis.animatedScroll : window.scrollY };
+    bar.classList.add('is-drag'); thumb.setPointerCapture(e.pointerId);
+  });
+  thumb.addEventListener('pointermove', (e) => {
+    if (!drag) return;
+    const to = drag.s + ((e.clientY - drag.y) / Math.max(1, h - th)) * max;
+    lenis ? lenis.scrollTo(to, { immediate: true, force: true }) : window.scrollTo(0, to);
+  });
+  const end = () => { drag = null; bar.classList.remove('is-drag'); };
+  thumb.addEventListener('pointerup', end); thumb.addEventListener('pointercancel', end);
+  bar.addEventListener('pointerdown', (e) => {
+    if (e.target === thumb) return;
+    const to = ((e.clientY - th / 2) / Math.max(1, h - th)) * max;
+    lenis ? lenis.scrollTo(to, { duration: 1.2, force: true }) : window.scrollTo({ top: to, behavior: 'smooth' });
+  });
+}

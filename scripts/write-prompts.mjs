@@ -1,8 +1,36 @@
 // Writes docs/image-prompts.md from site/src/data/photos.js.   npm run prompts
-import { writeFileSync } from 'node:fs';
+import { writeFileSync, readFileSync, readdirSync, statSync } from 'node:fs';
+import { join } from 'node:path';
 import { numbered, batchRanges } from '../site/src/data/photos.js';
 
 const photos = numbered();
+
+// Photos shown again with {{reuse:key}} (marquee pills, the Recent work wall, a headline pill)
+// get those extra crops added, so every prompt lists every place its picture appears.
+const root = new URL('../site/', import.meta.url).pathname;
+const reuse = {};
+(function walk(d) {
+  for (const n of readdirSync(d)) {
+    if (n.startsWith('_') || n === 'src') continue;
+    const f = join(d, n);
+    if (statSync(f).isDirectory()) { walk(f); continue; }
+    if (n !== 'index.html') continue;
+    const html = readFileSync(f, 'utf8');
+    const page = f.replace(root, '').replace(/\/?index\.html$/, '') || 'home';
+    for (const m of html.matchAll(/<span class="(mq__pill|inline-pill|wgal__img)"[^>]*>\s*<img src="\{\{reuse:([\w-]+)\}\}"/g)) {
+      const [, kind, key] = m;
+      let crop;
+      if (kind === 'mq__pill') crop = `marquee photo pill on ${page}, about 2:1, keeps the middle half of the height`;
+      else if (kind === 'inline-pill') crop = `headline pill 3:2 centre crop on ${page}`;
+      else {
+        const r = html.slice(m.index - 200, m.index).match(/--r:([\d.]+ \/ [\d.]+)/);
+        crop = `Recent work wall tile on ${page}, cropped to ${r ? r[1].replace(' / ', ':') : 'its frame'}`;
+      }
+      (reuse[key] ||= new Set()).add(crop);
+    }
+  }
+})(root);
+for (const p of photos) if (reuse[p.key]) p.crops = [...p.crops, ...reuse[p.key]];
 const batches = batchRanges();
 const people = photos.filter((p) => p.people);
 const pills = photos.filter((p) => p.crops.some((c) => c.includes('pill')));
@@ -32,7 +60,7 @@ The site crops most photos more than once, so keep the subject inside the middle
 - Full-screen headers are cropped to a tall phone shape on mobile, keeping about the middle 30% of the width.
 - 3:2 images become 4:5 on phones, keeping the middle 53% of the width.
 - The four room panels on the home page collapse to thin 1:4 slivers, keeping about the middle 30%.
-- Two photos (${pills.map((p) => p.n).join(' and ')}) also sit inside the home page headline as small rounded pills, a 3:2 centre crop about one line of text high. These need one bold, simple subject in the middle band, and no people.
+- Photos ${pills.map((p) => p.n).join(', ')} also appear as small rounded pills, inside the home headline or in the moving marquee bands, cropped to a short wide strip from the middle of the frame. These need one bold, simple subject in the middle band, and no people.\n- The album covers also float on the Recent work wall, each cropped to a different shape (tall, wide or square), so keep the subject well inside the centre.\n- Photo ${photos.find((p) => p.key === 'home-works-bg').n} is the tall background of that wall. It is shown as a coarse two-tone dither, so strong light and dark shapes matter more than fine detail.
 
 ## People
 
