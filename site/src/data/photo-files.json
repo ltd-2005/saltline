@@ -1,0 +1,533 @@
+{
+ "1-fog-rolling-past-the-old-brick-mill-at-blue-hour": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#353c45"
+ },
+ "2-morning-fog-on-wood-street-with-someone-carrying-coffee": {
+  "w": 1600,
+  "h": 686,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#343a43"
+ },
+ "3-the-live-room-under-amber-haze": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#514032"
+ },
+ "4-microphones-waiting-in-the-live-room": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "tint": "#524134"
+ },
+ "5-an-upright-piano-and-a-tangle-of-patch-cables": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "tint": "#534235"
+ },
+ "6-a-drummer-warming-up-in-the-live-room": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#524134"
+ },
+ "7-the-synth-corner-after-a-long-session": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "tint": "#524134"
+ },
+ "8-a-reel-of-tape-on-an-old-machine": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#514033"
+ },
+ "9-the-long-console-in-the-mix-room": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "tint": "#36393d"
+ },
+ "10-fader-caps-in-a-row-one-pushed-up": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "tint": "#36383d"
+ },
+ "11-speakers-hanging-from-the-mix-room-ceiling": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "tint": "#34373b"
+ },
+ "12-room-b-at-four-in-the-afternoon": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#33363a"
+ },
+ "13-channel-strips-in-cold-window-light": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#323539"
+ },
+ "14-daylight-falling-down-the-tall-mix-room-window": {
+  "w": 900,
+  "h": 1600,
+  "widths": [
+   480,
+   900
+  ],
+  "tint": "#323539"
+ },
+ "15-hands-riding-a-fader-during-a-mix": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "tint": "#33363a"
+ },
+ "16-session-notes-on-the-console-bridge": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#373a3e"
+ },
+ "17-two-engineers-at-the-console-seen-from-behind": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#323539"
+ },
+ "18-the-calm-of-the-mastering-suite": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "tint": "#8d877b"
+ },
+ "19-a-stepped-knob-on-a-mastering-eq": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "tint": "#8d867a"
+ },
+ "20-room-c-with-the-blinds-half-open": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#8d877b"
+ },
+ "21-the-vinyl-cutting-lathe-mid-cut": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#8e887c"
+ },
+ "22-one-monitor-at-dusk": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "tint": "#8c867a"
+ },
+ "23-the-vocal-booth-door-ajar-at-night": {
+  "w": 1200,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200
+  ],
+  "tint": "#3b3635"
+ },
+ "24-a-condenser-mic-in-the-booth": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "tint": "#3d3736"
+ },
+ "25-a-waveform-glowing-on-a-screen-in-the-dark": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "tint": "#3c3736"
+ },
+ "26-the-annex-corridor-between-booths": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#3c3735"
+ },
+ "27-a-singer-in-headphones-from-behind": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "tint": "#3c3735"
+ },
+ "28-light-through-a-pop-filter": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#3c3735"
+ },
+ "29-an-editor-working-late-seen-from-behind": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#3d3736"
+ },
+ "30-a-box-of-old-cassettes-waiting-for-restoration": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#413b3a"
+ },
+ "31-inside-the-microphone-locker": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#433d37"
+ },
+ "32-patch-bay-and-outboard-rack": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "tint": "#453f38"
+ },
+ "33-the-tech-bench-mid-repair": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#48423b"
+ },
+ "34-the-mill-kitchen-in-late-sun": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#836d50"
+ },
+ "35-a-break-on-the-lounge-sofa": {
+  "w": 1600,
+  "h": 686,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#816b4e"
+ },
+ "36-test-pressings-on-the-kitchen-table": {
+  "w": 1600,
+  "h": 900,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#7f6a4d"
+ },
+ "37-tracking-guitar-by-the-big-window": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "tint": "#826c4f"
+ },
+ "38-the-empty-spice-mill-floor-in-2011": {
+  "w": 1600,
+  "h": 1067,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#736657"
+ },
+ "39-the-first-garage-setup-in-emeryville": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#746859"
+ },
+ "40-scaffolding-in-the-live-room-2012": {
+  "w": 1280,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1280
+  ],
+  "tint": "#726557"
+ },
+ "41-bay-water-at-night-under-a-single-pier-light": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#252526"
+ },
+ "42-a-ferry-deck-rail-in-the-dark": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#252526"
+ },
+ "43-a-neon-sign-blurred-through-a-wet-window": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#252526"
+ },
+ "44-freeway-light-trails-under-an-overpass": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#262627"
+ },
+ "45-a-weed-growing-from-a-crack-in-a-lit-car-park": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#262627"
+ },
+ "46-lake-water-and-a-stone-wall-in-flat-light": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#999a95"
+ },
+ "47-a-bridge-tower-disappearing-into-fog": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#9c9d97"
+ },
+ "48-rusted-shipping-cranes-against-a-pale-sky": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#989994"
+ },
+ "49-a-headland-path-in-bright-sea-haze": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#989994"
+ },
+ "50-salt-pond-colours-seen-from-above": {
+  "w": 1600,
+  "h": 1600,
+  "widths": [
+   480,
+   800,
+   1200,
+   1600
+  ],
+  "tint": "#9a9b95"
+ }
+}

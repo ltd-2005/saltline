@@ -48,8 +48,9 @@ Every push to `main` builds the site and publishes `dist/` to the `gh-pages` bra
 
 Every photo is defined once in `site/src/data/photos.js`, grouped into generation batches. Numbers are never typed by hand: they come from batch order, so renumbering is one change in that file. Pages refer to a photo by key, `{{photo:home-hero}}` for its path and `{{alt:home-hero}}` for its caption, and Vite fills them in at build time.
 
-- `npm run check` confirms each of the 50 photos is used in exactly one slot and has exactly one file in `public/images/`.
+- `npm run check` confirms each of the 50 photos is used in exactly one slot and has exactly one original in `photos/` (web copies in `public/images/` are built from those by `npm run photos`).
 - `npm run placeholders` redraws the 50 placeholder JPGs (each shows its number, caption and shape).
+- `npm run photos` builds the web copies: AVIF and WebP at several widths into `public/images/`, each encoded at the lowest quality that still scores SSIM 0.96 against the original, plus `site/src/data/photo-files.json` (sizes and a tint colour). Pages get `<picture>` tags from it at build time.
 - `npm run prompts` rewrites `docs/image-prompts.md`, one prompt per photo, grouped by batch.
 
 File names start with the photo's number, then a slug of its caption, for example `1-fog-rolling-past-the-old-brick-mill-at-blue-hour.jpg`. To bring in finished photos:
@@ -109,3 +110,10 @@ public/               images, fonts, favicon
 scripts/              photo check, placeholders, prompts, import
 docs/image-prompts.md generated prompts for the 50 photos
 ```
+
+## Speed
+
+- Photos load first-screen-first (`site/src/js/warm.js`): every lazy photo is written "held" (no `src`), the ones on screen start at high priority, the rest follow within two screens and then nearest-first. Slow links load 1x first and sharpen to 2x afterwards.
+- `public/sw.js` keeps photos and models in a cache between visits (GitHub Pages only caches for ten minutes). It never touches HTML, CSS or JS. Bump `CACHE` in it if you replace a photo under the same name.
+- three.js ships as its own file and starts loading at low priority on pages with ASCII objects, so the loader and scroll start sooner.
+- Measuring (needs Playwright): `node scripts/perf/serve.mjs dist 8081`, then `node scripts/perf/slow.mjs 8081` (2 Mbps, 150 ms), `node scripts/perf/blank.mjs 8081 5` (photos still blank during a fast scroll) and `node scripts/perf/frames.mjs 8081` (slow frames at 4x CPU). `?skip=initAscii,sw` turns parts off; `?slow` forces the slow-link path.

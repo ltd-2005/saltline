@@ -2,6 +2,7 @@ import * as THREE from 'three';
 import { buildModel } from './models.js';
 import { pointer } from '../pointer.js';
 import { sound } from '../sound/engine.js';
+import { lowPower } from '../perf.js';
 
 /*
  * Renders a three.js object as text: each screen cell samples a tiny render
@@ -132,7 +133,7 @@ export class AsciiObject {
     this.el.appendChild(canvas);
     this.renderer = new THREE.WebGLRenderer({ canvas, alpha: true, antialias: false, powerPreference: 'high-performance' });
     this.renderer.setClearColor(0x000000, 0);
-    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 1.5));
+    this.renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, lowPower ? 1.25 : 1.5));
 
     this.scene = new THREE.Scene();
     this.scene.fog = new THREE.Fog(0x000000, 5, 10); // depth cue: far surfaces print lighter glyphs
@@ -255,7 +256,7 @@ export class AsciiObject {
   }
 
   render(force) {
-    if (!this.ready || !this.visible) return;
+    if (!this.ready || !this.visible || document.hidden) return;
     const now = performance.now();
     // glyphs step anyway, so 30 fps reads the same as 60 and halves the cost
     if (!force && !this.drag && now - (this.lastDraw || 0) < 30) return;

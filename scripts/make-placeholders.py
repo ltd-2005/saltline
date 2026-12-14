@@ -1,4 +1,4 @@
-"""Draw one neutral placeholder JPG per photo slot into public/images/.
+"""Draw one neutral placeholder JPG per photo slot into photos/ (then run npm run photos).
 
 Each placeholder is the slot's real aspect ratio and shows its number, caption
 and ratio, so the layout can be judged before the real photos arrive.
@@ -8,7 +8,7 @@ import json, os, glob
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, 'public', 'images')
+OUT = os.path.join(ROOT, 'photos')
 DATA = json.load(open(os.path.join(ROOT, 'scripts', '.photos.json')))
 
 TINTS = {  # one muted tone per batch so related photos read as a set
@@ -66,4 +66,4 @@ for p in DATA['photos']:
         y += int(small.size * 1.4)
     img.save(os.path.join(OUT, p['file']), 'JPEG', quality=72, optimize=True, progressive=True)
 
-print(f"Made {len(DATA['photos'])} placeholders in public/images/")
+print(f"Made {len(DATA['photos'])} placeholders in photos/")

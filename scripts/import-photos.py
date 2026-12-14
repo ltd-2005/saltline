@@ -6,8 +6,9 @@ Matches every image in the folder to a slot by its leading number
 ("12-anything.png") or, if it has none, by its slug ("room-b-at-four-in-the-afternoon.jpg").
 The leading number is ignored when matching by slug, so both naming styles work.
 Each photo is centre-cropped to its slot's aspect ratio, resized to at most
-2400 px on the long side and saved as public/images/<number>-<slug>.jpg,
-replacing the placeholder.  --trim removes a plain border first (a safety net
+2400 px on the long side and saved as photos/<number>-<slug>.jpg,
+replacing the placeholder. Then the web copies (AVIF + WebP at several widths)
+are rebuilt for the imported slots with scripts/make-photos.py.  --trim removes a plain border first (a safety net
 for generators that add one).  Run `npm run placeholders` first if you haven't.
 """
 import json, os, re, subprocess, sys
@@ -16,7 +17,7 @@ from PIL import Image, ImageChops
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 subprocess.run(['node', os.path.join(ROOT, 'scripts', 'photos-manifest.mjs')], check=True, stdout=subprocess.DEVNULL)
 DATA = json.load(open(os.path.join(ROOT, 'scripts', '.photos.json')))
-OUT = os.path.join(ROOT, 'public', 'images')
+OUT = os.path.join(ROOT, 'photos')
 
 def slug_of(name):
     return re.sub(r'^\d+[-_ ]*', '', os.path.splitext(name)[0]).lower()
@@ -64,6 +65,8 @@ def main():
         done.add(p['n'])
         print(f'  ✓ {name} → {p["file"]} ({img.width}×{img.height})')
     missing = [str(n) for n in by_n if n not in done]
+    if done and '--dry-run' not in sys.argv:
+        subprocess.run([sys.executable, os.path.join(ROOT, 'scripts', 'make-photos.py'), *map(str, sorted(done))], check=True)
     print(f'\n{len(done)} imported. Still placeholders: {", ".join(missing) or "none"}')
 
 main()

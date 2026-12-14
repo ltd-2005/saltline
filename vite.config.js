@@ -47,6 +47,29 @@ function saltlineHtml() {
         if (!p) throw new Error(`Unknown photo key "${key}" in ${ctx.path}`);
         return p;
       };
+      const files = JSON.parse(readFileSync(resolve(root, 'src/data/photo-files.json'), 'utf8'));
+      // every <img src="{{photo:key}}"> becomes a <picture>: AVIF first, WebP fallback, several widths.
+      // Lazy photos are written "held" (data-hold-srcset, no src) so the browser can't start them on
+      // its own; src/js/warm.js measures each frame, sets sizes and releases them, first screen first.
+      out = out.replace(/<img\b([^>]*?)\ssrc="\{\{(?:photo|reuse):([\w-]+)\}\}"([^>]*?)\s*\/?>/g, (_, a, key, b) => {
+        const base = get(key).file.replace(/\.\w+$/, '');
+        const f = files[base];
+        if (!f) throw new Error(`No web copies for ${base}: run npm run photos`);
+        let attrs = (a + b).trim();
+        const lazy = /loading="lazy"/.test(attrs);
+        const set = (ext) => f.widths.map((w) => `/images/${base}-${w}.${ext} ${w}w`).join(', ');
+        const fallback = `/images/${base}-${f.widths.find((w) => w >= 800) || f.widths.at(-1)}.webp`;
+        const box = `width="${f.w}" height="${f.h}" decoding="async" style="background-color:${f.tint}"`;
+        if (lazy) {
+          return `<picture><source type="image/avif" data-hold-srcset="${set('avif')}" /><img ${attrs} data-hold-srcset="${set('webp')}" data-src="${fallback}" ${box} /></picture>`;
+        }
+        // eager photos here are full-screen heroes (object-fit: cover), so on a tall screen they are
+        // shown wider than the window: width = height × ratio. Phones get at most the 1600 file.
+        const r = f.w / f.h;
+        const sizes = `(min-aspect-ratio: ${f.w}/${f.h}) 100vw, ${Math.round(r * 100)}vh`;
+        const phone = (ext) => f.widths.filter((w) => w <= 1600).slice(-2).map((w, i, l) => `/images/${base}-${w}.${ext} ${l.length > 1 ? i + 1 : 1}x`).join(', ');
+        return `<picture><source type="image/avif" media="(max-width: 600px)" srcset="${phone('avif')}" /><source type="image/webp" media="(max-width: 600px)" srcset="${phone('webp')}" /><source type="image/avif" srcset="${set('avif')}" sizes="${sizes}" /><img ${attrs} src="${fallback}" srcset="${set('webp')}" sizes="${sizes}" ${box} /></picture>`;
+      });
       out = out
         .replace(/\{\{(?:photo|reuse):([\w-]+)\}\}/g, (_, k) => `/images/${get(k).file}`)
         .replace(/\{\{alt:([\w-]+)\}\}/g, (_, k) => get(k).caption.replace(/"/g, '&quot;'))
@@ -55,7 +78,7 @@ function saltlineHtml() {
       return out;
     } },
     handleHotUpdate({ file, server }) {
-      if (file.includes('_partials') || file.endsWith('photos.js')) server.ws.send({ type: 'full-reload' });
+      if (file.includes('_partials') || file.endsWith('photos.js') || file.endsWith('photo-files.json')) server.ws.send({ type: 'full-reload' });
     },
   };
 }
@@ -70,7 +93,7 @@ export default defineConfig(({ command }) => {
   root,
   publicDir: resolve(import.meta.dirname, 'public'),
   appType: 'mpa',
-  plugins: [saltlineHtml(), basePaths(base)],
+  plugins: [saltlineHtml(), preloadAscii(base), basePaths(base)],
   build: {
     outDir: resolve(import.meta.dirname, 'dist'),
     emptyOutDir: true,
@@ -92,9 +115,29 @@ function basePaths(base) {
         let out = html.replace(/content="[^"]*\/og\.jpg"/, `content="${SITE_URL}og.jpg"`);
         if (base === '/') return out;
         const b = base.replace(/\/$/, '');
-        return out.replace(/(\s(?:href|src))="\/(?!\/)/g, (m, attr, i) => {
+        out = out.replace(/(\s(?:srcset|data-hold-srcset))="([^"]*)"/g, (m, attr, list) =>
+          `${attr}="${list.replace(/(^|,\s*)\/(?!\/)/g, `$1${b}/`)}"`);
+        return out.replace(/(\s(?:href|src|data-src))="\/(?!\/)/g, (m, attr, i) => {
           return `${attr}="${b}/`;
-        }).replace(new RegExp(`(href|src)="${b}${b}/`, 'g'), `$1="${b}/`);
+        }).replace(new RegExp(`(href|src|data-src)="${b}${b}/`, 'g'), `$1="${b}/`);
+      },
+    },
+  };
+}
+
+// Pages with ASCII objects start fetching the three.js chunk at low priority straight away,
+// so it arrives alongside the main script instead of after it.
+function preloadAscii(base) {
+  return {
+    name: 'saltline-preload-ascii',
+    apply: 'build',
+    transformIndexHtml: {
+      order: 'post',
+      handler(html, ctx) {
+        if (!ctx.bundle || !/data-ascii=/.test(html)) return html;
+        const chunk = Object.values(ctx.bundle).find((c) => c.type === 'chunk' && c.name === 'ascii');
+        if (!chunk) return html;
+        return html.replace('</head>', `  <link rel="modulepreload" fetchpriority="low" crossorigin href="${base}${chunk.fileName}">\n</head>`);
       },
     },
   };
