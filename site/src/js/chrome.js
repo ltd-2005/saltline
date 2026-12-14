@@ -20,17 +20,26 @@ export function initLoader(onEnter) {
   }
   lenis?.stop();
   const cells = [...el.querySelectorAll('.loader__meter i')];
-  const imgs = [...document.querySelectorAll('img')].slice(0, 6);
+  // Only wait on images the browser will actually fetch now: eager ones near the top.
+  // Lazy images sit under the loader and never load while it covers the page.
+  const imgs = [...document.querySelectorAll('img')]
+    .filter((im) => im.loading !== 'lazy' && im.getBoundingClientRect().top < innerHeight * 1.5)
+    .slice(0, 4);
   let loaded = 0;
   const total = imgs.length + 1;
   const bump = () => { loaded++; };
   imgs.forEach((im) => (im.complete ? bump() : (im.addEventListener('load', bump, { once: true }), im.addEventListener('error', bump, { once: true }))));
-  document.fonts.ready.then(bump);
+  // fonts.ready can take long on slow links: never wait more than 2.5 s for it
+  Promise.race([document.fonts?.ready ?? Promise.resolve(), new Promise((r) => setTimeout(r, 2500))]).then(bump, bump);
   const start = performance.now();
+  const LIMIT = 4000; // hard cap: the site always opens within 4 s
   let shown = 0;
+  let done = false;
   const tick = () => {
-    const real = loaded / total;
-    const timed = Math.min(1, (performance.now() - start) / 1600);
+    if (done) return;
+    const elapsed = performance.now() - start;
+    const real = elapsed > LIMIT ? 1 : loaded / total;
+    const timed = Math.min(1, elapsed / 1600);
     const p = Math.min(real, timed);
     const target = Math.round(p * cells.length);
     while (shown < target) {
@@ -41,8 +50,23 @@ export function initLoader(onEnter) {
       shown++;
     }
     if (shown < cells.length) requestAnimationFrame(tick);
-    else ready();
+    else finish();
   };
+  // a timer backs up rAF, which browsers pause in background tabs
+  const backup = setTimeout(() => { if (!done) { cells.forEach((c) => c.classList.add('on')); shown = cells.length; finish(); } }, LIMIT + 800);
+  function finish() {
+    if (done) return;
+    done = true;
+    clearTimeout(backup);
+    try { ready(); } catch (err) { console.error(err); bail(); }
+  }
+  // last resort: drop the loader and show the page
+  function bail() {
+    sessionStorage.setItem('fl-entered', '1');
+    el.remove();
+    lenis?.start();
+    try { onEnter(true); } catch (err) { console.error(err); }
+  }
   requestAnimationFrame(tick);
 
   function ready() {
@@ -50,9 +74,18 @@ export function initLoader(onEnter) {
     // idle "VU" movement while waiting for a choice
     const vu = gsap.to(cells, { scaleY: () => 0.25 + Math.random() * 0.75, duration: 0.18, ease: 'none', repeat: -1, repeatRefresh: true, stagger: { each: 0.02, from: 'random' } });
     gsap.fromTo(el.querySelector('.loader__enter'), { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.9, ease: 'expo.out' });
+    let going = false;
     const go = async (withSound) => {
+      if (going) return;
+      going = true;
       vu.kill();
-      if (withSound) { await sound.setEnabled(true); sound.ui.land(); } else sound.setEnabled(false);
+      // audio must never block entry: give it at most 600 ms
+      try {
+        if (withSound) {
+          await Promise.race([sound.setEnabled(true), new Promise((r) => setTimeout(r, 600))]);
+          sound.ui.land();
+        } else sound.setEnabled(false);
+      } catch (err) { console.error(err); }
       sessionStorage.setItem('fl-entered', '1');
       el.classList.remove('is-ready');
       const tl = gsap.timeline({ onComplete: () => { el.remove(); lenis?.start(); } });
@@ -62,6 +95,8 @@ export function initLoader(onEnter) {
         .to(el.querySelectorAll('.loader__side, .loader__hint'), { opacity: 0, duration: 0.4 }, 0.3)
         .to(el, { clipPath: 'inset(0 0 100% 0)', duration: 1.1, ease: 'expo.inOut' }, 0.55)
         .add(() => onEnter(true), 0.95);
+      // if the exit animation is ever interrupted, still open the page
+      setTimeout(() => { if (el.isConnected) { el.remove(); lenis?.start(); } }, 3500);
     };
     el.querySelectorAll('[data-enter]').forEach((b) => b.addEventListener('click', () => go(b.dataset.enter === 'sound'), { once: true }));
     window.addEventListener('keydown', function k(e) { if (e.key === 'Enter') { window.removeEventListener('keydown', k); go(true); } });
