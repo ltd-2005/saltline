@@ -24,7 +24,7 @@ OUT = os.path.join(ROOT, 'public', 'images')
 MANIFEST = os.path.join(ROOT, 'site', 'src', 'data', 'photo-files.json')
 WIDTHS = [480, 800, 1200, 1600, 2400]          # the largest is never wider than the original
 QUALITY = {'avif': range(50, 91, 4), 'webp': range(72, 96, 3)}
-TARGET = 0.96
+TARGET = 0.97   # Đạt asked for high quality; 0.97 keeps fine grain intact
 
 def box(a, k=8):
     c = np.cumsum(np.cumsum(np.pad(a, ((1, 0), (1, 0))), 0), 1)

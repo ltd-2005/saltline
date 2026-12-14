@@ -61,7 +61,7 @@ def main():
         img = fit(img, p['ratio'])
         dest = os.path.join(OUT, p['file'])
         if '--dry-run' not in sys.argv:
-            img.save(dest, 'JPEG', quality=84, optimize=True, progressive=True)
+            img.save(dest, 'JPEG', quality=95, subsampling=0, optimize=True, progressive=True)
         done.add(p['n'])
         print(f'  ✓ {name} → {p["file"]} ({img.width}×{img.height})')
     missing = [str(n) for n in by_n if n not in done]
