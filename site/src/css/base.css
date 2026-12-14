@@ -1,9 +1,8 @@
 /* ───────────────────────── Tokens ───────────────────────── */
 :root {
-  /* soft paper texture: slow mottling plus fine fibres (shared by body and the stacking sections) */
-  --tex:
-    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='700' height='700'><filter id='m'><feTurbulence type='fractalNoise' baseFrequency='0.006' numOctaves='3' seed='7' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.05  0 0 0 0 0.05  0 0 0 0 0.04  0 0 0 0.065 0'/></filter><rect width='100%' height='100%' filter='url(%23m)'/></svg>"),
-    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240'><filter id='f'><feTurbulence type='fractalNoise' baseFrequency='0.75 0.18' numOctaves='2' seed='3' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.05  0 0 0 0 0.05  0 0 0 0 0.04  0 0 0 0.07 0'/></filter><rect width='100%' height='100%' filter='url(%23f)'/></svg>");
+  /* paper texture: slow mottling plus fine fibres, baked once from SVG noise (feTurbulence is costly to repaint) */
+  --tex: url('../assets/paper-0.png'), url('../assets/paper-1.png');
+  --tex-size: 700px 700px, 240px 240px;
   --ink: #0c0c0b;
   --paper: #f3f2ee;
   --white: #ffffff;
@@ -61,9 +60,9 @@ body {
   line-height: 1.35;
   color: var(--fg);
   background-color: var(--bg);
-  /* soft paper texture: slow mottling plus fine fibres, under the moving grain */
+  /* soft paper texture; it scrolls with the page (a fixed background repaints on every scroll frame) */
   background-image: var(--tex);
-  background-attachment: fixed;
+  background-size: var(--tex-size);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   font-synthesis: none;
@@ -124,22 +123,21 @@ html.js section.dark, html.js div.dark.section { background: transparent; }
 .section--huge { padding-block: 30vh; }
 .rule { height: 1px; background: currentColor; opacity: 0.16; }
 .ratio { position: relative; overflow: hidden; background: var(--ink-08); }
-.ratio > img, .ratio > canvas { position: absolute; inset: 0; }
+.ratio > img, .ratio > picture > img, .ratio > canvas { position: absolute; inset: 0; }
+/* <picture> adds no box, so every img rule and layout reads as if the img stood alone */
+picture { display: contents; }
+/* photos fade in once they have loaded (src/js/warm.js adds .is-in), never pop */
+picture > img[loading].is-in { animation: img-in 0.45s ease-out backwards; }
+@keyframes img-in { from { opacity: 0; } }
 .no-js [data-reveal] { opacity: 1 !important; }
 
-/* Film grain over everything: a soft filter used once, globally */
+/* Film grain over everything: baked once to a PNG (black with per-pixel alpha, the same look as the
+   old SVG noise multiplied at 8.5%), static, and with no blend mode, so it costs no repaint or blend pass */
 .grain {
-  position: fixed; inset: -50%; z-index: 90; pointer-events: none;
-  opacity: 0.085; mix-blend-mode: multiply;
-  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
-  animation: grain 0.9s steps(4) infinite;
-}
-@keyframes grain {
-  0% { transform: translate(0, 0); } 25% { transform: translate(-4%, 3%); }
-  50% { transform: translate(3%, -5%); } 75% { transform: translate(-2%, -2%); } 100% { transform: translate(0, 0); }
+  position: fixed; inset: 0; z-index: 90; pointer-events: none;
+  background: url('../assets/grain.png') 0 0 / 160px 160px;
 }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
-  .grain { display: none; }
 }

@@ -1,3 +1,4 @@
+import { fetchNow } from './warm.js';
 import { grid } from './grid.js';
 import { gsap, ScrollTrigger, SplitText, reduced, touch, scroll } from './core.js';
 import { pointer } from './pointer.js';
@@ -207,8 +208,11 @@ export function makeMarquee(el) {
   const speed = +(el.dataset.speed || 60) * (el.dataset.dir === 'right' ? -1 : 1);
   let x = 0;
   const unitW = w0;
+  // only runs while the marquee is on screen
+  let seen = false;
+  new IntersectionObserver(([e]) => { seen = e.isIntersecting; }, { rootMargin: '10% 0px' }).observe(el);
   const tick = (t, dt) => {
-    if (el.dataset.paused) return;
+    if (el.dataset.paused || !seen) return;
     const boost = 1 + Math.min(4, Math.abs(scroll.v) * 0.08);
     x -= (speed * boost * (dt || 16)) / 1000 * (scroll.dir < 0 && el.dataset.follow ? -1 : 1);
     if (x <= -unitW) x += unitW;
@@ -280,11 +284,12 @@ function initRows() {
     box.className = 'preview'; box.setAttribute('aria-hidden', 'true');
     document.body.appendChild(box);
     const rows = q('.row', list);
-    const imgs = rows.map((r) => { const im = r.querySelector('.row__img img'); if (im) { box.appendChild(im); im.loading = 'eager'; } return im; });
-    let x = 0, y = 0, on = false;
+    const imgs = rows.map((r) => { const im = r.querySelector('.row__img img'); if (im) { box.appendChild(im.closest('picture') || im); fetchNow(im); } return im; });
+    let x = 0, y = 0, on = false, bh = 0;
+    new ResizeObserver(() => { bh = box.offsetHeight; }).observe(box); // cached: reading it per frame forced a layout
     const tick = () => {
       if (!on && !box.classList.contains('is-on')) return;
-      const tx = pointer.x + 30, ty = pointer.y - box.offsetHeight / 2;
+      const tx = pointer.x + 30, ty = pointer.y - bh / 2;
       const dx = tx - x;
       x += dx * 0.14; y += (ty - y) * 0.14;
       box.style.transform = `translate3d(${x}px, ${y}px, 0)`;
@@ -292,7 +297,7 @@ function initRows() {
     gsap.ticker.add(tick);
     rows.forEach((r, i) => {
       r.addEventListener('pointerenter', () => {
-        if (!on) { x = pointer.x + 30; y = pointer.y - box.offsetHeight / 2; }
+        if (!on) { x = pointer.x + 30; y = pointer.y - bh / 2; }
         on = true; box.classList.add('is-on');
         imgs.forEach((im, j) => im && im.classList.toggle('is-on', j === i));
       });

@@ -4,6 +4,8 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { SplitText } from 'gsap/SplitText';
 
 gsap.registerPlugin(ScrollTrigger, SplitText);
+ScrollTrigger.config({ ignoreMobileResize: true }); // the phone URL bar showing or hiding must not refresh and jump
+gsap.config({ force3D: true });
 
 export { gsap, ScrollTrigger, SplitText };
 

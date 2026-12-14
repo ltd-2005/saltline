@@ -26,10 +26,10 @@ for (const f of pages) {
 for (const [k, u] of Object.entries(uses)) {
   if (u.length !== 1) { console.log(`✗ ${k} is used ${u.length} times ${u.join(', ')}`); problems++; }
 }
-const files = readdirSync(new URL('../public/images/', import.meta.url)).filter((f) => /\.(jpe?g|png|webp|avif)$/i.test(f));
+const files = readdirSync(new URL('../photos/', import.meta.url)).filter((f) => /\.(jpe?g|png|webp|avif)$/i.test(f));
 const expected = new Set(photos.map((p) => p.file));
-for (const f of files) if (!expected.has(f)) { console.log(`✗ extra file public/images/${f}`); problems++; }
-for (const p of photos) if (!files.includes(p.file)) { console.log(`✗ missing file public/images/${p.file}`); problems++; }
+for (const f of files) if (!expected.has(f)) { console.log(`✗ extra file photos/${f}`); problems++; }
+for (const p of photos) if (!files.includes(p.file)) { console.log(`✗ missing file photos/${p.file}`); problems++; }
 const slots = Object.values(uses).reduce((a, u) => a + u.length, 0);
-console.log(`${photos.length} photos · ${slots} slots on ${pages.length} pages · ${files.length} files in public/images`);
+console.log(`${photos.length} photos · ${slots} slots on ${pages.length} pages · ${files.length} originals in photos/`);
 if (problems) { console.log(`${problems} problem(s)`); process.exit(1); } else console.log('✓ every photo has exactly one slot and one file');

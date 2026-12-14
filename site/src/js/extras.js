@@ -1,3 +1,4 @@
+import { fetchNow } from './warm.js';
 import { gsap, ScrollTrigger, SplitText, reduced, touch, scroll, lenis } from './core.js';
 import { pointer } from './pointer.js';
 import { sound } from './sound/engine.js';
@@ -83,7 +84,7 @@ export function initDither() {
     const c = document.createElement('canvas');
     c.className = 'dither-veil'; c.setAttribute('aria-hidden', 'true');
     el.appendChild(c);
-    img.loading = 'eager';
+    fetchNow(img);
     const draw = () => {
       const r = el.getBoundingClientRect();
       const w = Math.max(40, Math.round(r.width / 4)), h = Math.max(40, Math.round(r.height / 4));
@@ -156,7 +157,8 @@ export function initCursorParallax() {
     const tx = pointer.active ? pointer.nx : 0, ty = pointer.active ? pointer.ny : 0;
     for (const o of els) {
       o.x += (tx * o.d - o.x) * 0.06; o.y += (ty * o.d - o.y) * 0.06;
-      o.el.style.translate = `${o.x.toFixed(2)}px ${o.y.toFixed(2)}px`;
+      const v = `${o.x.toFixed(1)}px ${o.y.toFixed(1)}px`;
+      if (v !== o.v) { o.v = v; o.el.style.translate = v; }
     }
   });
 }
@@ -195,21 +197,30 @@ export function initKinetic() {
     t += (dt || 16) / 1000;
     const v = clamp(Math.abs(scroll.v) / 40, 0, 1);
     const lvl = sound.enabled ? sound.level() : 0;
-    for (const it of live) {
+    // read every rect first, then write: a read after a style write forces a layout per letter
+    const reads = live.map((it) => {
+      if (!it.inView || !pointer.active) return null;
+      const b = it.el.getBoundingClientRect();
+      if (!(pointer.x > b.left - 200 && pointer.x < b.right + 200 && pointer.y > b.top - 200 && pointer.y < b.bottom + 200)) return null;
+      return it.chars.map((o) => o.c.getBoundingClientRect());
+    });
+    for (let n = 0; n < live.length; n++) {
+      const it = live[n];
       if (!it.inView) continue;
-      let near = pointer.active;
-      if (near) { const b = it.el.getBoundingClientRect(); near = pointer.x > b.left - 200 && pointer.x < b.right + 200 && pointer.y > b.top - 200 && pointer.y < b.bottom + 200; }
+      const rects = reads[n];
+      const near = !!rects;
       for (let i = 0; i < it.chars.length; i++) {
         const o = it.chars[i];
         let target = 1 + v * 0.22 * (0.6 + 0.4 * Math.sin(t * 6 + i * 0.6)) + lvl * 0.18 * (0.5 + 0.5 * Math.sin(t * 9 + i));
         if (near) {
-          const r = o.c.getBoundingClientRect();
+          const r = rects[i];
           const dx = pointer.x - (r.left + r.width / 2), dy = pointer.y - (r.top + r.height / 2);
           const dist = Math.hypot(dx, dy * 1.4);
           target += 0.28 * Math.max(0, 1 - dist / 220);
         }
         o.s += (target - o.s) * 0.14;
-        o.c.style.transform = Math.abs(o.s - 1) < 0.002 ? '' : `scaleY(${o.s.toFixed(3)})`;
+        const tf = Math.abs(o.s - 1) < 0.002 ? '' : `scaleY(${o.s.toFixed(3)})`;
+        if (tf !== o.tf) { o.tf = tf; o.c.style.transform = tf; }   // skip writes that change nothing
       }
     }
   });

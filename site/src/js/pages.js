@@ -1,3 +1,4 @@
+import { lowPower } from './perf.js';
 import { gsap, ScrollTrigger, reduced } from './core.js';
 import { scramble } from './effects.js';
 import { sound } from './sound/engine.js';
@@ -53,9 +54,9 @@ function voices() {
     const old = items[i];
     i = (n + items.length) % items.length;
     const nu = items[i];
-    gsap.to(old, { opacity: 0, y: -30, filter: 'blur(8px)', duration: 0.6, ease: 'power3.in', onComplete: () => old.classList.remove('is-on') });
+    gsap.to(old, { opacity: 0, y: -30, ...(lowPower ? {} : { filter: 'blur(8px)' }), duration: 0.6, ease: 'power3.in', onComplete: () => old.classList.remove('is-on') });
     nu.classList.add('is-on');
-    gsap.fromTo(nu, { opacity: 0, y: 40, filter: 'blur(10px)' }, { opacity: 1, y: 0, filter: 'blur(0px)', duration: 1.1, ease: 'expo.out', delay: 0.4 });
+    gsap.fromTo(nu, { opacity: 0, y: 40, ...(lowPower ? {} : { filter: 'blur(10px)' }) }, { opacity: 1, y: 0, ...(lowPower ? {} : { filter: 'blur(0px)' }), duration: 1.1, ease: 'expo.out', delay: 0.4 });
     count.textContent = String(i + 1).padStart(2, '0');
     restart();
   };

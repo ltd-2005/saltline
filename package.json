@@ -8,7 +8,8 @@
     "preview": "vite preview",
     "check": "node scripts/check-photos.mjs",
     "prompts": "node scripts/write-prompts.mjs",
-    "placeholders": "node scripts/photos-manifest.mjs && python3 scripts/make-placeholders.py"
+    "placeholders": "node scripts/photos-manifest.mjs && python3 scripts/make-placeholders.py && python3 scripts/make-photos.py",
+    "photos": "python3 scripts/make-photos.py"
   },
   "dependencies": {
     "@fontsource-variable/hanken-grotesk": "^5.3.1",

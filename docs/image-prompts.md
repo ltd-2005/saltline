@@ -1,6 +1,6 @@
 # Saltline · image prompts
 
-50 photos, one per image slot on the site. Each prompt below makes one file. Save it under the exact file name given, in `public/images/`, replacing the placeholder of the same name.
+50 photos, one per image slot on the site. Each prompt below makes one file. Save it under the exact file name given (or drop all of them in one folder and run `python3 scripts/import-photos.py <folder>`), which puts it in `photos/` and builds the web copies.
 
 ## File names
 

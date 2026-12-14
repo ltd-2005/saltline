@@ -420,6 +420,7 @@ html.js .stack-item.stack-item {
   position: relative;
   background-color: var(--bg);
   background-image: var(--tex);
+  background-size: var(--tex-size);
   box-shadow: 0 -1px 0 color-mix(in srgb, var(--fg) 12%, transparent);
 }
 html.js .hero.stack-item.stack-item { box-shadow: none; }
