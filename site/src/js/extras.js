@@ -247,9 +247,36 @@ export function initGallery() {
     copies.push({ c, i, j });
   }
   let W = 0, H = 0;
+  // Tiles sit on a loose lattice, one per cell, nudged off-centre and in mixed sizes.
+  // The cell pitch is worked out from the window so that a window-sized view can never
+  // touch more than 3 × 2 cells (or 2 × 3 on tall screens): at most 6 tiles on screen,
+  // wherever the wall has been panned to.
+  const rnd = (n) => { const x = Math.sin(n * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
   const layout = () => {
-    W = set.offsetWidth; H = set.offsetHeight;
-    copies.forEach(({ c, i, j }) => { c.style.left = i * W + 'px'; c.style.top = j * H + 'px'; });
+    const vw = stage.clientWidth || innerWidth, vh = stage.clientHeight || innerHeight;
+    const tall = vh > vw * 1.1;
+    const across = tall ? 2 : 3, down = tall ? 3 : 2;          // most cells a view can touch
+    const setCols = tall ? 3 : 5, setRows = tall ? 5 : 3;      // 15 tiles per set
+    const wMax = vw * (tall ? 0.62 : 0.3);
+    const tileH = (w, r) => w / r;
+    const hMax = wMax / 0.75 + 32;                              // tallest shape is 3:4, plus its caption line
+    const jx = vw * 0.04, jy = vh * 0.05;
+    const sx = ((vw + wMax + 2 * jx) / across) * 1.02;
+    const sy = ((vh + hMax + 2 * jy) / down) * 1.02;
+    W = sx * setCols; H = sy * setRows;
+    set.style.width = W + 'px'; set.style.height = H + 'px';
+    copies.forEach(({ c, i, j }) => {
+      c.style.width = W + 'px'; c.style.height = H + 'px';
+      c.style.left = i * W + 'px'; c.style.top = j * H + 'px';
+      [...c.querySelectorAll('.wgal__tile')].forEach((t, k) => {
+        const [a, b] = (t.style.getPropertyValue('--r') || '1 / 1').split('/').map(Number);
+        const w = wMax * (0.8 + rnd(k) * 0.2);
+        const h = tileH(w, a / b);
+        const cx = (k % setCols) * sx + (sx - w) / 2 + (rnd(k + 40) * 2 - 1) * jx;
+        const cy = Math.floor(k / setCols) * sy + (sy - Math.min(h, hMax)) / 2 + (rnd(k + 80) * 2 - 1) * jy;
+        t.style.left = cx + 'px'; t.style.top = cy + 'px'; t.style.width = w + 'px';
+      });
+    });
   };
   layout();
   window.addEventListener('resize', layout);

@@ -28,6 +28,15 @@ export function initGrid() {
   let W = 0, H = 0, dpr = 1;
   let gx = -9999, gy = -9999, glow = 0, raf = 0, lastKey = '';
   const fg = () => getComputedStyle(document.body).color;
+  // the page colour arrives as color(srgb 0.95 0.94 0.93) from color-mix; let canvas normalise it to hex
+  const toRGB = (col) => {
+    const m = col.match(/color\(srgb ([\d.]+) ([\d.]+) ([\d.]+)/);
+    if (m) return m.slice(1, 4).map((v) => Math.round(+v * 255)).join(',');
+    ctx.fillStyle = '#0c0c0b'; ctx.fillStyle = col;
+    const v = ctx.fillStyle;
+    if (v[0] === '#') return [1, 3, 5].map((i) => parseInt(v.slice(i, i + 2), 16)).join(',');
+    return (v.match(/[\d.]+/g) || [12, 12, 11]).slice(0, 3).join(',');
+  };
 
   const lines = (x0, y0, x1, y1) => {
     const c = grid.cell;
@@ -46,13 +55,13 @@ export function initGrid() {
     ctx.clearRect(0, 0, cv.width, cv.height);
     ctx.lineWidth = 1;
     // base: barely there
-    ctx.globalAlpha = 0.05; ctx.strokeStyle = col;
+    ctx.globalAlpha = 0.05; ctx.strokeStyle = `rgb(${toRGB(col)})`;
     lines(0, 0, W, H);
     if (glow > 0.01) {
       // near the cursor: the cell under it fills faintly and the lines around it brighten, falling off softly
       const R = grid.cell * 2.6;
       const g = ctx.createRadialGradient(gx * dpr, gy * dpr, 0, gx * dpr, gy * dpr, R * dpr);
-      const rgb = col.match(/\d+/g)?.slice(0, 3).join(',') || '12,12,11';
+      const rgb = toRGB(col);
       g.addColorStop(0, `rgba(${rgb},${0.34 * glow})`);
       g.addColorStop(0.5, `rgba(${rgb},${0.12 * glow})`);
       g.addColorStop(1, `rgba(${rgb},0)`);

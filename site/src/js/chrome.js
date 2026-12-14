@@ -151,18 +151,23 @@ export function initCursor() {
   const c = document.querySelector('.cursor');
   if (!c) return;
   html.classList.add('has-cursor');
-  const dot = c.querySelector('.cursor__dot'), ring = c.querySelector('.cursor__ring'), label = c.querySelector('.cursor__label');
-  let rx = -100, ry = -100, sc = 1;
+  const b = c.querySelector('.cursor__b'), label = c.querySelector('.cursor__label');
+  const FULL = b.offsetWidth || 84; // drawn at the label size, scaled down for the other states
+  const size = { dot: 10, hover: 64, label: FULL };
+  let sc = size.dot / FULL;
   gsap.ticker.add(() => {
-    rx += (pointer.x - rx) * 0.18; ry += (pointer.y - ry) * 0.18;
-    sc += ((c.classList.contains('is-down') ? 0.85 : 1) - sc) * 0.25;
-    dot.style.transform = `translate3d(${pointer.x}px, ${pointer.y}px, 0)`;
-    // scale after the translate, around the ring's own centre, so it never drifts off the pointer
-    ring.style.transform = `translate3d(${rx}px, ${ry}px, 0) scale(${sc.toFixed(3)})`;
+    const want = c.classList.contains('is-label') ? size.label : c.classList.contains('is-hover') ? size.hover : size.dot;
+    const press = c.classList.contains('is-down') ? 0.82 : 1;
+    sc += ((want / FULL) * press - sc) * 0.2;
+    // always exactly on the pointer: translate to its centre, then scale about the element's own middle
+    b.style.transform = `translate3d(${pointer.x - FULL / 2}px, ${pointer.y - FULL / 2}px, 0) scale(${sc.toFixed(4)})`;
   });
   document.addEventListener('pointerover', (e) => {
-    const t = e.target.closest('a, button, [data-cursor], input, label, .row');
-    const lab = e.target.closest('[data-cursor]');
+    // the circle is a cue for clicks you couldn't guess: tiles, rows, pictures, things to drag or play.
+    // Plain buttons and text links say what they do already, so the dot stays a dot over them.
+    const obvious = e.target.closest('.btn, .pill, .menu, button:not([data-cursor]), input, select, textarea, label, a:not([data-cursor]):not(.row):not(:has(img))');
+    const t = obvious ? null : e.target.closest('[data-cursor], .row, a:has(img)');
+    const lab = t && e.target.closest('[data-cursor]');
     c.classList.toggle('is-hover', !!t);
     if (lab && lab.dataset.cursor) { label.textContent = lab.dataset.cursor; c.classList.add('is-label'); }
     else c.classList.remove('is-label');

@@ -32,19 +32,18 @@ html.is-arriving .wipe i { transform: scaleY(1); }
 
 /* ═════════════════════════ Cursor ═════════════════════════ */
 .cursor { position: fixed; inset: 0; z-index: 180; pointer-events: none; }
-.cursor__dot, .cursor__ring { position: absolute; left: 0; top: 0; will-change: transform; }
-.cursor__dot { width: 6px; height: 6px; margin: -3px 0 0 -3px; border-radius: 50%; background: var(--accent); }
-.cursor__ring {
-  width: 3.6rem; height: 3.6rem; margin: -1.8rem 0 0 -1.8rem; border-radius: 50%;
-  border: 1px solid color-mix(in srgb, var(--fg) 50%, transparent); display: grid; place-items: center;
-  transition: width 0.45s var(--ease-out), height 0.45s var(--ease-out), margin 0.45s var(--ease-out), background-color 0.3s, border-color 0.3s;
-  mix-blend-mode: difference; border-color: rgba(255,255,255,0.6);
+/* One cursor: a small accent dot that grows into a big open circle over anything clickable.
+   The element is drawn at its largest size and scaled down by JS, centred on the pointer in every state. */
+.cursor__b {
+  position: absolute; left: 0; top: 0; width: 8.4rem; height: 8.4rem; border-radius: 50%;
+  display: grid; place-items: center; will-change: transform;
+  background: var(--accent); border: 1.5px solid transparent;
+  transition: background-color 0.25s, border-color 0.25s;
 }
-.cursor__label { font-family: var(--f-mono); font-size: 1.05rem; color: var(--ink); opacity: 0; transform: scale(0.6); transition: opacity 0.3s, transform 0.45s var(--ease-out); white-space: nowrap; }
-.cursor.is-hover .cursor__ring { width: 6.4rem; height: 6.4rem; margin: -3.2rem 0 0 -3.2rem; }
-.cursor.is-label .cursor__ring { width: 8.4rem; height: 8.4rem; margin: -4.2rem 0 0 -4.2rem; background: var(--paper); border-color: transparent; mix-blend-mode: normal; }
-.cursor.is-label .cursor__label { opacity: 1; transform: none; }
-/* press shrink is folded into the JS transform: a CSS scale here would also scale the translate and throw the ring up-left */
+.cursor.is-hover .cursor__b { background: transparent; border-color: color-mix(in srgb, var(--fg) 70%, transparent); }
+.cursor.is-label .cursor__b { background: var(--paper); border-color: var(--paper); }
+.cursor__label { font-family: var(--f-mono); font-size: 1.05rem; color: var(--ink); opacity: 0; transition: opacity 0.25s; white-space: nowrap; }
+.cursor.is-label .cursor__label { opacity: 1; transition-delay: 0.08s; }
 .cursor.is-hidden { opacity: 0; }
 @media (hover: none), (pointer: coarse) { .cursor { display: none; } }
 @media (hover: hover) and (pointer: fine) { html.has-cursor, html.has-cursor a, html.has-cursor button { cursor: none; } html.has-cursor .loader { cursor: auto; } html.has-cursor .loader button { cursor: pointer; } }
@@ -156,20 +155,15 @@ html.is-arriving .wipe i { transform: scaleY(1); }
   --shadow: color-mix(in srgb, #5a1803 calc(var(--mix) * 100%), var(--ink));
   position: relative; display: inline-flex; align-items: center; gap: 1rem; isolation: isolate;
   padding: 1.1rem 1.8rem; border-radius: 0.5rem; background: var(--fg); color: var(--bg); font-size: var(--t-s); white-space: nowrap;
-  box-shadow: 0 0 0 0 var(--shadow);
-  /* quick dissolve for colour; a small springy lift that leaves a hard shadow where the button was */
-  transition: background-color 0.16s ease-out, color 0.16s ease-out,
-    transform 0.5s cubic-bezier(0.3, 1.9, 0.45, 1), box-shadow 0.5s cubic-bezier(0.3, 1.9, 0.45, 1);
+  /* buttons stay still on hover: only a quick colour dissolve and the label roll */
+  transition: background-color 0.16s ease-out, color 0.16s ease-out, box-shadow 0.16s ease-out;
 }
-.btn:hover, .loader__btn:hover, .pill__cta:hover {
-  background: var(--accent); color: var(--white);
-  transform: translate(-0.35rem, -0.35rem); box-shadow: 0.35rem 0.35rem 0 0 var(--shadow);
-}
-.btn--line { background: transparent; color: inherit; box-shadow: inset 0 0 0 1px currentColor, 0 0 0 0 var(--shadow); }
+.btn:hover, .loader__btn:hover, .pill__cta:hover { background: var(--accent); color: var(--white); }
+.btn--line { background: transparent; color: inherit; box-shadow: inset 0 0 0 1px currentColor; }
 .loader .loader__btn { background: var(--ink); color: var(--paper); --shadow: var(--ink); }
 .loader .loader__btn:hover { background: var(--accent); color: var(--white); }
-.loader .loader__btn--quiet { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px currentColor, 0 0 0 0 var(--shadow); }
-.btn--line:hover, .loader__btn--quiet:hover { box-shadow: inset 0 0 0 1px var(--accent), 0.35rem 0.35rem 0 0 var(--shadow); }
+.loader .loader__btn--quiet { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px currentColor; }
+.btn--line:hover, .loader__btn--quiet:hover { box-shadow: inset 0 0 0 1px var(--accent); }
 .dark .btn { background: var(--paper); color: var(--ink); --shadow: #5a1803; }
 .dark .btn--line { background: transparent; color: inherit; }
 .dark .btn:hover { color: var(--white); background: var(--accent); }
@@ -393,8 +387,6 @@ html.js [data-reveal='fade'], html.js [data-reveal='up'] { opacity: 0; }
 .mq--small .mq__w, .mq--small .mq__pill { font-size: var(--t-xl); }
 section.mq-sec { padding-block: 10rem; }
 /* press: the button lands back into its shadow */
-.btn:active, .loader__btn:active, .pill__cta:active { transform: none; box-shadow: 0 0 0 0 var(--shadow); transition-duration: 0.08s; }
-.btn--line:active, .loader__btn--quiet:active { box-shadow: inset 0 0 0 1px var(--accent), 0 0 0 0 var(--shadow); }
 
 /* ═════════════════════════ Crossing marquees: two angled bands over a photo ═════════════════════════ */
 .mqx {
