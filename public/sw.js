@@ -5,7 +5,7 @@
  * It never touches HTML, CSS or JS, so a deploy still shows straight away.
  * Replacing a photo under the same name can show the old one for up to a day: bump CACHE.
  */
-const CACHE = 'saltline-media-v1';
+const CACHE = 'saltline-media-v2'; // v2: real photos replaced the placeholders
 const DAY = 864e5;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil(
