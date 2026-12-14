@@ -46,6 +46,8 @@ function initScramble() {
 
 /* ───────────────────────── Text reveals ───────────────────────── */
 function initText() {
+  // reduced motion: text is simply there, no rises, flips or scrubs
+  if (reduced) { q('[data-reveal="up"], [data-reveal="fade"]').forEach((el) => { el.style.opacity = 1; }); return; }
   q('[data-reveal="lines"]').forEach((el) => {
     const split = SplitText.create(el, { type: 'lines', mask: 'lines', linesClass: 'ln' });
     // masks are removed once the lines are in, so nothing stays clipped afterwards
@@ -212,7 +214,7 @@ export function makeMarquee(el) {
   let seen = false;
   new IntersectionObserver(([e]) => { seen = e.isIntersecting; }, { rootMargin: '10% 0px' }).observe(el);
   const tick = (t, dt) => {
-    if (el.dataset.paused || !seen) return;
+    if (el.dataset.paused || !seen || reduced) return;
     const boost = 1 + Math.min(4, Math.abs(scroll.v) * 0.08);
     x -= (speed * boost * (dt || 16)) / 1000 * (scroll.dir < 0 && el.dataset.follow ? -1 : 1);
     if (x <= -unitW) x += unitW;

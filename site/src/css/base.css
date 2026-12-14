@@ -95,14 +95,14 @@ em, i { font-style: normal; }  /* no italics anywhere on this site */
 .t-xs { font-size: var(--t-xs); line-height: 1.3; }
 .t-s { font-size: var(--t-s); }
 .t-m { font-size: var(--t-m); line-height: 1.25; letter-spacing: -0.01em; }
-.t-l { font-size: var(--t-l); line-height: 1.08; letter-spacing: -0.025em; font-weight: 450; }
+.t-l { font-size: var(--t-l); line-height: 1.08; letter-spacing: -0.025em; font-weight: 400; }
 .t-xl { font-size: var(--t-xl); line-height: 1; letter-spacing: -0.035em; font-weight: 500; }
-.t-xxl { font-size: var(--t-xxl); line-height: 0.92; letter-spacing: -0.05em; font-weight: 550; }
+.t-xxl { font-size: var(--t-xxl); line-height: 0.92; letter-spacing: -0.05em; font-weight: 500; }
 .mono { font-family: var(--f-mono); font-size: var(--t-xs); letter-spacing: 0; text-transform: none; }
 .dim { opacity: 0.5; }
 p.dim { opacity: 1; color: color-mix(in srgb, currentColor 52%, transparent); }
 /* emphasis in running copy: bold, and the accent for the line that matters most */
-strong { font-weight: 640; }
+strong { font-weight: 600; }
 p.dim strong { color: var(--fg); }
 .dark p.dim strong { color: var(--paper); }
 strong.hl, .hl { color: var(--accent); }
